@@ -3,11 +3,24 @@ Welcome to the fantasy-empires-wars wiki!
 
 This is a turn-based single-player strategy game.
 
-## Map
+## User Interface
+Main window consists of two area: TopPanel and Battlefield
+
+### TopPanel
+Contain information about User selected Character, Empire status, Available Mana and Game Opponents
+
+#### User Character
+When user starts new game it will allow to choose the character (new (<TBD>) or existing one)
+Each character has rase, alignment and level (it could be increased/decreased based on previous games result <TBD>)
+Hero character with the same characteristics will be created in Homeland during game creation.
+
+When user click on his character avatar then detailed information about controlled empire displayed (<TBD>)
+
+### Battlefield
 
 The game map consists of hexagonal tiles (Lands).
 
-### Lands
+#### Lands
 
 Land can be the following types:
 
