@@ -10,11 +10,11 @@ Main window consists of two area: TopPanel and Battlefield
 Contain information about User selected Character, Empire status, Available Mana and Game Opponents
 
 #### User Character
-When user starts new game it will allow to choose the character (new (<TBD>) or existing one)
-Each character has rase, alignment and level (it could be increased/decreased based on previous games result <TBD>)
+When user starts new game it will allow to choose the character (new (< TBD >) or existing one)
+Each character has rase, alignment and level (it could be increased/decreased based on previous games result < TBD >)
 Hero character with the same characteristics will be created in Homeland during game creation.
 
-When user click on his character avatar then detailed information about controlled empire displayed (<TBD>)
+When user click on his character avatar then detailed information about controlled empire displayed (< TBD >)
 
 ### Battlefield
 
