@@ -1,5 +1,5 @@
 # Table of Contents
-
+[Main Page](Fantasy-Empires-Wars-Wiki)
 ## Gameplay
 - [Overview](Overview)
 - [Player](Player)
