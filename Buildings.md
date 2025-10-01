@@ -1,4 +1,3 @@
-# Buildings
 Buildings play a very important role in the game.
 ## Construction Rules
 * Cost: Buildings require resources to build and maintain, except for the Stronghold.
