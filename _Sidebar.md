@@ -3,6 +3,7 @@
 ## Gameplay
 - [Overview](Overview)
 - [Character](Character)
+- [Player Alignment](Player-Alignment)
 - [Lands](Lands)
 - [Buildings](Buildings)
 - [Army](Army)
