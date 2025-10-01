@@ -3,8 +3,9 @@
 ## Gameplay
 - [Overview](Overview)
 - [Player](Player)
-- [Army](Army)
+- [Lands](Lands)
 - [Buildings](Buildings)
+- [Army](Army)
 - [Magic](Magic)
 - [Diplomacy](Diplomacy)
 - [Alignment](Alignment)
