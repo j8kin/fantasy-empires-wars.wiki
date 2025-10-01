@@ -7,7 +7,7 @@ Welcome to the comprehensive guide for Fantasy Empires Wars! This wiki contains 
 Dive into the core mechanics and systems that drive the game experience.
 
 - **[Overview](Overview)** - General gameplay introduction and basic concepts
-- **[Character](Player)** - Character description
+- **[Character](Character)** - Character description
 - **[Lands](Lands)** - Land Type description
 - **[Buildings](Buildings)** - Construction and infrastructure systems
 - **[Army System](Army)** - Military units and army management
