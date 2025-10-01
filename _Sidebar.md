@@ -2,7 +2,7 @@
 [Main Page](Home)
 ## Gameplay
 - [Overview](Overview)
-- [Player](Player)
+- [Character](Player)
 - [Lands](Lands)
 - [Buildings](Buildings)
 - [Army](Army)
