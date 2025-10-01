@@ -1,9 +1,13 @@
 # Table of Contents
 
 ## Gameplay
-- [Overview](Gameplay)
-- [Movement](Gameplay/Movement)
-- [Combat](Gameplay/Combat)
+- [Overview](Gameplay/Overview)
+- [Player](Gameplay/Player)
+- [Army](Gameplay/Army)
+- [Buildings](Gameplay/Buildings)
+- [Magic](Gameplay/Magic)
+- [Diplomacy](Gameplay/Diplomacy)
+- [Alignment](Gameplay/Alignment)
  
 ## Lore
 - [History](Lore/History)
