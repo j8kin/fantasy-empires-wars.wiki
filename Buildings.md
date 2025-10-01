@@ -48,8 +48,10 @@ Trains units for the player’s army.
 * Non-magic Heroes can be recruited in Barracks associated with the territory type.
 
 ### 🔮 Mage-Tower
-Generates magical energy (mana).
-Can be aligned with the player’s magical affinity.
+Magic Heroes can be recruited only in the Mage-Tower.
+* Available heroes depend on the Land Type (see the Land Type wiki page) and the Player’s Alignment.
+* Players with neutral alignment can recruit non-neutral heroes only if the number of neutral-aligned heroes exceeds the number of non-neutral heroes.
+* Recruiting non-aligned heroes takes 1 additional turn.
 ### 🏹 Watch Tower
 Provides vision over neighboring territories.
 Helps detect enemy movement.
