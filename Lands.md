@@ -12,7 +12,6 @@ Every land produces gold for its owner.
   * Receive 2.0× gold from all chaotic lands.
   * Receive no gold from lawful lands.
 ## Land Types
-### Plains
 <table>
   <!-- Alignment header for first row -->
   <tr>
