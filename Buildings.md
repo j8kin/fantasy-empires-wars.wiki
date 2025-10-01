@@ -40,6 +40,13 @@ Essential for controlling the territory.
 
 ### 🏗️ Barracks
 Trains units for the player’s army.
+* Available units depend on the Land Type (see the Land Type wiki page) and the Player Alignment:
+  * Chaotic players cannot recruit lawful units, and lawful players cannot recruit chaotic units.
+* Neutral players can recruit units of any alignment only if the current number of non-neutral units is less than the number of neutral-aligned units.
+  * Recruiting non-aligned units takes 1 additional turn.
+* War machines (Ballista, Catapult) can be recruited in any territory.
+* Non-magic Heroes can be recruited in Barracks associated with the territory type.
+
 ### 🔮 Mage-Tower
 Generates magical energy (mana).
 Can be aligned with the player’s magical affinity.
