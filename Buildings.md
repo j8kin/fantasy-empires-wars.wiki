@@ -38,7 +38,7 @@ Essential for controlling the territory.
   * All lands within radius 2 become neutral,
   * Unless there are other Strongholds controlling them.
 
-### 🏗️ Barracks
+### ⚔️ Barracks
 Trains units for the player’s army.
 * Available units depend on the Land Type (see the Land Type wiki page) and the Player Alignment:
   * Chaotic players cannot recruit lawful units, and lawful players cannot recruit chaotic units.
@@ -52,12 +52,12 @@ Magic Heroes can be recruited only in the Mage-Tower.
 * Available heroes depend on the Land Type (see the Land Type wiki page) and the Player’s Alignment.
 * Players with neutral alignment can recruit non-neutral heroes only if the number of neutral-aligned heroes exceeds the number of non-neutral heroes.
 * Recruiting non-aligned heroes takes 1 additional turn.
-### 🏹 Watch Tower
+### 🛡️ Watch Tower
 Provides vision over neighboring territories in Radius 3 (?).
 For Necromancer player add fog of war on the same radius if it is turn on in game settings.
 ### ⛺ Outpost
 Extends the player’s control into new areas.
 Can be upgraded into stronger buildings later.
-### 🛡️ Wall
+### 🧱 Wall
 Defensive structure.
 Can be built only on border territories.
