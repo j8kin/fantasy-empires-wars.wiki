@@ -5,11 +5,14 @@ Buildings play a very important role in the game.
 * Ownership: Players can build only on territories they own.
 * Limit: Only one building can be constructed per territory, except walls.
 * Walls: Can be built only on border territories.
+
 ## Demolition Rules
 * Prerequisite: Before constructing another building on the same territory, the existing building must be destroyed.
 * Duration: Demolition takes one turn.
 * Stronghold: Automatically destroyed if a player occupies an enemy territory with a Stronghold.
 * Cost: Demolition may incur a cost (to be determined).
+* Non-Player alignment penalty cost +5000 gold
+
 ## Building Types
 ### 🏰 Stronghold
 **Main building of a territory.**
@@ -38,6 +41,9 @@ Essential for controlling the territory.
   * All lands within radius 2 become neutral,
   * Unless there are other Strongholds controlling them.
 
+**Cost to build**
+15000 gold
+ 
 ### ⚔️ Barracks
 Trains units for the player’s army.
 * Available units depend on the Land Type (see the Land Type wiki page) and the Player Alignment:
@@ -47,17 +53,49 @@ Trains units for the player’s army.
 * War machines (Ballista, Catapult) can be recruited in any territory.
 * Non-magic Heroes can be recruited in Barracks associated with the territory type.
 
+**Cost to build**
+10000 gold
+**Maintenance Cost**
+1000 gold
+ 
 ### 🔮 Mage-Tower
 Magic Heroes can be recruited only in the Mage-Tower.
 * Available heroes depend on the Land Type (see the Land Type wiki page) and the Player’s Alignment.
 * Players with neutral alignment can recruit non-neutral heroes only if the number of neutral-aligned heroes exceeds the number of non-neutral heroes.
 * Recruiting non-aligned heroes takes 1 additional turn.
+
+**Cost to build**
+15000 gold
+**Maintenance Cost**
+2000 gold
+
 ### 🛡️ Watch Tower
-Provides vision over neighboring territories in Radius 3 (?).
+Provides vision over neighboring territories in Radius 3 (?). <br>
 For Necromancer player add fog of war on the same radius if it is turn on in game settings.
+
+**Cost to build**
+5000 gold
+**Maintenance Cost**
+300 gold
+
 ### ⛺ Outpost
-Extends the player’s control into new areas.
-Can be upgraded into stronger buildings later.
+The army stationed at the outpost becomes the defender for all border lands within a radius of 4. <br>
+If there are no walls between the outpost and the defending land, a penalty is applied to the number of army units involved in the defense (Heroes are not affected, only regular units):
+* Distance 1 – 90% of the garrison units participate in the defense (10% army not involved in battle will survive in any cases).
+* Distance 2 – 80%
+* Distance 3 – 70%
+* Distance 4 – 60%
+If walls are present along the entire path between the outpost and the defending land, no penalty is applied.
+
+**Cost to build**
+10000 gold
+**Maintenance Cost**
+1000 gold
+
 ### 🧱 Wall
 Defensive structure.
 Can be built only on border territories.
+**Cost to build**
+5000 gold
+**Maintenance Cost**
+100 gold
