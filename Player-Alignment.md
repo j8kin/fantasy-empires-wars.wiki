@@ -6,6 +6,7 @@ It is not possible to change Alignment during a game or afterward (custom charac
 * Buildings cost less to construct on same-alignment lands.
 * Fewer units are lost on inhabited territories.
 * Can use spells that kill troops without prior identification or war declaration.
+* Peace treaty give extra 10% per turn for each opponent with peace treaty
 
 **Cons**
 * Cannot attack other players without declaring WAR.
