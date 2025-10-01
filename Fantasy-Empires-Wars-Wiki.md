@@ -1,5 +1,3 @@
-# Fantasy Empires Wars Wiki
-
 Welcome to the comprehensive guide for Fantasy Empires Wars! This wiki contains everything you need to know about gameplay mechanics, lore, and development.
 
 ## 📖 Table of Contents
