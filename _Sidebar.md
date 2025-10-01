@@ -1,18 +1,18 @@
 # Table of Contents
 
 ## Gameplay
-- [Overview](Gameplay/Overview)
-- [Player](Gameplay/Player)
-- [Army](Gameplay/Army)
-- [Buildings](Gameplay/Buildings)
-- [Magic](Gameplay/Magic)
-- [Diplomacy](Gameplay/Diplomacy)
-- [Alignment](Gameplay/Alignment)
+- [Overview](Overview)
+- [Player](Player)
+- [Army](Army)
+- [Buildings](Buildings)
+- [Magic](Magic)
+- [Diplomacy](Diplomacy)
+- [Alignment](Alignment)
  
 ## Lore
-- [History](Lore/History)
-- [Factions](Lore/Factions)
+- [History](History)
+- [Factions](Factions)
 
 ## Development
-- [Setup Guide](Development/Setup)
-- [Contributing](Development/Contributing)
+- [Setup Guide](Setup)
+- [Contributing](Contributing)
