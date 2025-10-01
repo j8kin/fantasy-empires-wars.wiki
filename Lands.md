@@ -14,24 +14,98 @@ Every land produces gold for its owner.
 ## Land Types
 ### Plains
 <table>
+  <!-- Alignment header for first row -->
+  <tr>
+    <td colspan="2"><b>Neutral Alignment</b></td>
+  </tr>
   <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/plains.png" width="120" alt="Plains image"/>
     </td>
     <td>
-      <b>Alignment:</b> Neutral<br>
       <b>Produce:</b> warriors, ⭐Fighter<br>
-      <b>Income:</b> 2000-3000<br>
+      <b>Income:</b> 2000-3000
     </td>
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Plains image"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/hills.png" width="120" alt="Hills image"/>
     </td>
     <td>
-      <b>Alignment:</b> Lawful<br>
-      <b>Produce:</b> dwarf, ⭐Hammerlord<br>
-      <b>Income:</b> 2700-3400<br>
+      <b>Produce:</b> halflings, ⭐Fighter<br>
+      <b>Income:</b> 1500-2200
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/desert.png" width="120" alt="Desert image"/>
+    </td>
+    <td>
+      <b>Produce:</b> No Units produced<br>
+      <b>Income:</b> 500-700
+    </td>
+  </tr>
+
+  <!-- Alignment header for second row -->
+  <tr>
+    <td colspan="2"><b>Lawful Alignment</b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Mountains image"/>
+    </td>
+    <td>
+      <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
+      <b>Income:</b> 2700-3400
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/greenforest.png" width="120" alt="Green Forest image"/>
+    </td>
+    <td>
+      <b>Produce:</b> elfs, ⭐Ranger<br>
+      <b>Income:</b> 2500-2800
+    </td>
+  </tr>
+  <!-- Alignment header for third row -->
+  <tr>
+    <td colspan="2"><b>Chaotic Alignment</b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/darkforest.png" width="120" alt="Dark Forest image"/>
+    </td>
+    <td>
+      <b>Produce:</b> dark elfs, ⭐Ranger<br>
+      <b>Income:</b> 2500-2800
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/swamp.png" width="120" alt="Swamp image"/>
+    </td>
+    <td>
+      <b>Produce:</b> orcs<br>
+      <b>Income:</b> 1100-1700
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/lava.png" width="120" alt="Lava image"/>
+    </td>
+    <td>
+      <b>Produce:</b> orcs<br>
+      <b>Income:</b> 1500-1900
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/volcano.png" width="120" alt="Volcano image"/>
+    </td>
+    <td>
+      <b>Produce:</b> undead (for necromancer player only)<br>
+      <b>Income:</b> 3000
     </td>
   </tr>
 </table>
