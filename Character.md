@@ -1,14 +1,17 @@
+## Select Character for the game
 There are two ways a user can choose a character for the game:
 Use one of the predefined characters and start the game.
 Create their own character (which could be stored in the database – backend not implemented yet) and raise its level from game to game.
 
-## Select Character
+### Select Character
 When user open game page or press "New Game" button then dialog with character selection, map size and Opponent selection appear<br>
 <img width="907" height="655" alt="Start New Game" src="https://github.com/user-attachments/assets/ed3a7652-1270-488f-8785-65da8dfb2fc5" /> <br>
 The character level is predefined and user not able to change any parameters
 
-## Create Character (not implemented)
+### Create Character (not implemented)
 During character creation, the user should:
+* Name the Character (if leaved empty it will suggest the name based on Users choices of Aligment/Race/Type)
+* Short Story (optional)
 * Select Alignment: Lawful, Neutral, Chaotic
 * Select Race: Human, Dwarf, Elf, Dark Elf, Orc, Undead
 * Select Type: Warrior or Mage
