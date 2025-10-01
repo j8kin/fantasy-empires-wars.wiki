@@ -22,6 +22,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/plains.png" width="120" alt="Plains image"/>
     </td>
     <td>
+      <h3>Plants</h3>
       <b>Produce:</b> warriors, ⭐Fighter<br>
       <b>Income:</b> 2000-3000
     </td>
@@ -31,6 +32,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/hills.png" width="120" alt="Hills image"/>
     </td>
     <td>
+      <h3>Hills</h3>
       <b>Produce:</b> halflings, ⭐Fighter<br>
       <b>Income:</b> 1500-2200
     </td>
@@ -40,6 +42,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/desert.png" width="120" alt="Desert image"/>
     </td>
     <td>
+      <h3>Desert</h3>
       <b>Produce:</b> No Units produced<br>
       <b>Income:</b> 500-700
     </td>
@@ -54,6 +57,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Mountains image"/>
     </td>
     <td>
+      <h3>Mountains</h3>
       <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
       <b>Income:</b> 2700-3400
     </td>
@@ -63,6 +67,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/greenforest.png" width="120" alt="Green Forest image"/>
     </td>
     <td>
+      <h3>Green Forest</h3>
       <b>Produce:</b> elfs, ⭐Ranger<br>
       <b>Income:</b> 2500-2800
     </td>
@@ -76,6 +81,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/darkforest.png" width="120" alt="Dark Forest image"/>
     </td>
     <td>
+      <h3>Dark Forest</h3>
       <b>Produce:</b> dark elfs, ⭐Ranger<br>
       <b>Income:</b> 2500-2800
     </td>
@@ -85,6 +91,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/swamp.png" width="120" alt="Swamp image"/>
     </td>
     <td>
+      <h3>Swamp</h3>
       <b>Produce:</b> orcs<br>
       <b>Income:</b> 1100-1700
     </td>
@@ -94,6 +101,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/lava.png" width="120" alt="Lava image"/>
     </td>
     <td>
+      <h3>Lava</h3>
       <b>Produce:</b> orcs<br>
       <b>Income:</b> 1500-1900
     </td>
@@ -103,6 +111,7 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/volcano.png" width="120" alt="Volcano image"/>
     </td>
     <td>
+      <h3>Volcano</h3>
       <b>Produce:</b> undead (for necromancer player only)<br>
       <b>Income:</b> 3000
     </td>
