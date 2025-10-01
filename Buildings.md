@@ -11,8 +11,8 @@ Buildings play a very important role in the game.
 * Duration: Demolition takes one turn.
 * Stronghold: Automatically destroyed if a player occupies an enemy territory with a Stronghold.
 * Cost: Demolition may incur a cost (to be determined).
-Building Types
-🏰 Stronghold
+## Building Types
+### 🏰 Stronghold
 **Main building of a territory.**
 Essential for controlling the territory.
 **Territory Control**
@@ -38,17 +38,17 @@ Essential for controlling the territory.
   * All lands within radius 2 become neutral,
   * Unless there are other Strongholds controlling them.
 
-🏗️ Barracks
+### 🏗️ Barracks
 Trains units for the player’s army.
-🔮 Mage-Tower
+### 🔮 Mage-Tower
 Generates magical energy (mana).
 Can be aligned with the player’s magical affinity.
-🏹 Watch Tower
+### 🏹 Watch Tower
 Provides vision over neighboring territories.
 Helps detect enemy movement.
-⛺ Outpost
+### ⛺ Outpost
 Extends the player’s control into new areas.
 Can be upgraded into stronger buildings later.
-🛡️ Wall
+### 🛡️ Wall
 Defensive structure.
 Can be built only on border territories.
