@@ -11,3 +11,27 @@ Every land produces gold for its owner.
 * Chaotic players:
   * Receive 2.0× gold from all chaotic lands.
   * Receive no gold from lawful lands.
+## Land Types
+### Plains
+<table>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/plains.png" width="120" alt="Plains image"/>
+    </td>
+    <td>
+      <b>Alignment:</b> Neutral<br>
+      <b>Produce:</b> warriors, ⭐Fighter<br>
+      <b>Income:</b> 2000-3000<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Plains image"/>
+    </td>
+    <td>
+      <b>Alignment:</b> Lawful<br>
+      <b>Produce:</b> dwarf, ⭐Hammerlord<br>
+      <b>Income:</b> 2700-3400<br>
+    </td>
+  </tr>
+</table>
