@@ -13,8 +13,6 @@ It is not possible to change Alignment during a game or afterward (custom charac
 * Cannot declare WAR again for ten turns after signing a Peace Treaty. (Opponents may still declare war if their alignment allows it.)
 * Cannot train Chaotic units.
 
-***
-
 ## ⚪ Neutral
 **Pros**
 * Can train units of any alignment (non-Neutral units cannot outnumber Neutral units; the same rule applies to Heroes).
@@ -27,8 +25,6 @@ It is not possible to change Alignment during a game or afterward (custom charac
   * They cannot be moved together from different territories into one.
   * This restriction applies even on opponent territories.
 * If war is declared from a Peace Treaty, Neutral players can only attack on the next turn.
-
-***
 
 ## ☠️ Chaotic
 **Pros**
