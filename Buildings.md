@@ -1,10 +1,54 @@
 # Buildings
-## Construction
-## Demolition
-## Overview
-### Stronghold
-### Barracks
-### Mage-Tower
-### Watch Tower
-### Outpost
-### Wall
+Buildings play a very important role in the game.
+## Construction Rules
+* Cost: Buildings require resources to build and maintain, except for the Stronghold.
+* Influences: Player alignment and existing buildings may affect construction and maintenance costs.
+* Ownership: Players can build only on territories they own.
+* Limit: Only one building can be constructed per territory, except walls.
+* Walls: Can be built only on border territories.
+## Demolition Rules
+* Prerequisite: Before constructing another building on the same territory, the existing building must be destroyed.
+* Duration: Demolition takes one turn.
+* Stronghold: Automatically destroyed if a player occupies an enemy territory with a Stronghold.
+* Cost: Demolition may incur a cost (to be determined).
+Building Types
+🏰 Stronghold
+**Main building of a territory.**
+Essential for controlling the territory.
+**Territory Control**
+* All territories within radius 2 around the Stronghold become the player’s territory.
+* If a neighboring territory:
+  * Was previously controlled by another player,
+  * Has no buildings, and
+  * Is closer to the new Stronghold than to the old one,its ownership changes to the new player.
+
+**Construction Rules**
+* Can be constructed only on:
+  * Territories owned by the player, or
+  * Territories occupied by the player’s army,
+* Provided there are no other Strongholds on neighboring territories.
+
+**Resource Production**
+* Land with the Stronghold produces 100% gold.
+* Lands in radius 1 produce 90% gold.
+* Lands in radius 2 produce 80% gold.
+
+**Destruction**
+* If the Stronghold is destroyed (magically or during a siege):
+  * All lands within radius 2 become neutral,
+  * Unless there are other Strongholds controlling them.
+
+🏗️ Barracks
+Trains units for the player’s army.
+🔮 Mage-Tower
+Generates magical energy (mana).
+Can be aligned with the player’s magical affinity.
+🏹 Watch Tower
+Provides vision over neighboring territories.
+Helps detect enemy movement.
+⛺ Outpost
+Extends the player’s control into new areas.
+Can be upgraded into stronger buildings later.
+🛡️ Wall
+Defensive structure.
+Can be built only on border territories.
