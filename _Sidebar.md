@@ -9,7 +9,6 @@
 - [Army](Army)
 - [Magic](Magic)
 - [Diplomacy](Diplomacy)
-- [Alignment](Alignment)
  
 ## Lore
 - [History](History)
