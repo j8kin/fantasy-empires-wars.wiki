@@ -17,6 +17,7 @@ Buildings play a very important role in the game.
 Essential for controlling the territory.
 **Territory Control**
 * All territories within radius 2 around the Stronghold become the player’s territory.
+  * For Necromancer player add fog of war on Radius 3 if fog of war turn on in game settings
 * If a neighboring territory:
   * Was previously controlled by another player,
   * Has no buildings, and
@@ -53,8 +54,8 @@ Magic Heroes can be recruited only in the Mage-Tower.
 * Players with neutral alignment can recruit non-neutral heroes only if the number of neutral-aligned heroes exceeds the number of non-neutral heroes.
 * Recruiting non-aligned heroes takes 1 additional turn.
 ### 🏹 Watch Tower
-Provides vision over neighboring territories.
-Helps detect enemy movement.
+Provides vision over neighboring territories in Radius 3 (?).
+For Necromancer player add fog of war on the same radius if it is turn on in game settings.
 ### ⛺ Outpost
 Extends the player’s control into new areas.
 Can be upgraded into stronger buildings later.
