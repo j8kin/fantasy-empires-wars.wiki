@@ -98,7 +98,9 @@ If walls are present along the entire path between the outpost and the defending
 
 ### 🧱 Wall
 Defensive structure.
-Can be built only on border territories.
+Can be built only on border territories. <br>
+During battle defending units gain defense bonus when battle result calculated automatically<br>
+If interactive battle used (<TBD>) then Battle field contain wall and all troops behind the wall get defense bonus
 
 **Cost to build**
 * 5000 gold
