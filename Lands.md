@@ -1,5 +1,5 @@
 There are nine types of lands in the game.
-Each land has its own alignment and unique unit types associated with it. These units can be recruited if [Barracks](Buildings) are constructed on that land.
+Each land has its own alignment and unique unit types associated with it. These units can be recruited if [Barracks](Buildings#%EF%B8%8F-barracks) are constructed on that land.
 ## Gold Production
 Every land produces gold for its owner.
 * The base gold value of each land is randomly determined at the start of the game.
