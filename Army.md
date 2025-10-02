@@ -8,13 +8,15 @@ Regular army is a main force to rule the [Orrivane](Lore)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/warriors.png" width="120" alt="Warriors"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/warrior.png" width="120" alt="Warriors"/>
     </td>
     <td>
       <h3>Warriors</h3>
       <b>Build cost:</b> 500 💰<br>
+      <b>Turn to build:</b> 1<br>
       <b>Units in recruitment slot:</b> 20<br>
-      <b>Maintenance cost:</b> 2 💰<br><br>
+      <b>Maintenance cost:</b> 2 💰<br>
+      <b>Alignment:</b> Neutral<br>
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -22,6 +24,166 @@ Regular army is a main force to rule the [Orrivane](Lore)
         <b>defense:</b> 6<br>
         <b>health:</b> 25<br>
         <b>speed:</b> 2<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/dwarf.png" width="120" alt="Dwarfs"/>
+    </td>
+    <td>
+      <h3>Dwarfs</h3>
+      <b>Build cost:</b> 700 💰<br>
+      <b>Turn to build:</b> 1<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 3 💰<br>
+      <b>Alignment:</b> Lawful<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 12<br>
+        <b>defense:</b> 20<br>
+        <b>health:</b> 40<br>
+        <b>speed:</b> 1<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/orc.png" width="120" alt="Orcs"/>
+    </td>
+    <td>
+      <h3>Orcs</h3>
+      <b>Build cost:</b> 600 💰<br>
+      <b>Turn to build:</b> 1<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 1 💰<br>
+      <b>Alignment:</b> Chaotic<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 10<br>
+        <b>defense:</b> 15<br>
+        <b>health:</b> 30<br>
+        <b>speed:</b> 2<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><b> Range combat units </b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/elf.png" width="120" alt="Elfs"/>
+    </td>
+    <td>
+      <h3>Elfs</h3>
+      <b>Build cost:</b> 2500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 4 💰<br>
+      <b>Alignment:</b> Lawful<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 15<br>
+        <b>defense:</b> 4<br>
+        <b>range:</b> 20<br>
+        <b>range damage:</b> 25<br>
+        <b>health:</b> 20<br>
+        <b>speed:</b> 3<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/dark-elf.png" width="120" alt="Dark elfs"/>
+    </td>
+    <td>
+      <h3>Dark elfs</h3>
+      <b>Build cost:</b> 2700 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 3 💰<br>
+      <b>Alignment:</b> Chaotic<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 15<br>
+        <b>defense:</b> 4<br>
+        <b>range:</b> 25<br>
+        <b>range damage:</b> 25<br>
+        <b>health:</b> 20<br>
+        <b>speed:</b> 3<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/halfling.png" width="120" alt="Halfling"/>
+    </td>
+    <td>
+      <h3> Halfling </h3>
+      <b>Build cost:</b> 1500 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 1 💰<br>
+      <b>Alignment:</b> Lawful<br> (?)
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 5<br>
+        <b>defense:</b> 4<br>
+        <b>range:</b> 15<br>
+        <b>range damage:</b> 15<br>
+        <b>health:</b> 15<br>
+        <b>speed:</b> 4<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><b> Warmachine </b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/ballista.png" width="120" alt="Ballista"/>
+    </td>
+    <td>
+      <h3>Ballista</h3>
+      <b>Build cost:</b> 1500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 1 💰<br>
+      <b>Alignment:</b> Neutral<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 0<br>
+        <b>defense:</b> 0<br>
+        <b>health:</b> 150<br>
+        <b>range:</b> 40<br>
+        <b>range damage:</b> 70<br>
+        <b>speed:</b> 0<br>
+        Could kill up to 3 units if they are in one line.
+        All players could recruit on any Land Type.
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/catapult.png" width="120" alt="Catapult"/>
+    </td>
+    <td>
+      <h3> Catapult </h3>
+      <b>Build cost:</b> 2000 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 1 💰<br>
+      <b>Alignment:</b> Neutral<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 0<br>
+        <b>defense:</b> 0<br>
+        <b>health:</b> 150<br>
+        <b>range:</b> 45<br>
+        <b>range damage:</b> 70<br>
+        <b>speed:</b> 0<br>
+        Destroy the buildings. Damage all units in radius 1.<br>
+        All players could recruit on any Land Type.
     </td>
   </tr>
 </table>
