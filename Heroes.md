@@ -208,8 +208,64 @@ Touched by divine visions during a fever dream that nearly claimed her life as a
         An ancient druid who maintains the balance between civilization and nature.<br><br>
 
 When the first cities began to rise from Orrivane's pristine wilderness, Elderoak stood witness as saplings grew into mighty oaks around the expanding stones of civilization. This ancient keeper of the old ways has watched kingdoms flourish and crumble like seasonal leaves, his ageless eyes reflecting the slow wisdom of forests that measure time in centuries rather than heartbeats. Neither friend nor foe to progress, he walks the delicate line between wild growth and ordered cultivation, ensuring that neither force overwhelms the other in the eternal dance of balance that sustains all life.<br><br>
-<b>"The tree that bends with the storm survives"</b>, Elderoak the Wise
+<b>"The tree that bends with the storm survives."</b>, Elderoak the Wise
     </td>
   </tr>
+  <tr>
+    <td colspan="3">☠️ <b>Valdris Bonecaller</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/necromancer.png" width="200" alt="Valdris Bonecaller"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Chaotic<br>
+      <b>Race:</b> Undead<br>
+      <b>Type:</b> Necromancer<br>
+    </td>
+    <td>
+        A sinister necromancer who commands the undead and delves into forbidden arts.<br><br>
 
+Once a promising scholar in Orrivane's most prestigious academy of healing arts, Valdris discovered that death was not an ending but a doorway to power beyond mortal comprehension. His obsession with conquering mortality itself led him down paths that twisted his noble intentions into something far darker, until the very forces he sought to master claimed his living flesh as payment for forbidden knowledge. Now neither alive nor truly dead, he commands legions of restless bones with the fervor of one who has tasted eternity's bitter truths and found them intoxicating.<br><br>
+<b>"Life clings so desperately to its fragile shell."</b>, Valdris Bonecaller
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">⚪ <b>Ignatius Flameforge</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/pyromancer.png" width="200" alt="Ignatius Flameforge"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Neutral<br>
+      <b>Race:</b> Orc<br>
+      <b>Type:</b> Pyromancer<br>
+    </td>
+    <td>
+        A master of fire magic who forges spells as skillfully as weapons.<br><br>
+
+Born in the volcanic forges where his clan shaped steel and spirit alike, Ignatius discovered that flame responded to his will as naturally as hammer to anvil. This masterful pyromancer broke from orcish traditions of brute warfare, instead choosing to study the elegant art of fire magic with the same meticulous precision his ancestors applied to weapon-smithing. His spells burn with controlled fury, each incantation crafted like a blade tempered in dragon's breath, for he understands that true power lies not in wild destruction but in the disciplined mastery of elemental force.<br><br>
+<b>"Fire serves only those who respect its nature."</b>, Ignatius Flameforge
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">☠️ <b>Ember Fireheart</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/pyromancerW.png" width="200" alt="Ember Fireheart"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Chaotic<br>
+      <b>Race:</b> Orc<br>
+      <b>Type:</b> Pyromancer<br>
+    </td>
+    <td>
+        A fierce sorceress whose burning passion fuels her destructive fire magic.<br><br>
+
+Raised among the smoldering ruins of her tribe's sacred flame-temples after raiders extinguished their eternal fires, Ember learned that rage could be transformed into something far more devastating than mere anger. This fierce sorceress carries within her heart an inferno that burns with the combined fury of every ancestor whose spirits were denied their rightful passage to the flame realms. Her magic erupts with volcanic intensity, each spell a primal scream of vengeance that turns enemies to ash and reduces strongholds to molten slag, for she has embraced destruction as both weapon and philosophy.<br><br>
+<b>"Let the world burn."</b>, Ember Fireheart
+    </td>
+  </tr>
 </table>
