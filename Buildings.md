@@ -61,9 +61,35 @@ Trains units for the player’s army.
  
 ### 🔮 Mage-Tower
 Magic Heroes can be recruited only in the Mage-Tower.
-* Available heroes depend on the Land Type (see the Land Type wiki page) and the Player’s Alignment.
-* Players with neutral alignment can recruit non-neutral heroes only if the number of neutral-aligned heroes exceeds the number of non-neutral heroes.
-* Recruiting non-aligned heroes takes 1 additional turn.
+* Available heroes depend on the Land Type (see [Lands](https://github.com/j8kin/fantasy-empires-wars/wiki/Buildings/Lands)) and the Player’s Alignment.
+* There are five types of Mage-Towers: White, Green, Blue, Red, Black.
+
+**Alignment Restrictions**
+* Lawful characters can build: White, Green, Blue.
+* Neutral characters can build: Blue, Green, Red.
+* Chaotic characters can build: Black, Red, Blue.
+
+**Land Restrictions**
+* White Tower → can be built only on [Plains](Lands#plains) and [Mountains](Lands#mountains).
+* Green Tower → can be built only on [Green Forest](Lands#green-forest) and [Dark Forest](Lands#dark-forest).
+* Blue Tower → can be built only on [Hills](Lands#hills).
+* Red Tower → can be built only on [Lava](Lands#lava), [Volcano](Lands#volcano), and [Mountains](Lands#mountains).
+* Black Tower → can be built only on [Swamp](Lands#swamp) and [Desert](Lands#desert).
+
+**Special Character Abilities**
+* Cleric → can build White Towers on any Land.
+* Druid → can build Green Towers on any Land.
+* Enchanter → can build Blue Towers on any Land.
+* Pyromaster → can build Red Towers on any Land.
+* Necromancer → can build Black Towers on any Land.
+
+**Additional Rules**
+* Players can recruit non-alignment heroes only if the number of aligned heroes exceeds the number of non-alignment heroes.
+* Recruiting non-aligned heroes takes +1 additional turn.
+* If a territory with a non-alignment tower is captured, the tower is destroyed.
+  * Example: A Cleric builds a White Tower on a Swamp → if a non-Cleric player captures it, the White Tower is destroyed.
+* If a tower is constructed on its native land type and the territory is captured, the new owner can recruit the related Mages.
+  * Example: A Cleric builds a White Tower on Plains → if a Necromancer captures this land, they can recruit Clerics.
 
 **Cost to build**
 * 15000 gold
