@@ -43,6 +43,8 @@ Essential for controlling the territory.
 
 **Cost to build**
 * 15000 gold
+
+***
  
 ### ⚔️ Barracks
 Trains units for the player’s army.
@@ -66,6 +68,8 @@ Trains units for the player’s army.
   * Range combat units: 2 turns - 20 units
   * War machines (Ballista/Catapult): 3 turns - 1 unit
   * Melee Hero: 2 turns - 1 unit
+
+***
 
 ### 🔮 Mage-Tower
 Magic Heroes can be recruited only in the Mage-Tower.
@@ -109,6 +113,8 @@ Magic Heroes can be recruited only in the Mage-Tower.
 * One recruitment slot
 * Recruitment time: 3 turn
 
+***
+
 ### 🛡️ Watch Tower
 Provides vision over neighboring territories in Radius 3 (?). <br>
 For Necromancer player add fog of war on the same radius if it is turn on in game settings.
@@ -118,6 +124,8 @@ For Necromancer player add fog of war on the same radius if it is turn on in gam
 
 **Maintenance Cost**
 * 300 gold
+
+***
 
 ### ⛺ Outpost
 The army stationed at the outpost becomes the defender for all border lands within a radius of 4. <br>
@@ -133,6 +141,8 @@ If walls are present along the entire path between the outpost and the defending
 
 **Maintenance Cost**
 * 1000 gold
+
+***
 
 ### 🧱 Wall
 Defensive structure.
