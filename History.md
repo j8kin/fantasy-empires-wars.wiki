@@ -7,4 +7,5 @@ But Orrivane itself remembers. Lands bend to those who claim them: forests grant
 In later centuries came the Great Schism, when the Mage-Towers first rose. Each tower, bound to its color of mana, carved dominion into Orrivane’s veins. White towers shone like beacons on plains and mountains, Green towers pulsed in forests, Blue hummed in the hills, Red erupted from lava and volcano, and Black bled from swamps and deserts. Where towers stood, armies followed, and where armies clashed, the balance of Orrivane shifted.<br>
 Legends speak of entire regions changing allegiance not by conquest, but by the death of a single hero or the destruction of a single tower. For Orrivane does not forget, and its lands are ever hungry to choose new masters.<br>
 Now, the world stands again on the edge of upheaval. Strongholds rise in contested lands, heroes gather, and spells ripple across the map like thunder before a storm. Every alignment seeks dominion, every player of power believes they can tame Orrivane.<br>
-But those who listen to the wind, to the rivers, to the bones of mountains, know the truth: **Orrivane belongs to no one. It is eternal. It is alive. And it remembers.**<br>
+But those who listen to the wind, to the rivers, to the bones of mountains, know the truth:<br> 
+**Orrivane belongs to no one. It is eternal. It is alive. And it remembers...**<br>
