@@ -189,3 +189,76 @@ Regular army is a main force to rule the [Orrivane](History)
 </table>
 
 ## Heroes
+<table>
+  <tr>
+    <td colspan="3"><b> Non-magic Heroes </b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Fighter.png" width="120" alt="Fighter"/>
+    </td>
+    <td>
+      <h3>Fighter</h3>
+      <b>Build cost:</b> 1500 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 100 + < level >*20 💰<br>
+      <b>Alignment:</b> Neutral<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 30 + < level >*3<br>
+        <b>defense:</b> 3 + < level >*2<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 30 + < level >*3<br>
+        <b>health:</b> 18 + < level >*4<br>
+        <b>speed:</b> 4<br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Hummerlord.png" width="120" alt="Hummerlord"/>
+    </td>
+    <td>
+      <h3>Hummerlord</h3>
+      <b>Build cost:</b> 2000 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 150 + < level >*20 💰<br>
+      <b>Alignment:</b> Lawful<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 40 + < level >*3.5<br>
+        <b>defense:</b> 7 + < level >*3<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 40 + < level >*3.5<br>
+        <b>health:</b> 25 + < level >*5<br>
+        <b>speed:</b> 3<br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Ranger.png" width="120" alt="Ranger"/>
+    </td>
+    <td>
+      <h3>Ranger</h3>
+      <b>Build cost:</b> 2500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + < level >*20 💰<br>
+      <b>Alignment:</b> Lawful or Chaotic based on land type<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 30 + < level >*3<br>
+        <b>defense:</b> 3 + < level >*2<br>
+        <b>range:</b> 30 + < level >*0.5<br>
+        <b>range damage:</b> 30 + < level >*3<br>
+        <b>health:</b> 25 + < level >*5<br>
+        <b>speed:</b> 5<br>
+    </td>
+  </tr>
+</table>
