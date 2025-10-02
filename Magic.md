@@ -143,7 +143,7 @@ Mana is used to cast spells on the Game Map.
     </td>
     <td>
       <h3> Forge of War </h3>
-      Instantly recruits +20% of one of the units available in a territory with Barracks.<br>
+      Instantly recruits +33% of one of the unit types available to construction in a territory with Barracks.<br>
       <b>Mana cost:</b> 80
     </td>
   </tr>
