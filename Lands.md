@@ -91,7 +91,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Swamp</h3>
-      <b>Produce:</b> orcs<br>
+      <b>Produce:</b> orcs, ⭐Ogr<br>
       <b>Income:</b> 1100-1700
     </td>
   </tr>
