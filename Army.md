@@ -377,7 +377,7 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
     <td>
         <b>Characteristics:</b><br>
-        <b>attack:<b> use fireball<br>
+        <b>attack:</b> use fireball<br>
         <b>defense:</b> 20 + 2*lvl<br>
         <b>range:</b> 30 + 0.6*lvl<br>
         <b>range damage:</b> 40 + 4*lvl<br>
@@ -386,6 +386,32 @@ Regular army is a main force to rule the [Orrivane](History)
         Cast fireball. Damage all units in radius 2 from the target.<br> 
         Friendly fire (allied units and even Pyromancer itself get damage)<br>
         Destroy the obstacles on battlefield include buildings (wall, barracks etc)
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/necromancer.png" width="120" alt="Necromancer"/>
+    </td>
+    <td>
+      <h3> Necromancer </h3>
+      <b>Build cost:</b> 3500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Neutral<br>
+      <b>Blue Mana:<b> 1.8*lvl<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 15 + 1.5*lvl<br>
+        <b>defense:</b> 20 + 2*lvl<br>
+        <b>range:</b> 30 + 0.8*lvl<br>
+        <b>range damage:</b> 20 + 3*lvl<br>
+        <b>health:</b> 10 + 2.3*lvl<br>
+        <b>speed:</b> 2<br>
+        Cast plague. Damage all units in radius 2 from the target. Undead is not affected.<br> 
+        Friendly fire (allied units except Undead are affected)<br>
+        No line of sight (could cast beyond the obstacles)
     </td>
   </tr>
 </table>
