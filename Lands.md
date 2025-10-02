@@ -15,7 +15,31 @@ Every land produces gold for its owner.
 <table>
   <!-- Alignment header for first row -->
   <tr>
-    <td colspan="2"><b>Neutral Alignment</b></td>
+    <td colspan="2"><b>⚖️ Lawful Alignment</b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Mountains image"/>
+    </td>
+    <td>
+      <h3>Mountains</h3>
+      <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
+      <b>Income:</b> 2700-3400
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/greenforest.png" width="120" alt="Green Forest image"/>
+    </td>
+    <td>
+      <h3>Green Forest</h3>
+      <b>Produce:</b> elfs, ⭐Ranger<br>
+      <b>Income:</b> 2500-2800
+    </td>
+  </tr>
+  <!-- Alignment header for second row -->
+  <tr>
+    <td colspan="2"><b>⚪ Neutral Alignment</b></td>
   </tr>
   <tr>
     <td>
@@ -47,34 +71,9 @@ Every land produces gold for its owner.
       <b>Income:</b> 500-700
     </td>
   </tr>
-
-  <!-- Alignment header for second row -->
-  <tr>
-    <td colspan="2"><b>Lawful Alignment</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/mountains.png" width="120" alt="Mountains image"/>
-    </td>
-    <td>
-      <h3>Mountains</h3>
-      <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
-      <b>Income:</b> 2700-3400
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/map-tiles/greenforest.png" width="120" alt="Green Forest image"/>
-    </td>
-    <td>
-      <h3>Green Forest</h3>
-      <b>Produce:</b> elfs, ⭐Ranger<br>
-      <b>Income:</b> 2500-2800
-    </td>
-  </tr>
   <!-- Alignment header for third row -->
   <tr>
-    <td colspan="2"><b>Chaotic Alignment</b></td>
+    <td colspan="2"><b>☠️ Chaotic Alignment</b></td>
   </tr>
   <tr>
     <td>
