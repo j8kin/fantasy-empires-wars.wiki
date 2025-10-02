@@ -202,16 +202,16 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
-      <b>Maintenance cost:</b> 100 + < level >*20 💰<br>
+      <b>Maintenance cost:</b> 100 + 20*lvl 💰<br>
       <b>Alignment:</b> Neutral<br>
     </td>
     <td>
         <b>Characteristics:</b><br>
-        <b>attack:</b> 30 + < level >*3<br>
-        <b>defense:</b> 3 + < level >*2<br>
+        <b>attack:</b> 30 + 3*lvl<br>
+        <b>defense:</b> 3 + 2*lvl<br>
         <b>range:</b> 2<br>
-        <b>range damage:</b> 30 + < level >*3<br>
-        <b>health:</b> 18 + < level >*4<br>
+        <b>range damage:</b> 30 + 3*lvl<br>
+        <b>health:</b> 18 + 4*lvl<br>
         <b>speed:</b> 4<br>
         Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
     </td>
@@ -225,16 +225,16 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Build cost:</b> 2000 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
-      <b>Maintenance cost:</b> 150 + < level >*20 💰<br>
+      <b>Maintenance cost:</b> 150 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br>
     </td>
     <td>
         <b>Characteristics:</b><br>
-        <b>attack:</b> 40 + < level >*3.5<br>
-        <b>defense:</b> 7 + < level >*3<br>
+        <b>attack:</b> 40 + 3.5*lvl<br>
+        <b>defense:</b> 7 + 3*lvl<br>
         <b>range:</b> 2<br>
-        <b>range damage:</b> 40 + < level >*3.5<br>
-        <b>health:</b> 25 + < level >*5<br>
+        <b>range damage:</b> 40 + 3.5*lvl<br>
+        <b>health:</b> 25 + 5*lvl<br>
         <b>speed:</b> 3<br>
         Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
     </td>
@@ -253,11 +253,11 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
     <td>
         <b>Characteristics:</b><br>
-        <b>attack:</b> 70 + < level >*2<br>
-        <b>defense:</b> 30 + < level >*2<br>
+        <b>attack:</b> 70 + 2*lvl<br>
+        <b>defense:</b> 30 + 2*lvl<br>
         <b>range:</b> 2<br>
-        <b>range damage:</b> 70 + < level >*2<br>
-        <b>health:</b> 40 + < level >*5<br>
+        <b>range damage:</b> 70 + 2*lvl<br>
+        <b>health:</b> 40 + 5*lvl<br>
         <b>speed:</b> 2<br>
         Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
     </td>
@@ -271,17 +271,71 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Build cost:</b> 2500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
-      <b>Maintenance cost:</b> 200 + < level >*20 💰<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful or Chaotic based on land type<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
-        <b>attack:</b> 30 + < level >*3<br>
-        <b>defense:</b> 3 + < level >*2<br>
-        <b>range:</b> 30 + < level >*0.5<br>
-        <b>range damage:</b> 30 + < level >*3<br>
-        <b>health:</b> 25 + < level >*5<br>
+        <b>attack:</b> 30 + 3*lvl<br>
+        <b>defense:</b> 3 + 2*lvl<br>
+        <b>range:</b> 30 + 0.5*lvl<br>
+        <b>range damage:</b> 30 + 3*lvl<br>
+        <b>health:</b> 25 + 5*lvl<br>
         <b>speed:</b> 5<br>
     </td>
   </tr>
+  <tr>
+    <td colspan="3"><b> Magic Heroes </b></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Cleric.png" width="120" alt="Cleric"/>
+    </td>
+    <td>
+      <h3>Cleric</h3>
+      <b>Build cost:</b> 3500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Lawful<br>
+      <b>White Mana:<b> 1*lvl<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 25 + 2*lvl<br>
+        <b>defense:</b> 7 + 2*lvl<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 25 + 2*lvl<br>
+        <b>health:</b> 18 + 4*lvl<br>
+        <b>speed:</b> 4<br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) <br>
+        Bless all units in range 20 (?), the do max damage (?)
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Druid.png" width="120" alt="Druid"/>
+    </td>
+    <td>
+      <h3>Druid</h3>
+      <b>Build cost:</b> 3500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Lawful<br>
+      <b>White Mana:<b> 1.2*lvl<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 20 + 2*lvl<br>
+        <b>defense:</b> 4 + 2*lvl<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 20 + 2*lvl<br>
+        <b>health:</b> 15 + 3.8*lvl<br>
+        <b>speed:</b> 4<br>
+        Could kill in Range 2 up to 6 unit in front in two rows by magical damage <br>
+        Hast ( + 1 speed) all units in range 20 (?)
+    </td>
+  </tr>
+
 </table>
