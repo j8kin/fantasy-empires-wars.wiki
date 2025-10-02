@@ -4,7 +4,7 @@ There are two types of units available in the game: regular and Heroes.
 Regular army is a main force to rule the [Orrivane](Lore)
 <table>
   <tr>
-    <td colspan="2"><b> Melee combat units </b></td>
+    <td colspan="3"><b> Melee combat units </b></td>
   </tr>
   <tr>
     <td>
