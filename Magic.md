@@ -13,65 +13,202 @@ The main producers of mana are Mages. Each Mage generates a certain amount of ma
 
 # 🔮 Mana Usage
 Mana is used to cast spells on the Game Map.
-## ⚪ White Mana
-### Turn Undead
-Turns undead on the selected land. The number of undead affected depends on the maximum Cleric level under the player’s control.<br>
-**Mana cost:** 0
-### View Territory
-Reveals information about an opponent’s territory (units including heroes, buildings, and troop movements this turn).<br>
-**Mana cost:** 25 (?)
-### Blessing of Protection
-Increases defense of all units on a territory for 2 turns (+20%).<br>
-**Mana cost:** 40 (?)
-### Heal Wounded
-Restores 20–30% of lost units after battle (cannot resurrect heroes).<br>
-**Mana cost:** 60
-## 🔵 Blue Mana
-### Illusion Army
-Creates fake army markers on the map for 3 turns (disappear if attacked).<br>
-**Mana cost:** 25
-### Teleport
-Instantly move one army to a friendly stronghold on players choice.<br>
-**Mana cost:** 100
-### Tornado
-Kills 20–35% of all troops. Heroes may also be killed depending on their level (the higher the level, the lower the chance).<br>
-**Mana cost:** 50 (?)
-## 🟢 Green Mana
-### Entangling Roots
-Enemy army on a territory cannot move for 1 turn.<br>
-**Mana cost:** 40
-### Fertile Lands
-Increase gold production of one land by +50% for 3 turns.<br>
-**Mana cost:** 50
-### Beast Attack
-Kills 15–25% of all troops. Heroes may also be killed depending on their level.<br>
-**Mana cost:** 50 (?)
-### Earthquake
-Kills 10–20% of all troops. Heroes may also be killed depending on their level.<br>
-There is a 40% chance that a building on the territory will be destroyed.<br>
-**Mana cost:** 100 (?)
-## 🔴 Red Mana
-### Firestorm
-Damages units in three adjacent lands at once (15–20% each).<br>
-**Mana cost:** 120
-### Forge of War
-Instantly recruits +20% of one of the units available in a territory with Barracks.
-**Mana cost:** 80
-### Meteor Shower
-Kills 35–45% of all troops. Heroes may also be killed depending on their level.<br>
-There is a 50% chance that a building on the territory will be destroyed.<br>
-**Mana cost:** 100 (?)
-## ⚫ Black Mana
-### Corruption
-Converts neutral land into chaotic land (if no stronghold present). Only 6 (? probably depends on map size) Lands during the game could be converted<br>
-**Mana cost:** 200
-### Raise Dead Hero
-Revives one fallen Hero as an Undead Hero (loses original alignment). The level would be the same. Hero die in quest also could be revived <br>
-**Mana cost:** 150
-### Summon Undead
-Summons 30–60 undead troops depending on the maximum Necromancer level.<br>
-**Mana cost:** 25 (?)
-### Plague
-Kills 25–40% of all troops. Heroes may also be killed depending on their level.<br>
-**Mana cost:** 75 (?)
-
+<table>
+  <tr>
+    <td colspan="2"><h2>⚪ White Mana</h2></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/turn-undead.png" width="150" alt="Turn Undead"/>
+    </td>
+    <td>
+      <h3>Turn Undead</h3>
+      Turns undead on the selected land. The number of undead affected depends on the maximum Cleric level under the player’s control.<br>
+      <b>Mana cost:</b> 0
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/view.png" width="150" alt="View Territory"/>
+    </td>
+    <td>
+      <h3>View Territory</h3>
+      Reveals information about an opponent’s territory (units including heroes, buildings, and troop movements this turn).<br>
+      <b>Mana cost:</b> 25
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/blessing.png" width="150" alt="Blessing of Protection"/>
+    </td>
+    <td>
+      <h3>Blessing of Protection</h3>
+      Increases defense of all units on a territory for 2 turns (+20%).<br>
+      <b>Mana cost:</b> 40
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/heal.png" width="150" alt="Heal Wounded"/>
+    </td>
+    <td>
+      <h3>Heal Wounded</h3>
+      Restores 20–30% of lost units after battle (cannot resurrect heroes).<br>
+      <b>Mana cost:</b> 60
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>🔵 Blue Mana</h2></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/illusion.png" width="150" alt="Illusion Army"/>
+    </td>
+    <td>
+      <h3>Illusion Army</h3>
+      Creates fake army markers on the map for 3 turns (disappear if attacked).<br>
+      <b>Mana cost:</b> 25
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/teleport.png" width="150" alt="Teleport"/>
+    </td>
+    <td>
+      <h3> Teleport </h3>
+      Instantly move one army to a friendly stronghold on players choice.<br>
+      <b>Mana cost:</b> 100
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/tornado.png" width="150" alt="Tornado"/>
+    </td>
+    <td>
+      <h3> Tornado </h3>
+      Kills 20–35% of all troops. Heroes may also be killed depending on their level (the higher the level, the lower the chance).<br>
+      <b>Mana cost:</b> 50
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>🟢 Green Mana</h2></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/fertile-lands.png" width="150" alt="Fertile Lands"/>
+    </td>
+    <td>
+      <h3>Fertile Lands</h3>
+      Increase gold production o lands in radius 1 by +50% for 3 turns.<br>
+      <b>Mana cost:</b> 40
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/roots.png" width="150" alt="Entangling Roots"/>
+    </td>
+    <td>
+      <h3>Entangling Roots</h3>
+      Enemy army on a territory cannot move for 1 turn.<br>
+      <b>Mana cost:</b> 100
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/beast.png" width="150" alt="Beast Attack"/>
+    </td>
+    <td>
+      <h3>Beast Attack</h3>
+      Kills 15–25% of all troops. Heroes may also be killed depending on their level.<br>
+      <b>Mana cost:</b> 70
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/earthquake.png" width="150" alt="Earthquake"/>
+    </td>
+    <td>
+      <h3> Earthquake </h3>
+      Kills 10–20% of all troops. Heroes may also be killed depending on their level.<br>
+      There is a 40% chance that a building on the territory will be destroyed.<br>
+      <b>Mana cost:</b> 100
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>🔴 Red Mana</h2></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/forge-of-war.png" width="150" alt="Forge of War"/>
+    </td>
+    <td>
+      <h3> Forge of War </h3>
+      Instantly recruits +20% of one of the units available in a territory with Barracks.<br>
+      <b>Mana cost:</b> 80
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/firestorm.png" width="150" alt="Firestorm"/>
+    </td>
+    <td>
+      <h3> Firestorm </h3>
+      Damages units in radius 1 lands at once (15–20% each).<br>
+      <b>Mana cost:</b> 100
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/meteor.png" width="150" alt="Meteor Shower"/>
+    </td>
+    <td>
+      <h3> Meteor Shower </h3>
+      Kills 35–45% of all troops. Heroes may also be killed depending on their level.<br>
+      There is a 50% chance that a building on the territory will be destroyed.<br>
+      <b>Mana cost:</b> 120
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2"><h2>⚫ Black Mana</h2></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/corruption.png" width="150" alt="Corruption"/>
+    </td>
+    <td>
+      <h3> Corruption </h3>
+      Converts neutral land into chaotic land (if no stronghold present). Only 6 (? probably depends on map size) Lands during the game could be converted<br>
+      <b>Mana cost:</b> 200
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/raise.png" width="150" alt="Raise Dead Hero"/>
+    </td>
+    <td>
+      <h3> Raise Dead Hero </h3>
+      Revives one fallen Hero as an Undead Hero (loses original alignment). The level would be the same. Hero die in quest also could be revived <br>
+      <b>Mana cost:</b> 150
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/summon.png" width="150" alt="Summon Undead"/>
+    </td>
+    <td>
+      <h3> Summon Undead </h3>
+      Summons 30–60 undead troops depending on the maximum Necromancer level.<br>
+      <b>Mana cost:</b> 25
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/plague.png" width="150" alt="Plague"/>
+    </td>
+    <td>
+      <h3> Plague </h3>
+      Kills 25–40% of all troops. Heroes may also be killed depending on their level.<br>
+      <b>Mana cost:</b> 75
+    </td>
+  </tr>
+</table>
