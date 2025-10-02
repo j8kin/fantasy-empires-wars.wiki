@@ -298,7 +298,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br>
-      <b>White Mana:<b> 1*lvl<br> 
+      <b>White Mana:</b> 1*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -323,7 +323,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br>
-      <b>Green Mana:<b> 1.2*lvl<br> 
+      <b>Green Mana:</b> 1.2*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -348,7 +348,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Neutral<br>
-      <b>Blue Mana:<b> 1.4*lvl<br> 
+      <b>Blue Mana:</b> 1.4*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -372,8 +372,8 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Blue Mana:<b> 1.6*lvl<br> 
+      <b>Alignment:</b> Chaotic<br>
+      <b>Red Mana:</b> 1.6*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -398,8 +398,8 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Blue Mana:<b> 1.8*lvl<br> 
+      <b>Alignment:</b> Chaotic<br>
+      <b>Blue Mana:</b> 1.8*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
