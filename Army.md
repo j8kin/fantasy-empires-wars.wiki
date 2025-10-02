@@ -14,10 +14,10 @@ Regular army is a main force to rule the [Orrivane](Lore)
       <h3>Warriors</h3>
       <b>Build cost:</b> 500 💰<br>
       <b>Units in recruitment slot:</b> 20<br>
-      <b>Maintenance cost:</b> 2 💰<br>
+      <b>Maintenance cost:</b> 2 💰<br><br>
     </td>
     <td>
-        Characteristics:<br>
+        <b>Characteristics:</b><br>
         <b>attack:</b> 8<br>
         <b>defense:</b> 6<br>
         <b>health:</b> 25<br>
