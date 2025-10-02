@@ -241,6 +241,29 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Ogr.png" width="120" alt="Ogr"/>
+    </td>
+    <td>
+      <h3>Ogr</h3>
+      <b>Build cost:</b> 1700 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 80 + < level >*15 💰<br>
+      <b>Alignment:</b> Chaotic<br>
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 70 + < level >*2<br>
+        <b>defense:</b> 30 + < level >*2<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 70 + < level >*2<br>
+        <b>health:</b> 40 + < level >*5<br>
+        <b>speed:</b> 2<br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
+    </td>
+  </tr>
+  <tr>
+    <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Ranger.png" width="120" alt="Ranger"/>
     </td>
     <td>
