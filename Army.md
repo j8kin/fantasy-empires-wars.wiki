@@ -399,7 +399,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Chaotic<br>
-      <b>Blue Mana:</b> 1.8*lvl<br> 
+      <b>Black Mana:</b> 1.8*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
