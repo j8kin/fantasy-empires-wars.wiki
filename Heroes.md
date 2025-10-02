@@ -18,7 +18,7 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
         A noble paladin who has sworn to protect the innocent and uphold justice across the realm.<br><br>
 
 Born among the golden plains of Orrivane, he rose to knighthood through unwavering devotion to justice rather than ambition. His presence on the battlefield inspires courage, as if his very shield wards allies from despair. Though stern in duty, he carries deep compassion for the weak and downtrodden, often choosing mercy where others would strike. To friend and foe alike, Alaric is not merely a warrior, but a living symbol of the unyielding strength of righteousness.<br><br>
-<b>"A knight's true strength lies not in his sword, but in the hearts of those who believe in justice.", Alaric the Bold
+<b>"A knight's true strength lies not in his sword, but in the hearts of those who believe in justice."</b>, Alaric the Bold
     </td>
   </tr>
   <tr>
@@ -37,7 +37,7 @@ Born among the golden plains of Orrivane, he rose to knighthood through unwaveri
         A powerful sorceress who seeks forbidden knowledge and commands dark magic.<br><br>
 
 A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. Once a renowned mage of Orrivane’s ancient academies, her hunger for eternal knowledge led her into the embrace of death itself. Her magic flows from the deepest shadows, commanding legions of the restless dead and twisting the land with her will. Morgana’s presence chills the battlefield—her voice whispers promises of power and despair in equal measure. To her followers, she is an immortal teacher of the dark arts; to her enemies, she is terror incarnate, a reminder that death is not the end but her dominion.<br><br>
-<b>Life is but the first chapter of existence, and I have read them all.", Shadowweaver
+<b>Life is but the first chapter of existence, and I have read them all."</b>, Shadowweaver
     </td>
   </tr>
   <tr>
@@ -56,7 +56,7 @@ A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. O
         A dwarven smith-warrior who values craftsmanship and honor above all else.<br><br>
 
 Forged in the blazing heart of his ancestral forges deep within the mountains of Orrivane. Known equally for his unbreakable shield and unmatched craftsmanship, Thorin believes that every strike of a hammer and every swing of an axe must carry the weight of honor. He serves neither light nor darkness, but instead upholds the traditions of his kin, defending dwarven halls and their treasures with unyielding resolve. His armor and weapons are said to bear runes of protection, etched by his own steady hand in molten steel. To allies, Thorin is a steadfast guardian and master craftsman; to foes, he is an immovable wall of steel and stone.<br><br>
-<b>"What is built with honor endures forever, but what threatens my kin crumbles to dust.", Ironforge
+<b>"What is built with honor endures forever, but what threatens my kin crumbles to dust."</b>, Ironforge
     </td>
   </tr>
   <tr>
@@ -94,7 +94,7 @@ Sworn to guard the timeless forests of Orrivane where every tree whispers the me
         A brutal orc warlord who leads through fear and seeks to conquer all lands.<br><br>
 
 In the blood-soaked battlefields of the eastern steppes, where the weak fall like autumn leaves, Grimjaw carved his legend with bone and steel. This massive orc warlord bears scars that tell stories of a hundred conquests, each mark a testament to his brutal ascension through the ranks of his warband. His tusks, filed to razor points, gleam with the promise of violence, while his eyes burn with an insatiable hunger for dominion that no amount of conquered territory can satisfy.<br><br>
-<b>"Fear is the only currency that never loses its value" Grimjaw</b>
+<b>"Fear is the only currency that never loses its value"</b> Grimjaw
     </td>
   </tr>
 
