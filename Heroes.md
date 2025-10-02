@@ -37,7 +37,7 @@ Born among the golden plains of Orrivane, he rose to knighthood through unwaveri
         A powerful sorceress who seeks forbidden knowledge and commands dark magic.<br><br>
 
 A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. Once a renowned mage of Orrivane’s ancient academies, her hunger for eternal knowledge led her into the embrace of death itself. Her magic flows from the deepest shadows, commanding legions of the restless dead and twisting the land with her will. Morgana’s presence chills the battlefield—her voice whispers promises of power and despair in equal measure. To her followers, she is an immortal teacher of the dark arts; to her enemies, she is terror incarnate, a reminder that death is not the end but her dominion.<br><br>
-<b>"Life is but the first chapter of existence, and I have read them all."</b>, Morgana Shadowweaver
+<b>"Life is but the first chapter of existence."</b>, Morgana Shadowweaver
     </td>
   </tr>
   <tr>
