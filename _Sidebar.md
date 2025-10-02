@@ -12,7 +12,7 @@
  
 ## Lore
 - [History](History)
-- [Factions](Factions)
+- [Factions](Heroes)
 
 ## Development
 - [Setup Guide](Setup)
