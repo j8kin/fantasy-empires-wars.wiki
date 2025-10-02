@@ -289,7 +289,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Cleric.png" width="120" alt="Cleric"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/cleric.png" width="120" alt="Cleric"/>
     </td>
     <td>
       <h3>Cleric</h3>
@@ -314,7 +314,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/Druid.png" width="120" alt="Druid"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/druid.png" width="120" alt="Druid"/>
     </td>
     <td>
       <h3>Druid</h3>
@@ -323,7 +323,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br>
-      <b>White Mana:<b> 1.2*lvl<br> 
+      <b>Green Mana:<b> 1.2*lvl<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
@@ -333,9 +333,59 @@ Regular army is a main force to rule the [Orrivane](History)
         <b>range damage:</b> 20 + 2*lvl<br>
         <b>health:</b> 15 + 3.8*lvl<br>
         <b>speed:</b> 4<br>
-        Could kill in Range 2 up to 6 unit in front in two rows by magical damage <br>
+        Could kill in Range 2 up to 6 unit in front in two rows by magical damage (it means that enemy defense take in account in half less) <br>
         Hast ( + 1 speed) all units in range 20 (?)
     </td>
   </tr>
-
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/enchanter.png" width="120" alt="Enchanter"/>
+    </td>
+    <td>
+      <h3>Enchanter</h3>
+      <b>Build cost:</b> 3500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Neutral<br>
+      <b>Blue Mana:<b> 1.4*lvl<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 15 + 2.4*lvl<br>
+        <b>defense:</b> 20 + 2*lvl<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 35 + 3*lvl<br>
+        <b>health:</b> 15 + 3.5*lvl<br>
+        <b>speed:</b> 3<br>
+        Range attack is an Ice-Bolt. All units in range 1 around the target lost -1 speed for 5-10 seconds (?)<br>
+        Ice-bolt not fire throw the obstacles (trees, walls, buildings etc)
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/units/pyromancer.png" width="120" alt="Pyromancer"/>
+    </td>
+    <td>
+      <h3> Pyromancer </h3>
+      <b>Build cost:</b> 3500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Neutral<br>
+      <b>Blue Mana:<b> 1.6*lvl<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:<b> use fireball<br>
+        <b>defense:</b> 20 + 2*lvl<br>
+        <b>range:</b> 30 + 0.6*lvl<br>
+        <b>range damage:</b> 40 + 4*lvl<br>
+        <b>health:</b> 10 + 2.5*lvl<br>
+        <b>speed:</b> 2<br>
+        Cast fireball. Damage all units in radius 2 from the target.<br> 
+        Friendly fire (allied units and even Pyromancer itself get damage)<br>
+        Destroy the obstacles on battlefield include buildings (wall, barracks etc)
+    </td>
+  </tr>
 </table>
