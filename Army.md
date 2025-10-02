@@ -1,7 +1,7 @@
 The strength of an empire is in its army.
 There are two types of units available in the game: regular and Heroes.
 ## Regulars
-Regular army is a main force to rule the [Orrivane](Lore)
+Regular army is a main force to rule the [Orrivane](History)
 <table>
   <tr>
     <td colspan="3"><b> Melee combat units </b></td>
