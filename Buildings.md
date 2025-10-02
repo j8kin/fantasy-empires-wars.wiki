@@ -59,9 +59,17 @@ Trains units for the player’s army.
 **Maintenance Cost**
 * 1000 gold
  
+**Recrute**
+* Three recruitment slots
+* Recruitment time: 
+  * Melee combat units: 1 turn - 20 units
+  * Range combat units: 2 turns - 20 units
+  * War machines (Ballista/Catapult): 3 turns - 1 unit
+  * Melee Hero: 2 turns - 1 unit
+
 ### 🔮 Mage-Tower
 Magic Heroes can be recruited only in the Mage-Tower.
-* Available heroes depend on the Land Type (see [Lands](https://github.com/j8kin/fantasy-empires-wars/wiki/Buildings/Lands)) and the Player’s Alignment.
+* Available heroes depend on the Land Type (see [Lands](Lands)) and the Player’s Alignment.
 * There are five types of Mage-Towers: White, Green, Blue, Red, Black.
 
 **Alignment Restrictions**
@@ -96,6 +104,10 @@ Magic Heroes can be recruited only in the Mage-Tower.
 
 **Maintenance Cost**
 * 2000 gold
+
+**Recrute**
+* One recruitment slot
+* Recruitment time: 3 turn
 
 ### 🛡️ Watch Tower
 Provides vision over neighboring territories in Radius 3 (?). <br>
