@@ -19,7 +19,7 @@ Dive into the core mechanics and systems that drive the game experience.
 Explore the rich world and backstory of Fantasy Empires Wars.
 
 - **[History](History)** - Chronicles of the world's past events
-- **[Factions](Factions)** - The major powers and their characteristics
+- **[Factions](Heroes)** - The major powers and their characteristics
 
 ### 🛠️ Development
 Resources for contributors and developers.
