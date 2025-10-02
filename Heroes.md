@@ -154,4 +154,62 @@ Cast out from the shadowed spires of her ancestral realm for crimes too cunning 
 <b>"Honor is a luxury only the naive can afford."</b>, Elara Starshot
     </td>
   </tr>
+  <tr>
+    <td colspan="3">⚖️ <b>Marcus the Divine</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/cleric.png" width="200" alt="Marcus the Divine"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Lawful<br>
+      <b>Race:</b> Human<br>
+      <b>Type:</b> Cleric<br>
+    </td>
+    <td>
+        A devoted priest who spreads hope and healing throughout the lands.<br><br>
+
+Orphaned by plague in the war-torn villages of Orrivane's borderlands, Marcus found salvation not in vengeance but in the gentle hands of temple healers who taught him that suffering could be transformed into compassion. This humble servant of the divine has walked countless miles across the realm, his weathered boots carrying him to every corner where pain dwells and hope has grown thin. His prayers rise like incense to the heavens, drawing down celestial grace that flows through his calloused hands to mend not only broken bodies, but shattered spirits yearning for renewal.<br><br>
+<b>"Faith without action is merely noise."</b>, Marcus the Divine
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">⚪ <b>Lydia Moonwhisper</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/clericW2.png" width="200" alt="Lydia Moonwhisper"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Neutral<br>
+      <b>Race:</b> Human<br>
+      <b>Type:</b> Cleric<br>
+    </td>
+    <td>
+        A compassionate healer who tends to the wounded with divine grace.<br><br>
+
+Touched by divine visions during a fever dream that nearly claimed her life as a child, Lydia awakened with the ability to hear the silent pleas of those who suffer beyond mortal remedy. This gentle soul found her calling not in grand temples or mighty congregations, but in the quiet moments between heartbeats where pain transforms into peace. Her healing touch carries the tender mercy of moonlight on still water, offering solace to all who seek it regardless of their allegiance or past transgressions, for she sees only the universal need for compassion in a world too familiar with wounds.<br><br>
+<b>"The moon shines equally upon saint and sinner"</b>, Lydia Moonwhisper
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">⚪ <b>Elderoak the Wise</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/druid.png" width="200" alt="Elderoak the Wise"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Neutral<br>
+      <b>Race:</b> Elf<br>
+      <b>Type:</b> Druid<br>
+    </td>
+    <td>
+        An ancient druid who maintains the balance between civilization and nature.<br><br>
+
+When the first cities began to rise from Orrivane's pristine wilderness, Elderoak stood witness as saplings grew into mighty oaks around the expanding stones of civilization. This ancient keeper of the old ways has watched kingdoms flourish and crumble like seasonal leaves, his ageless eyes reflecting the slow wisdom of forests that measure time in centuries rather than heartbeats. Neither friend nor foe to progress, he walks the delicate line between wild growth and ordered cultivation, ensuring that neither force overwhelms the other in the eternal dance of balance that sustains all life.<br><br>
+<b>"The tree that bends with the storm survives"</b>, Elderoak the Wise
+    </td>
+  </tr>
+
 </table>
