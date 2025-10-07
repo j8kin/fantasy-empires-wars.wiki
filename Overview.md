@@ -91,32 +91,3 @@ Also you may send a Hero into a hero-quest (TBD: right now not clear how it woul
 
 TBD: right now not clear how it would be implemented
 
-## Mana
-
-There are five sources of mana which produced by Mages:
-
-- White Mana (Cleric)
-- Black Mana (Necromancer)
-- Blue Mana (Enchanter)
-- Red Mana (Pyromancer)
-- Green Mana (Druid)
-
-Each Mage produces mana based on their level (formula TBD)
-
-### Mana Usage
-
-- White Spells
-  - Kill undead (spell point: TBD, Kill: TBD undead units)
-  - etc
-- Black Spells
-  - Turn Undead (spell points: TBD, raise: TBD undead units)
-  - etc
-- Blue Spells
-  - Hurricane (sp: TBD, 10% chance to destroy building + 5% units killed)
-  - etc
-- Red Spells
-  - Meteor Storm (sp: TBD, 50% chance to destroy the building + 15% units killed)
-  - etc
-- Green Spells
-  - Reveal (sp: TBD, remove fog of war for one turn for radius 3 not far from land under your control)
-  - etc
