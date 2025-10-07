@@ -15,7 +15,14 @@ The main producers of mana are Mages. Each Mage generates a certain amount of ma
 Mana is used to cast spells on the Game Map.
 <table>
   <tr>
-    <td colspan="2"><h2>⚪ White Mana</h2></td>
+    <td colspan="2">
+      <h2>⚪ White Mana - The Radiance of Aether</h2>
+<b>Essence:</b> Divine order, protection, purity, justice.<br>
+<b>Source:</b> Flows from the celestial realm where the veil between Orrivane and the Aether is thin — sacred plains, high mountains, and holy ruins.<br>
+<b>Manifestation:</b> Light descends as shimmering halos, feathered motes of radiance, or runes carved by invisible hands.<br>
+<b>Visual Motif:</b> Sunlight piercing clouds, ethereal silhouettes, radiant wings, glowing protective circles.<br>
+<b>Theme in the world:</b> Used by clerics and paladins — the power of healing, cleansing, and divine judgment.<br>
+    </td>
   </tr>
   <tr>
     <td>
@@ -58,7 +65,14 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h2>🔵 Blue Mana</h2></td>
+    <td colspan="2">
+      <h2>🔵 Blue Mana — The Breath of the Deep</h2>
+<b>Essence:</b> Knowledge, illusion, foresight, control.<br>
+<b>Source:</b> Born from the depths of oceans, ancient lakes, and forgotten ruins beneath the waves — the memories of Orrivane’s first age linger here.<br>
+<b>Manifestation:</b> Mist, rippling water reflections, floating orbs of light — whispers of unseen minds.<br>
+<b>Visual Motif:</b> Waves bending reality, glassy eyes, spiraling runes of water and air, mirrors.<br>
+<b>Theme in the world:</b> Power of manipulation and insight — used to bend perception, control weather, and see distant lands.<br>
+    </td>
   </tr>
   <tr>
     <td>
@@ -91,7 +105,14 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h2>🟢 Green Mana</h2></td>
+    <td colspan="2">
+      <h2>🟢 Green Mana — The Heart of Life</h2>
+<b>Essence:</b> Growth, balance, primal nature, renewal.<br>
+<b>Source:</b> Drawn from the roots of Orrivane itself — ancient forests, groves, and the pulse of the earth.<br>
+<b>Manifestation:</b> Vines that grow in seconds, pollen-like lights swirling in the air, animal spirits taking shape.<br>
+<b>Visual Motif:</b> Verdant tendrils, glowing seeds, deer-shaped spirits, moss-covered stones that hum softly.<br>
+<b>Theme in the world:</b> The cycle of life — druids and rangers channel it to heal the wild or awaken beasts.<br>
+    </td>
   </tr>
   <tr>
     <td>
@@ -135,7 +156,14 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h2>🔴 Red Mana</h2></td>
+    <td colspan="2">
+      <h2>🔴 Red Mana — The Ember of Fury</h2>
+<b>Essence:</b> Passion, chaos, fire, destruction, transformation.<br>
+<b>Source:</b> Erupts from the volcanic veins of Orrivane, where fire elementals and molten spirits slumber.<br>
+<b>Manifestation:</b> Sparks that dance like living things, cracks in the air glowing with heat, storms of ash.<br>
+<b>Visual Motif:</b> Flaming hands, molten runes, crimson lightning, molten rivers carving new paths.<br>
+<b>Theme in the world:</b> For those who thrive in conflict — pyromancers and warlords who wield destruction and courage as one.<br>
+    </td>
   </tr>
   <tr>
     <td>
@@ -169,7 +197,14 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td colspan="2"><h2>⚫ Black Mana</h2></td>
+    <td colspan="2">
+      <h2>⚫ Black Mana — The Veil of Shadows</h2>
+<b>Essence:</b> Death, ambition, decay, forbidden power, rebirth through ruin.<br>
+<b>Source:</b> Seeps from swamps, graveyards, and the lingering echoes of souls who defied fate.<br>
+<b>Manifestation:</b> Shadowy mist, skeletal trees, eyes glowing in darkness, ravens circling unseen.<br>
+<b>Visual Motif:</b> Necrotic vines, spectral skulls, black candles burning with violet flame.<br>
+<b>Theme in the world:</b> The essence of necromancy and manipulation of life and death — power at any cost.<br>
+    </td>
   </tr>
   <tr>
     <td>
