@@ -42,7 +42,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>View Territory</h3>
       Reveals information about an opponent’s territory (units including heroes, buildings, and troop movements this turn).<br>
-      <b>Mana cost:</b> 25
+      <b>Mana cost:</b> 25<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -53,7 +53,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Blessing of Protection</h3>
       Increases defense of all units on a territory for 2 turns (+20%).<br>
-      <b>Mana cost:</b> 40
+      <b>Mana cost:</b> 40<br>
       <b>Apply:</b> Player (? maybe both? for example help ally)
     </td>
   </tr>
@@ -64,7 +64,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Heal Wounded</h3>
       Restores 20–30% of lost units after battle (cannot resurrect heroes).<br>
-      <b>Mana cost:</b> 60
+      <b>Mana cost:</b> 60<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -85,7 +85,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Illusion Army</h3>
       Creates fake army markers on the map for 3 turns (disappear if attacked).<br>
-      <b>Mana cost:</b> 25
+      <b>Mana cost:</b> 25<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -96,7 +96,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Teleport </h3>
       Instantly move one army to a friendly stronghold on players choice.<br>
-      <b>Mana cost:</b> 100
+      <b>Mana cost:</b> 100<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -107,7 +107,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Tornado </h3>
       Kills 20–35% of all troops. Heroes may also be killed depending on their level (the higher the level, the lower the chance).<br>
-      <b>Mana cost:</b> 50
+      <b>Mana cost:</b> 50<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -128,7 +128,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Fertile Lands</h3>
       Increase gold production o lands in radius 1 by +50% for 3 turns.<br>
-      <b>Mana cost:</b> 40
+      <b>Mana cost:</b> 40<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -139,7 +139,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Entangling Roots</h3>
       Enemy army on a territory cannot move for 1 turn.<br>
-      <b>Mana cost:</b> 100
+      <b>Mana cost:</b> 100<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -150,7 +150,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3>Beast Attack</h3>
       Kills 15–25% of all troops. Heroes may also be killed depending on their level.<br>
-      <b>Mana cost:</b> 70
+      <b>Mana cost:</b> 70<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -162,7 +162,7 @@ Mana is used to cast spells on the Game Map.
       <h3> Earthquake </h3>
       Kills 10–20% of all troops. Heroes may also be killed depending on their level.<br>
       There is a 40% chance that a building on the territory will be destroyed.<br>
-      <b>Mana cost:</b> 100
+      <b>Mana cost:</b> 100<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -183,7 +183,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Forge of War </h3>
       Instantly recruits +33% of one of the unit types available to construction in a territory with Barracks.<br>
-      <b>Mana cost:</b> 80
+      <b>Mana cost:</b> 80<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -194,7 +194,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Firestorm </h3>
       Damages units in radius 1 lands at once (15–20% each).<br>
-      <b>Mana cost:</b> 100
+      <b>Mana cost:</b> 100<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -206,7 +206,7 @@ Mana is used to cast spells on the Game Map.
       <h3> Meteor Shower </h3>
       Kills 35–45% of all troops. Heroes may also be killed depending on their level.<br>
       There is a 50% chance that a building on the territory will be destroyed.<br>
-      <b>Mana cost:</b> 120
+      <b>Mana cost:</b> 120<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
@@ -227,7 +227,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Corruption </h3>
       Converts neutral land into chaotic land (if no stronghold present). Only 6 (? probably depends on map size) Lands during the game could be converted<br>
-      <b>Mana cost:</b> 200
+      <b>Mana cost:</b> 200<br>
       <b>Apply:</b> All players
     </td>
   </tr>
@@ -238,7 +238,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Raise Dead Hero </h3>
       Revives one fallen Hero as an Undead Hero (loses original alignment). The level would be the same. Hero die in quest also could be revived <br>
-      <b>Mana cost:</b> 150
+      <b>Mana cost:</b> 150<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -249,7 +249,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Summon Undead </h3>
       Summons 30–60 undead troops depending on the maximum Necromancer level.<br>
-      <b>Mana cost:</b> 25
+      <b>Mana cost:</b> 25<br>
       <b>Apply:</b> Player
     </td>
   </tr>
@@ -260,7 +260,7 @@ Mana is used to cast spells on the Game Map.
     <td>
       <h3> Plague </h3>
       Kills 25–40% of all troops. Heroes may also be killed depending on their level.<br>
-      <b>Mana cost:</b> 75
+      <b>Mana cost:</b> 75<br>
       <b>Apply:</b> Opponent
     </td>
   </tr>
