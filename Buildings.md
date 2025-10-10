@@ -14,9 +14,29 @@ Buildings play a very important role in the game.
 * Non-Player alignment penalty cost +5000 gold
 
 ## Building Types
-### 🏰 Stronghold
-**Main building of a territory.**
-Essential for controlling the territory.
+<table>
+  <tr>
+    <td colspan="2">
+      <h3>Stronghold</h3>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/stronghold.png" width="150" alt="Stronghold"/>
+    </td>
+    <td>  
+      <b>Main building of a territory.</b><br>
+      Essential for controlling the territory.<br><br>
+      <b>Build Cost</b><br>
+      15000 gold<br>
+      <b>Maintenance Cost</b><br>
+      no maintenance cost
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+<b>Additional Rules</b>
+
 **Territory Control**
 * All territories within radius 2 around the Stronghold become the player’s territory.
   * For Necromancer player add fog of war on Radius 3 if fog of war turn on in game settings
@@ -41,33 +61,62 @@ Essential for controlling the territory.
   * All lands within radius 2 become neutral,
   * Unless there are other Strongholds controlling them.
 
-**Cost to build**
-* 15000 gold
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <h3>Barracks</h3>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/barracks.png" width="150" alt="Barracks"/>
+    </td>
+    <td>  
+      Trains units for the player’s army.<br><br>
+      <b>Build Cost</b><br>
+      15000 gold<br>
+      <b>Maintenance Cost</b><br>
+      1000 gold
+    </td>
+  </tr>
 
-***
- 
-### ⚔️ Barracks
-Trains units for the player’s army.
-* Available units depend on the Land Type (see the Land Type wiki page) and the Player Alignment:
-  * Chaotic players cannot recruit lawful units, and lawful players cannot recruit chaotic units.
-* Neutral players can recruit units of any alignment only if the current number of non-neutral units is less than the number of neutral-aligned units.
-  * Recruiting non-aligned units takes 1 additional turn.
-* War machines (Ballista, Catapult) can be recruited in any territory.
-* Non-magic Heroes can be recruited in Barracks associated with the territory type.
-
-**Cost to build**
-* 10000 gold
-
-**Maintenance Cost**
-* 1000 gold
- 
-**Recrute**
-* Three recruitment slots
-* Recruitment time: 
-  * Melee combat units: 1 turn - 20 units
-  * Range combat units: 2 turns - 20 units
-  * War machines (Ballista/Catapult): 3 turns - 1 unit
-  * Melee Hero: 2 turns - 1 unit
+  <tr>
+    <td colspan="2">
+      <b>Recrute</b>
+      <ul>
+        <li>Three recruitment slots</li>
+        <li>Recruitment time:
+          <ul>
+            <li>Melee combat units: 1 turn - 20 units</li>
+            <li>Range combat units: 2 turns - 20 units</li>
+            <li>War machines (Ballista/Catapult): 3 turns - 1 unit</li>
+            <li>Melee Hero: 2 turns - 1 unit</li>
+          </ul>
+        </li>
+      </ul>
+    <td>
+  </tr>
+  <tr>
+    <td colspan="2">
+      <b>Additional Rules</b>
+      <ul>
+        <li>Available units depend on the Land Type (see the Land Type wiki page) and the Player Alignment:
+          <ul>
+            <li>Chaotic players cannot recruit lawful units, and lawful players cannot recruit chaotic units.</li>
+          </ul>
+        </li>
+        <li>Neutral players can recruit units of any alignment only if the current number of non-neutral units is less than the number of neutral-aligned units.
+          <ul>
+            <li>Recruiting non-aligned units takes 1 additional turn.</li>
+          </ul>
+        </li>
+        <li>War machines (Ballista, Catapult) can be recruited in any territory.</li>
+        <li>Non-magic Heroes can be recruited in Barracks associated with the territory type.</li>
+      </ul>
+    </td>
+  </tr>
+</table>
 
 ***
 
