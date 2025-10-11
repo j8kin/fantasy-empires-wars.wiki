@@ -140,7 +140,7 @@ Trains units for the player’s army.<br><br>
 </tr>
 <tr>
 <td colspan="2">
-<h3>🔮 Mage-Tower</h3>
+<h3>Mage-Tower</h3>
 </td>
 </tr>
 <tr>
@@ -214,7 +214,7 @@ There are five types of Mage-Towers: White, Green, Blue, Red, Black.<br><br>
 </tr>
 <tr>
 <td colspan="2">
-<h3>🛡️ Watch Tower</h3>
+<h3>Watch Tower</h3>
 </td>
 </tr>
 <tr>
@@ -232,7 +232,7 @@ For Necromancer player add fog of war on the same radius if it is turn on in gam
 </tr>
 <tr>
 <td colspan="2">
-<h3>⛺ Outpost</h3>
+<h3>Outpost</h3>
 </td>
 </tr>
 <tr>
@@ -263,7 +263,7 @@ If walls are present along the entire path between the outpost and the defending
 </tr>
 <tr>
 <td colspan="2">
-<h3>🧱 Wall</h3>
+<h3>Wall</h3>
 </td>
 </tr>
 <tr>
