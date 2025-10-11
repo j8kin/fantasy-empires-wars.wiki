@@ -14,6 +14,7 @@ Buildings play a very important role in the game.
 * Non-Player alignment penalty cost +5000 gold
 
 ## Building Types
+
 <table>
   <tr>
     <td colspan="2">
@@ -37,15 +38,23 @@ Buildings play a very important role in the game.
     <td colspan="2">
 <b>Additional Rules</b>
 
-**Territory Control**
-* All territories within radius 2 around the Stronghold become the player’s territory.
-  * For Necromancer player add fog of war on Radius 3 if fog of war turn on in game settings
-* If a neighboring territory:
-  * Was previously controlled by another player,
-  * Has no buildings, and
-  * Is closer to the new Stronghold than to the old one,its ownership changes to the new player.
+&nbsp;&nbsp;<b>Territory Control</b>
+<ul>
+  <li>All territories within radius 2 around the Stronghold become the player’s territory.
+    <ul>
+      <li>For Necromancer player add fog of war on Radius 3 if fog of war turn on in game settings</li>
+    </ul>
+  </li>
+  <li>If a neighboring territory:
+    <ul>
+      <li>Was previously controlled by another player</li>
+      <li>Has no buildings, and</li>
+      <li>Is closer to the new Stronghold than to the old one,its ownership changes to the new player</li>
+    </ul>
+  </li>
+</ul>
 
-**Construction Rules**
+&nbsp;&nbsp;<b>Construction Rules</b>
 * Can be constructed only on:
   * Territories owned by the player, or
   * Territories occupied by the player’s army,
