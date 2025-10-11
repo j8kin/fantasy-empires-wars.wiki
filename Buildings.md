@@ -106,8 +106,9 @@ Buildings play a very important role in the game.
             <li>Chaotic players cannot recruit lawful units, and lawful players cannot recruit chaotic units.</li>
           </ul>
         </li>
-        <li>Neutral players can recruit units of any alignment only if the current number of non-neutral units is less than the number of neutral-aligned units.
+        <li>Neutral players can recruit units of any alignment
           <ul>
+            <li>Current number of non-neutral units is less than the number of neutral-aligned units.</li>
             <li>Recruiting non-aligned units takes 1 additional turn.</li>
           </ul>
         </li>
