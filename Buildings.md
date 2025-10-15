@@ -150,7 +150,7 @@ Trains units for the player’s army.<br><br>
 <td>
 Magic Heroes can be recruited only in the Mage-Tower.<br>
 Available heroes depend on the Land Type (see <a href="Lands">Lands</a>) and the Player's Alignment.<br>
-There are five types of Mage-Towers: White, Green, Blue, Red, Black.<br><br>
+There are five types of Mage-Towers: ⚪ White, 🟢 Green, 🔵 Blue, 🔴 Red, ⚫ Black.<br><br>
 <b>Build Cost</b><br>
 15000 gold<br>
 <b>Maintenance Cost</b><br>
