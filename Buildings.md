@@ -145,7 +145,11 @@ Trains units for the player’s army.<br><br>
 </tr>
 <tr>
 <td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/mage-tower.png" width="150" alt="Mage-Tower"/>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-white.png" width="150" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-blue.png" width="150" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-green.png" width="150" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-red.png" width="150" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-black.png" width="150" alt="Mage-Tower"/>
 </td>
 <td>
 Magic Heroes can be recruited only in the Mage-Tower.<br>
