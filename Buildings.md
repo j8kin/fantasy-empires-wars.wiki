@@ -10,12 +10,26 @@ Buildings play a very important role in the game.
 * Prerequisite: Before constructing another building on the same territory, the existing building must be destroyed.
 * Duration: Demolition takes one turn.
 * Stronghold: Automatically destroyed if a player occupies an enemy territory with a Stronghold.
-* Cost: Demolition may incur a cost (to be determined).
-* Non-Player alignment penalty cost +5000 gold
 
 ## Building Types
 
 <table>
+<tr>
+<td colspan="2">
+<h3>Building Demolition </h3>
+</td>
+</tr>
+<tr>
+<td>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/demolish.png"
+ width="150" alt="Demolition" />
+</td>
+<td>
+Before constructing another building on the same territory, the existing building must be destroyed.<br><br>
+<b>Cost</b><br>
+5000 gold<br>
+</td>
+</tr>
 <tr>
 <td colspan="2">
 <h3>Stronghold</h3>
