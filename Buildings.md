@@ -8,7 +8,6 @@ Buildings play a very important role in the game.
 
 ## Demolition Rules
 * Prerequisite: Before constructing another building on the same territory, the existing building must be destroyed.
-* Duration: Demolition takes one turn.
 * Stronghold: Automatically destroyed if a player occupies an enemy territory with a Stronghold.
 
 ## Building Types
