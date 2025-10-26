@@ -11,9 +11,9 @@ Even survival itself is a form of victory.
 | Quest Name | Description | Suggested Level Range | Notes |
 |-------------|-------------|-----------------------|--------|
 | **The Echoing Ruins** | Explore ancient battlefields where the echoes of fallen warriors whisper through the mist. Restless spirits guard relics of forgotten empires. | Level **1–5** | Low danger, suitable for novice heroes. Rewards only **personal items**. |
-| **The Whispering Grove** | Venture into an ancient forest where the trees remember the dawn of time. Nature’s trials test the heart as much as the blade. | Level **6–15** | Moderate danger. Heroes may return with both **personal** and **limited relics**. |
-| **The Abyssal Crypt** | Descend into cursed catacombs where death itself stirs. The air drips with lost magic, and each step echoes a prayer for mercy. | Level **16–25** | High danger. Yields **rare relics**, **heroic artifacts**, and possible **empire boons**. |
-| **The Shattered Sky** | Pass beyond the mortal veil into fractured realms of pure mana. Only those of great power can survive its storms of creation. | Level **26–32** | Extremely dangerous. Rewards only **empire artifacts** and **legendary relics**. |
+| **The Whispering Grove** | Venture into an ancient forest where the trees remember the dawn of time. Nature’s trials test the heart as much as the blade. | Level **6–10** | Moderate danger. Heroes may return with both **personal** and **limited relics**. |
+| **The Abyssal Crypt** | Descend into cursed catacombs where death itself stirs. The air drips with lost magic, and each step echoes a prayer for mercy. | Level **11–20** | High danger. Yields **rare relics**, **heroic artifacts**, and possible **empire boons**. |
+| **The Shattered Sky** | Pass beyond the mortal veil into fractured realms of pure mana. Only those of great power can survive its storms of creation. | Level **21–25** | Extremely dangerous. Rewards only **empire artifacts** and **legendary relics**. |
 
 ---
 
@@ -22,9 +22,9 @@ Even survival itself is a form of victory.
 | Hero Level | Survival Chance | Reward Chance | Notes |
 |-------------|----------------|----------------|--------|
 | **1–5** | 60–80% | 30% | Cannot gain level beyond **5** in this quest. Only personal artifacts may be found. |
-| **6–15** | 70–85% | 40% | Chance to find rare relics and gain 1 level (up to 15). |
-| **16–25** | 75–90% | 45% | High risk but valuable relics and rare empire artifacts possible. |
-| **26–32** | 95–100% | 20–35% | Heroes above 25 **always survive**, but high-level quests yield fewer treasures. |
+| **6–10** | 70–85% | 40% | Chance to find rare relics and gain 1 level (up to 15). |
+| **10–20** | 75–90% | 45% | High risk but valuable relics and rare empire artifacts possible. |
+| **21–32** | 90–100% | 20–35% | Heroes above 25 **always survive**, but high-level quests yield fewer treasures. |
 | **All Levels** | — | — | Surviving heroes always gain **+1 level**, up to the quest’s cap. |
 
 > **Note:** Heroes cannot exceed the level limit of their quest.  
