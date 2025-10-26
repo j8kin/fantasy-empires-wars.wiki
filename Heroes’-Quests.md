@@ -41,7 +41,7 @@ Found primarily in **The Echoing Ruins** and **The Whispering Grove**.
 
 | Item | Effect | Lore |
 |------|---------|------|
-| **Boots of the Windstrider** | +1 movement range | Woven from feathers of sky-born eagles, they hum with the breath of dawn itself. |
+| **Boots of the Windstrider** | +2 speed | Woven from feathers of sky-born eagles, they hum with the breath of dawn itself. |
 | **Gauntlets of the Ironheart** | +2 attack | Forged in molten stone by dwarven ancestors, they pulse with the rhythm of war. |
 | **Amulet of Serenity** | +2 defense | A crystal of purest calm, reflecting peace even in the heart of battle. |
 | **Helm of Insight** | Reveals terrain in radius 2 | Bestowed by elven seers to those deemed worthy to see what others fear. |
