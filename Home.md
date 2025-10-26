@@ -9,7 +9,7 @@ Dive into the core mechanics and systems that drive the game experience.
 - **[Overview](Overview)** - General gameplay introduction and basic concepts
 - **[Character](Character)** - Character description
 - **[Player Alignment](Player-Alignment)** - Player Alignment. Moral choices and their consequences
-- **[Heroes’ Quests](Heroes’-Quests)** - Heroes’- Send your champions on perilous journeys beyond the borders of Orrivane.
+- **[Heroes’ Quests](Heroes’-Quests)** - Send your champions on perilous journeys beyond the borders of Orrivane.
 - **[Lands](Lands)** - Land Type description
 - **[Buildings](Buildings)** - Construction and infrastructure systems
 - **[Army System](Army)** - Military units and army management
