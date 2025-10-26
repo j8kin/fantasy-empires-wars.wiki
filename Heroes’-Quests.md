@@ -1,0 +1,105 @@
+# ⚔️ Heroes’ Quests
+Heroes may be sent on perilous journeys beyond the borders of Orrivane.  
+Each quest challenges their courage, faith, and cunning — and not all return.  
+A hero may die, return empty-handed, or bring back treasures that shape the fate of empires.  
+Even survival itself is a form of victory.
+
+---
+
+## 🗺️ Quest Types
+
+| Quest Name | Description | Suggested Level Range | Notes |
+|-------------|-------------|-----------------------|--------|
+| **The Echoing Ruins** | Explore ancient battlefields where the echoes of fallen warriors whisper through the mist. Restless spirits guard relics of forgotten empires. | Level **1–5** | Low danger, suitable for novice heroes. Rewards only **personal items**. |
+| **The Whispering Grove** | Venture into an ancient forest where the trees remember the dawn of time. Nature’s trials test the heart as much as the blade. | Level **6–15** | Moderate danger. Heroes may return with both **personal** and **limited relics**. |
+| **The Abyssal Crypt** | Descend into cursed catacombs where death itself stirs. The air drips with lost magic, and each step echoes a prayer for mercy. | Level **16–25** | High danger. Yields **rare relics**, **heroic artifacts**, and possible **empire boons**. |
+| **The Shattered Sky** | Pass beyond the mortal veil into fractured realms of pure mana. Only those of great power can survive its storms of creation. | Level **26–32** | Extremely dangerous. Rewards only **empire artifacts** and **legendary relics**. |
+
+---
+
+## 🎲 Quest Outcome Rules
+
+| Hero Level | Survival Chance | Reward Chance | Notes |
+|-------------|----------------|----------------|--------|
+| **1–5** | 60–80% | 30% | Cannot gain level beyond **5** in this quest. Only personal artifacts may be found. |
+| **6–15** | 70–85% | 40% | Chance to find rare relics and gain 1 level (up to 15). |
+| **16–25** | 75–90% | 45% | High risk but valuable relics and rare empire artifacts possible. |
+| **26–32** | 95–100% | 20–35% | Heroes above 25 **always survive**, but high-level quests yield fewer treasures. |
+| **All Levels** | — | — | Surviving heroes always gain **+1 level**, up to the quest’s cap. |
+
+> **Note:** Heroes cannot exceed the level limit of their quest.  
+> Sending a level 5 hero to *The Echoing Ruins* yields no experience beyond that cap.
+
+---
+
+## 🧭 Quest Rewards
+
+### 🛡️ Personal Artifacts
+
+Small treasures that enhance a hero’s abilities.  
+Found primarily in **The Echoing Ruins** and **The Whispering Grove**.
+
+| Item | Effect | Lore |
+|------|---------|------|
+| **Boots of the Windstrider** | +1 movement range | Woven from feathers of sky-born eagles, they hum with the breath of dawn itself. |
+| **Gauntlets of the Ironheart** | +2 attack | Forged in molten stone by dwarven ancestors, they pulse with the rhythm of war. |
+| **Amulet of Serenity** | +2 defense | A crystal of purest calm, reflecting peace even in the heart of battle. |
+| **Helm of Insight** | Reveals terrain in radius 2 | Bestowed by elven seers to those deemed worthy to see what others fear. |
+| **Ring of the Ascendant** | Hero gains +2 levels instead of +1 | Forged from starlight that fell into mortal hands; it awakens hidden potential but hungers for ambition. |
+| **Cloak of Shadows** | +20% chance to evade damage | Crafted by unseen hands in the dark between worlds; the air bends to its wearer’s will. |
+
+---
+
+### ✨ Usable Relics (Limited Uses)
+
+Items imbued with transient power.  
+Can be found in **The Whispering Grove** or **The Abyssal Crypt**.
+
+| Relic | Effect | Lore |
+|--------|---------|------|
+| **Wand of Turning** | Casts *Turn Undead* spell | Glows faintly when darkness rises, whispering the forgotten prayers of light. |
+| **Orb of Storms** | Casts *Tornado* spell | Within its swirling mist sleeps the echo of a tempest god. |
+| **Seed of Renewal** | Restores one destroyed building | This seed sprouts overnight into a structure born of the world’s memory. |
+| **Crystal of Reflection** | Reflects the next hostile spell | Each use fractures it, until finally it shatters—taking the curse with it. |
+| **Phoenix Feather** | Revives a fallen hero once | Burns with immortal fire; rebirth always comes with the scent of ash. |
+| **Runestone of Insight** | +50% spell damage for next cast | Holds a word of creation itself, briefly lending divine strength to the caster. |
+
+---
+
+### 🏰 Empire Artifacts (Permanent)
+
+Legendary treasures of Orrivane, found only in **The Abyssal Crypt** and **The Shattered Sky**.  
+They alter the balance of realms, not just heroes.
+
+| Artifact | Effect | Lore |
+|-----------|---------|------|
+| **Mirror of Illusion** | Enemy sees false army information | Once owned by Selene Duskwhisper; it reflects not truth but intention. |
+| **Banner of Unity** | +5% income from all lands | An ancient symbol of peace that rallies hearts even in distant provinces. |
+| **Heartstone of Orrivane** | +1 mana from every controlled land | Pulses with the rhythm of the living world — the first heartbeat of creation. |
+| **Crown of Dominion** | -10% building cost empire-wide | Worn by the first High King, its weight commands the land itself. |
+| **Scepter of Tempests** | Increases spell damage by 25% | The air crackles with the echo of thunder whenever it’s raised. |
+| **Obsidian Chalice** | Converts 10% of income into black mana | Said to be carved from a meteor; it thirsts for both power and blood. |
+| **Verdant Idol** | All Green Mana spells cost 10% less | Covered in moss that never dies; druids whisper that it breathes. |
+| **Starwell Prism** | +10% total mana regeneration | Channels the light of Orrivane’s shattered skies; a relic of divine precision. |
+
+---
+
+## 🏆 Summary of Quest Rewards
+
+| Quest | Hero Item | Relic | Empire Artifact | Max Hero Level |
+|--------|------------|--------|------------------|----------------|
+| **The Echoing Ruins** | ✔️ | ❌ | ❌ | 5 |
+| **The Whispering Grove** | ✔️ | ✔️ | ❌ | 15 |
+| **The Abyssal Crypt** | ✔️ | ✔️ | ✔️ | 25 |
+| **The Shattered Sky** | ❌ | ✔️ | ✔️ | 32 |
+
+---
+
+### 💭 Designer’s Notes
+
+- High-level heroes always survive quests, but their **reward chances decrease** — they’ve already taken most of Orrivane’s luck.  
+- Some rare empire artifacts could have **alignment-based bonuses** in future updates (e.g. lawful kingdoms generate more gold, chaotic gain more mana).  
+- Future expansion idea: *“Epic Quests”* unlocked only by heroes with unique artifacts or completing specific storyline triggers.  
+
+---
+
