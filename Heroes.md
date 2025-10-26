@@ -193,6 +193,26 @@ Touched by divine visions during a fever dream that nearly claimed her life as a
     </td>
   </tr>
   <tr>
+    <td colspan="3">☠️ <b>Selene Moonwhisper</b></td>
+  </tr>
+  <tr>
+    <td width=250>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" width="200" alt="Selene Moonwhisper"/>
+    </td>
+    <td width=200>
+      <b>Alignment:</b> Chaotic<br>
+      <b>Race:</b> Human<br>
+      <b>Type:</b> Enchanter<br>
+    </td>
+    <td>
+        A manipulator of perception and dreams, weaving illusions that blur truth and deceit.<br><br>
+
+Where Lydia’s light soothes, Selene’s twilight confounds. Born in the same hour but under a veiled moon, Selene awoke not to mercy, but to understanding—the cruel clarity that truth is merely what the mind accepts. Her fever dream did not bless her with healing, but cursed her with sight beyond sight: the whispers of doubt, the shimmer of false hope, the fragile veil between what is and what seems. In her hands, blue mana flows like mirrored water—distorting, reflecting, concealing. To her, compassion is a story told to comfort the weak; reality, a canvas to be rewritten with every flicker of will.
+Those who meet her gaze see not themselves, but what they most desire—or most fear.<br><br>
+<b>"There is no lie more perfect than the truth."</b>, Selene Moonwhisper
+    </td>
+  </tr>
+  <tr>
     <td colspan="3">⚪ <b>Elderoak the Wise</b></td>
   </tr>
   <tr>
