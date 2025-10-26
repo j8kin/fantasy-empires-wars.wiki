@@ -7,7 +7,7 @@
 - [Lands](Lands)
 - [Buildings](Buildings)
 - [Army](Army)
-- [Heroes Quest](Heroes quest)
+- [Heroes’-Quests](Heroes’-Quests)
 - [Magic](Magic)
 - [Diplomacy](Diplomacy)
  
