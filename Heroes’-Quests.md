@@ -80,7 +80,7 @@ They alter the balance of realms, not just heroes.
 | **Scepter of Tempests** | Increases spell damage by 25% | The air crackles with the echo of thunder whenever it’s raised. |
 | **Obsidian Chalice** | Converts 10% of income into black mana | Said to be carved from a meteor; it thirsts for both power and blood. |
 | **Verdant Idol** | All Green Mana spells cost 10% less | Covered in moss that never dies; druids whisper that it breathes. |
-| **Starwell Prism** | All Blue Mana spells cost 10% less | Channels the light of Orrivane’s shattered skies; a relic of divine precision. |
+| **Starwell Prism** | All Blue Mana spells cost 10% less | When the skies of Orrivane first fractured, shards of fallen starlight rained upon the world. One such fragment became the Starwell Prism — a crystal that remembers every surge of magic it has witnessed. When battle-mages unleash their power, the Prism sometimes hums in sympathy, echoing the spell toward another unsuspecting foe as if the stars themselves have chosen to intervene once more. |
 
 ---
 
