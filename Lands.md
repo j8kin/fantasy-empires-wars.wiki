@@ -12,233 +12,61 @@ Every land produces gold for its owner.
   * Receive 2.0× gold from all chaotic lands.
   * Receive no gold from lawful lands.
 ## Land Types
-<table>
-  <!-- Alignment header for first row -->
-  <tr>
-    <td colspan="2"><b>⚖️ Lawful Alignment</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/mountains.png" width="120" alt="Mountains image"/>
-    </td>
-    <td>
-      <h3>Mountains</h3>
-      <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
-      <b>Income:</b> 2700-3400
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/greenforest.png" width="120" alt="Green Forest image"/>
-    </td>
-    <td>
-      <h3>Green Forest</h3>
-      <b>Produce:</b> elfs, ⭐Ranger<br>
-      <b>Income:</b> 2500-2800
-    </td>
-  </tr>
-  <!-- Alignment header for second row -->
-  <tr>
-    <td colspan="2"><b>⚪ Neutral Alignment</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/plains.png" width="120" alt="Plains image"/>
-    </td>
-    <td>
-      <h3>Plants</h3>
-      <b>Produce:</b> warriors, ⭐Fighter<br>
-      <b>Income:</b> 2000-3000
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/hills.png" width="120" alt="Hills image"/>
-    </td>
-    <td>
-      <h3>Hills</h3>
-      <b>Produce:</b> halflings, ⭐Fighter<br>
-      <b>Income:</b> 1500-2200
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/desert.png" width="120" alt="Desert image"/>
-    </td>
-    <td>
-      <h3>Desert</h3>
-      <b>Produce:</b> No Units produced<br>
-      <b>Income:</b> 500-700
-    </td>
-  </tr>
-  <!-- Alignment header for third row -->
-  <tr>
-    <td colspan="2"><b>☠️ Chaotic Alignment</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/darkforest.png" width="120" alt="Dark Forest image"/>
-    </td>
-    <td>
-      <h3>Dark Forest</h3>
-      <b>Produce:</b> dark elfs, ⭐Ranger<br>
-      <b>Income:</b> 2500-2800
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/swamp.png" width="120" alt="Swamp image"/>
-    </td>
-    <td>
-      <h3>Swamp</h3>
-      <b>Produce:</b> orcs, ⭐Ogr<br>
-      <b>Income:</b> 1100-1700
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>Special Lands</b></td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>🔴 Red Mana</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/lava.png" width="120" alt="Lava image"/>
-    </td>
-    <td>
-      <h3>Lava</h3>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> orcs<br>
-      <b>Income:</b> 1500-1900
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/volcano.png" width="120" alt="Volcano image"/>
-    </td>
-    <td>
-      <h3>Volcano</h3>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> undead (for necromancer player only)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>⚪ White Mana – Order, Light, Purity</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/sunspire-peaks.png" width="120" alt="Sunspire Peaks image"/>
-    </td>
-    <td>
-      <h3>Sunspire Peaks</h3>
-Tall, radiant white cliffs or mountains that gleam in sunlight.<br><br>
-      <b>Alignment:</b> Lawful<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> dwarfs<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/golden-plains.png" width="120" alt="Golden Plains image"/>
-    </td>
-    <td>
-      <h3>Golden Plains</h3>
-Open grasslands bathed in warm light, fertile and serene.<br><br>
-      <b>Alignment:</b> Lawful<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> human warriors<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>🔵 Blue Mana – Knowledge, Illusion, Stillness</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/crystal-basin.png" width="120" alt="Crystal Basin image"/>
-    </td>
-    <td>
-      <h3>Crystal Basin</h3>
-A hollow valley filled with shimmering crystals and mist, reflecting the sky.<br><br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/crystal-basin.png" width="120" alt="Misty Glades image"/>
-    </td>
-    <td>
-      <h3>Misty Glades</h3>
-Cool wetlands or quiet meadows shrouded in bluish fog.<br><br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>🟢 Green Mana – Growth, Life, Wild Nature</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/heartwood-grove.png" width="120" alt="Heartwood Grove image"/>
-    </td>
-    <td>
-      <h3>Heartwood Grove</h3>
-An ancient, dense forest where colossal trees radiate life energy.<br><br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/verdant-glade.png" width="120" alt="Verdant Glade image"/>
-    </td>
-    <td>
-      <h3>Verdant Glade</h3>
-Lush, overgrown woodland full of vines, moss, and wild flora.<br><br>
-      <b>Alignment:</b> Neutral<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2"><b>⚫ Black Mana – Death, Decay, Shadow</b></td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/shadow-mire.png" width="120" alt="Shadow Mire image"/>
-    </td>
-    <td>
-      <h3>Shadow Mire</h3>
-A deep, stagnant bog with black water and twisted roots.<br><br>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-  <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/blighted-fen.png" width="120" alt="Blighted Fen image"/>
-    </td>
-    <td>
-      <h3>Blighted Fen</h3>
-Rotting marshlands with sickly vegetation and dark fog.<br><br>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
-    </td>
-  </tr>
-</table>
+### ⚖️ Lawful Alignment
+
+| Image | Name | Produce | Income |
+|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/mountains.png" width="120" alt="Mountains image"/> | Mountains | dwarfs, ⭐Hammerlord | 2700-3400 |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/greenforest.png" width="120" alt="Green Forest image"/> | Green Forest | elfs, ⭐Ranger | 2500-2800 |
+
+### ⚪ Neutral Alignment
+
+| Image | Name | Produce | Income |
+|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/plains.png" width="120" alt="Plains image"/> | Plants | warriors, ⭐Fighter | 2000-3000 |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/hills.png" width="120" alt="Hills image"/> | Hills | halflings, ⭐Fighter | 1500-2200 |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/desert.png" width="120" alt="Desert image"/> | Desert | No Units produced | 500-700 |
+
+### ☠️ Chaotic Alignment
+
+| Image | Name | Produce | Income |
+|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/darkforest.png" width="120" alt="Dark Forest image"/> | Dark Forest | dark elfs, ⭐Ranger | 2500-2800 |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/swamp.png" width="120" alt="Swamp image"/> | Swamp | orcs, ⭐Ogr | 1100-1700 |
+
+### Special Lands
+
+#### 🔴 Red Mana
+
+| Image | Name | Alignment | Specialty | Produce | Income | Description |
+|---|---|---|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/lava.png" width="120" alt="Lava image"/> | Lava | Chaotic | (TBD) | orcs | 1500-1900 | |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/volcano.png" width="120" alt="Volcano image"/> | Volcano | Chaotic | (TBD) | undead (for necromancer player only) | 3000 | |
+
+#### ⚪ White Mana – Order, Light, Purity
+
+| Image | Name | Alignment | Specialty | Produce | Income | Description |
+|---|---|---|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/sunspire-peaks.png" width="120" alt="Sunspire Peaks image"/> | Sunspire Peaks | Lawful | (TBD) | dwarfs | 3000 | Tall, radiant white cliffs or mountains that gleam in sunlight. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/golden-plains.png" width="120" alt="Golden Plains image"/> | Golden Plains | Lawful | (TBD) | human warriors | 3000 | Open grasslands bathed in warm light, fertile and serene. |
+
+#### 🔵 Blue Mana – Knowledge, Illusion, Stillness
+
+| Image | Name | Alignment | Specialty | Produce | Income | Description |
+|---|---|---|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/crystal-basin.png" width="120" alt="Crystal Basin image"/> | Crystal Basin | Neutral | (TBD) | (TBD) | 3000 | A hollow valley filled with shimmering crystals and mist, reflecting the sky. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/crystal-basin.png" width="120" alt="Misty Glades image"/> | Misty Glades | Neutral | (TBD) | (TBD) | 3000 | Cool wetlands or quiet meadows shrouded in bluish fog. |
+
+#### 🟢 Green Mana – Growth, Life, Wild Nature
+
+| Image | Name | Alignment | Specialty | Produce | Income | Description |
+|---|---|---|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/heartwood-grove.png" width="120" alt="Heartwood Grove image"/> | Heartwood Grove | Neutral | (TBD) | (TBD) | 3000 | An ancient, dense forest where colossal trees radiate life energy. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/verdant-glade.png" width="120" alt="Verdant Glade image"/> | Verdant Glade | Neutral | (TBD) | (TBD) | 3000 | Lush, overgrown woodland full of vines, moss, and wild flora. |
+
+#### ⚫ Black Mana – Death, Decay, Shadow
+
+| Image | Name | Alignment | Specialty | Produce | Income | Description |
+|---|---|---|---|---|---|---|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/shadow-mire.png" width="120" alt="Shadow Mire image"/> | Shadow Mire | Chaotic | (TBD) | (TBD) | 3000 | A deep, stagnant bog with black water and twisted roots. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/blighted-fen.png" width="120" alt="Blighted Fen image"/> | Blighted Fen | Chaotic | (TBD) | (TBD) | 3000 | Rotting marshlands with sickly vegetation and dark fog. |
