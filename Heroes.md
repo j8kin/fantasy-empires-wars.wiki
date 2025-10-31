@@ -1,291 +1,85 @@
 But those who listen to the wind, to the rivers, to the bones of mountains, know the truth:
 **Orrivane belongs to no one. It is eternal. It is alive. And it remembers...**
 
-<table>
-  <tr>
-    <td colspan="3">⚖️ <b>Alaric the Bold</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/alaric.png" width="200" alt="Alaric the Bold"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Lawful<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Warrior<br>
-    </td>
-    <td>
-        A noble paladin who has sworn to protect the innocent and uphold justice across the realm.<br><br>
+## ⚖️ **Alaric the Bold**
 
-Born among the golden plains of Orrivane, he rose to knighthood through unwavering devotion to justice rather than ambition. His presence on the battlefield inspires courage, as if his very shield wards allies from despair. Though stern in duty, he carries deep compassion for the weak and downtrodden, often choosing mercy where others would strike. To friend and foe alike, Alaric is not merely a warrior, but a living symbol of the unyielding strength of righteousness.<br><br>
-<b>"A knight's true strength lies not in his sword."</b>, Alaric the Bold
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Morgana Shadowweaver</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/morgana.png" width="200" alt="Morgana Shadowweaver"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Undead<br>
-      <b>Type:</b> Necromancer<br>
-    </td>
-    <td>
-        A powerful sorceress who seeks forbidden knowledge and commands dark magic.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/alaric.png" width="200" alt="Alaric the Bold"/> | **Alignment:** Lawful<br>**Race:** Human<br>**Type:** Warrior | A noble paladin who has sworn to protect the innocent and uphold justice across the realm.<br><br>Born among the golden plains of Orrivane, he rose to knighthood through unwavering devotion to justice rather than ambition. His presence on the battlefield inspires courage, as if his very shield wards allies from despair. Though stern in duty, he carries deep compassion for the weak and downtrodden, often choosing mercy where others would strike. To friend and foe alike, Alaric is not merely a warrior, but a living symbol of the unyielding strength of righteousness.<br><br>**"A knight's true strength lies not in his sword."**, Alaric the Bold |
+## ☠️ **Morgana Shadowweaver**
 
-A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. Once a renowned mage of Orrivane’s ancient academies, her hunger for eternal knowledge led her into the embrace of death itself. Her magic flows from the deepest shadows, commanding legions of the restless dead and twisting the land with her will. Morgana’s presence chills the battlefield—her voice whispers promises of power and despair in equal measure. To her followers, she is an immortal teacher of the dark arts; to her enemies, she is terror incarnate, a reminder that death is not the end but her dominion.<br><br>
-<b>"Life is but the first chapter of existence."</b>, Morgana Shadowweaver
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚪ <b>Thorin Ironforge</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/thorin.png" width="200" alt="Thorin Ironforge"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Neutral<br>
-      <b>Race:</b> Dwarf<br>
-      <b>Type:</b> Hummerlord<br>
-    </td>
-    <td>
-        A dwarven smith-warrior who values craftsmanship and honor above all else.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/morgana.png" width="200" alt="Morgana Shadowweaver"/> | **Alignment:** Chaotic<br>**Race:** Undead<br>**Type:** Necromancer | A powerful sorceress who seeks forbidden knowledge and commands dark magic.<br><br>A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. Once a renowned mage of Orrivane's ancient academies, her hunger for eternal knowledge led her into the embrace of death itself. Her magic flows from the deepest shadows, commanding legions of the restless dead and twisting the land with her will. Morgana's presence chills the battlefield—her voice whispers promises of power and despair in equal measure. To her followers, she is an immortal teacher of the dark arts; to her enemies, she is terror incarnate, a reminder that death is not the end but her dominion.<br><br>**"Life is but the first chapter of existence."**, Morgana Shadowweaver |
+## ⚪ **Thorin Ironforge**
 
-Forged in the blazing heart of his ancestral forges deep within the mountains of Orrivane. Known equally for his unbreakable shield and unmatched craftsmanship, Thorin believes that every strike of a hammer and every swing of an axe must carry the weight of honor. He serves neither light nor darkness, but instead upholds the traditions of his kin, defending dwarven halls and their treasures with unyielding resolve. His armor and weapons are said to bear runes of protection, etched by his own steady hand in molten steel. To allies, Thorin is a steadfast guardian and master craftsman; to foes, he is an immovable wall of steel and stone.<br><br>
-<b>"What is built with honor endures forever."</b>, Thorin Ironforge
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚖️ <b>Vex the Cunning</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/vex.png" width="200" alt="Vex the Cunning"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Lawful<br>
-      <b>Race:</b> Elf<br>
-      <b>Type:</b> Ranger<br>
-    </td>
-    <td>
-        An elven ranger dedicated to protecting the ancient forests and their secrets.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/thorin.png" width="200" alt="Thorin Ironforge"/> | **Alignment:** Neutral<br>**Race:** Dwarf<br>**Type:** Hummerlord | A dwarven smith-warrior who values craftsmanship and honor above all else.<br><br>Forged in the blazing heart of his ancestral forges deep within the mountains of Orrivane. Known equally for his unbreakable shield and unmatched craftsmanship, Thorin believes that every strike of a hammer and every swing of an axe must carry the weight of honor. He serves neither light nor darkness, but instead upholds the traditions of his kin, defending dwarven halls and their treasures with unyielding resolve. His armor and weapons are said to bear runes of protection, etched by his own steady hand in molten steel. To allies, Thorin is a steadfast guardian and master craftsman; to foes, he is an immovable wall of steel and stone.<br><br>**"What is built with honor endures forever."**, Thorin Ironforge |
+## ⚖️ **Vex the Cunning**
 
-Sworn to guard the timeless forests of Orrivane where every tree whispers the memory of ages past. Swift as the wind and silent as falling leaves, Vex moves unseen through the shadows, striking down those who threaten the balance of nature. His keen eyes see what others overlook, and his arrows fly true in defense of sacred groves and hidden glades. To him, law and duty are not human constructs but eternal truths, written in the roots and branches of the world itself. Though calm and measured in counsel, when roused to battle, he becomes the embodiment of the wild’s unyielding wrath.<br><br>
-<b>"The forest remembers all debts."</b>, Vex the Cunning
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Grimjaw the Destroyer</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/grimjaw.png" width="200" alt="Grimjaw the Destroyer"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Orc<br>
-      <b>Type:</b> Ogr<br>
-    </td>
-    <td>
-        A brutal orc warlord who leads through fear and seeks to conquer all lands.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/vex.png" width="200" alt="Vex the Cunning"/> | **Alignment:** Lawful<br>**Race:** Elf<br>**Type:** Ranger | An elven ranger dedicated to protecting the ancient forests and their secrets.<br><br>Sworn to guard the timeless forests of Orrivane where every tree whispers the memory of ages past. Swift as the wind and silent as falling leaves, Vex moves unseen through the shadows, striking down those who threaten the balance of nature. His keen eyes see what others overlook, and his arrows fly true in defense of sacred groves and hidden glades. To him, law and duty are not human constructs but eternal truths, written in the roots and branches of the world itself. Though calm and measured in counsel, when roused to battle, he becomes the embodiment of the wild's unyielding wrath.<br><br>**"The forest remembers all debts."**, Vex the Cunning |
 
-In the blood-soaked battlefields of the eastern steppes, where the weak fall like autumn leaves, Grimjaw carved his legend with bone and steel. This massive orc warlord bears scars that tell stories of a hundred conquests, each mark a testament to his brutal ascension through the ranks of his warband. His tusks, filed to razor points, gleam with the promise of violence, while his eyes burn with an insatiable hunger for dominion that no amount of conquered territory can satisfy.<br><br>
-<b>"Fear is the only currency that never loses its value."</b>, Grimjaw the Destroyer
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚖️ <b>Serena Lightbringer</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/serena.png" width="200" alt="Serena Lightbringer"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Lawful<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Cleric<br>
-    </td>
-    <td>
-        A devout cleric who channels divine power to heal allies and smite evil.<br><br>
+## ☠️ **Grimjaw the Destroyer**
 
-In the sacred halls where prayer becomes power and faith transforms into tangible light, Serena discovered her calling among the whispered hymns of dawn. This devoted servant of the divine carries within her heart a flame that no darkness can extinguish, her very presence a beacon of hope to the wounded and weary. Her hands channel the pure radiance of celestial realms, mending broken bodies with the same fervor that her righteous wrath burns away the corruption of evil.<br><br>
-<b>"Where light touches, shadow cannot linger."</b>, Serena Lightbringer
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚪ <b>Kael Stormwind</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kael.png" width="200" alt="Kael Stormwind"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Neutral<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Enchanter<br>
-    </td>
-    <td>
-        A wandering mage who seeks to master all schools of magic through experimentation.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/grimjaw.png" width="200" alt="Grimjaw the Destroyer"/> | **Alignment:** Chaotic<br>**Race:** Orc<br>**Type:** Ogr | A brutal orc warlord who leads through fear and seeks to conquer all lands.<br><br>In the blood-soaked battlefields of the eastern steppes, where the weak fall like autumn leaves, Grimjaw carved his legend with bone and steel. This massive orc warlord bears scars that tell stories of a hundred conquests, each mark a testament to his brutal ascension through the ranks of his warband. His tusks, filed to razor points, gleam with the promise of violence, while his eyes burn with an insatiable hunger for dominion that no amount of conquered territory can satisfy.<br><br>**"Fear is the only currency that never loses its value."**, Grimjaw the Destroyer |
+## ⚖️ **Serena Lightbringer**
 
-Born under a tempest that raged for seven days across Orrivane's northern reaches, Kael emerged from his mother's womb with lightning dancing between his tiny fingers. This restless scholar of the arcane has wandered every corner of the realm, his insatiable curiosity driving him to uncover the deepest mysteries of magical theory and practice. Each spell he weaves carries the unpredictable power of the storm itself, for he sees magic not as a tool to be controlled, but as a wild force to be understood through bold experimentation and fearless discovery.<br><br>
-<b>"True wisdom comes not from memorizing ancient texts."</b>, Kael Stormwind
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Elara Starshot</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elara.png" width="200" alt="Elara Starshot"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Dark Elf<br>
-      <b>Type:</b> Rogue<br>
-    </td>
-    <td>
-        A sly rogue who uses wit and stealth to achieve goals through any means necessary.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/serena.png" width="200" alt="Serena Lightbringer"/> | **Alignment:** Lawful<br>**Race:** Human<br>**Type:** Cleric | A devout cleric who channels divine power to heal allies and smite evil.<br><br>In the sacred halls where prayer becomes power and faith transforms into tangible light, Serena discovered her calling among the whispered hymns of dawn. This devoted servant of the divine carries within her heart a flame that no darkness can extinguish, her very presence a beacon of hope to the wounded and weary. Her hands channel the pure radiance of celestial realms, mending broken bodies with the same fervor that her righteous wrath burns away the corruption of evil.<br><br>**"Where light touches, shadow cannot linger."**, Serena Lightbringer |
 
-Cast out from the shadowed spires of her ancestral realm for crimes too cunning to be proven, Elara embraced exile as liberation from the suffocating traditions of her noble house. This silver-tongued rogue learned that survival belongs not to the strongest or most righteous, but to those clever enough to turn any situation to their advantage. Her arrows fly with deadly precision through moonless nights, while her honeyed words weave webs of deception that ensnare friend and foe alike, for she recognizes no law save opportunity.<br><br>
-<b>"Honor is a luxury only the naive can afford."</b>, Elara Starshot
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚖️ <b>Marcus the Divine</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/marcus.png" width="200" alt="Marcus the Divine"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Lawful<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Cleric<br>
-    </td>
-    <td>
-        A devoted priest who spreads hope and healing throughout the lands.<br><br>
+## ⚪ **Kael Stormwind**
 
-Orphaned by plague in the war-torn villages of Orrivane's borderlands, Marcus found salvation not in vengeance but in the gentle hands of temple healers who taught him that suffering could be transformed into compassion. This humble servant of the divine has walked countless miles across the realm, his weathered boots carrying him to every corner where pain dwells and hope has grown thin. His prayers rise like incense to the heavens, drawing down celestial grace that flows through his calloused hands to mend not only broken bodies, but shattered spirits yearning for renewal.<br><br>
-<b>"Faith without action is merely noise."</b>, Marcus the Divine
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚪ <b>Lydia Moonwhisper</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/lydia.png" width="200" alt="Lydia Moonwhisper"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Neutral<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Cleric<br>
-    </td>
-    <td>
-        A compassionate healer who tends to the wounded with divine grace.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kael.png" width="200" alt="Kael Stormwind"/> | **Alignment:** Neutral<br>**Race:** Human<br>**Type:** Enchanter | A wandering mage who seeks to master all schools of magic through experimentation.<br><br>Born under a tempest that raged for seven days across Orrivane's northern reaches, Kael emerged from his mother's womb with lightning dancing between his tiny fingers. This restless scholar of the arcane has wandered every corner of the realm, his insatiable curiosity driving him to uncover the deepest mysteries of magical theory and practice. Each spell he weaves carries the unpredictable power of the storm itself, for he sees magic not as a tool to be controlled, but as a wild force to be understood through bold experimentation and fearless discovery.<br><br>**"True wisdom comes not from memorizing ancient texts."**, Kael Stormwind |
+## ☠️ **Elara Starshot**
 
-Touched by divine visions during a fever dream that nearly claimed her life as a child, Lydia awakened with the ability to hear the silent pleas of those who suffer beyond mortal remedy. This gentle soul found her calling not in grand temples or mighty congregations, but in the quiet moments between heartbeats where pain transforms into peace. Her healing touch carries the tender mercy of moonlight on still water, offering solace to all who seek it regardless of their allegiance or past transgressions, for she sees only the universal need for compassion in a world too familiar with wounds.<br><br>
-<b>"The moon shines equally upon saint and sinner"</b>, Lydia Moonwhisper
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Selene Moonwhisper</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" width="200" alt="Selene Moonwhisper"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Human<br>
-      <b>Type:</b> Enchanter<br>
-    </td>
-    <td>
-        A manipulator of perception and dreams, weaving illusions that blur truth and deceit.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elara.png" width="200" alt="Elara Starshot"/> | **Alignment:** Chaotic<br>**Race:** Dark Elf<br>**Type:** Rogue | A sly rogue who uses wit and stealth to achieve goals through any means necessary.<br><br>Cast out from the shadowed spires of her ancestral realm for crimes too cunning to be proven, Elara embraced exile as liberation from the suffocating traditions of her noble house. This silver-tongued rogue learned that survival belongs not to the strongest or most righteous, but to those clever enough to turn any situation to their advantage. Her arrows fly with deadly precision through moonless nights, while her honeyed words weave webs of deception that ensnare friend and foe alike, for she recognizes no law save opportunity.<br><br>**"Honor is a luxury only the naive can afford."**, Elara Starshot |
 
-Where Lydia’s light soothes, Selene’s twilight confounds. Born in the same hour but under a veiled moon, Selene awoke not to mercy, but to understanding—the cruel clarity that truth is merely what the mind accepts. Her fever dream did not bless her with healing, but cursed her with sight beyond sight: the whispers of doubt, the shimmer of false hope, the fragile veil between what is and what seems. In her hands, blue mana flows like mirrored water—distorting, reflecting, concealing. To her, compassion is a story told to comfort the weak; reality, a canvas to be rewritten with every flicker of will.
-Those who meet her gaze see not themselves, but what they most desire—or most fear.<br><br>
-<b>"There is no lie more perfect than the truth."</b>, Selene Moonwhisper
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚪ <b>Elderoak the Wise</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elderoak.png" width="200" alt="Elderoak the Wise"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Neutral<br>
-      <b>Race:</b> Elf<br>
-      <b>Type:</b> Druid<br>
-    </td>
-    <td>
-        An ancient druid who maintains the balance between civilization and nature.<br><br>
+## ⚖️ **Marcus the Divine**
 
-When the first cities began to rise from Orrivane's pristine wilderness, Elderoak stood witness as saplings grew into mighty oaks around the expanding stones of civilization. This ancient keeper of the old ways has watched kingdoms flourish and crumble like seasonal leaves, his ageless eyes reflecting the slow wisdom of forests that measure time in centuries rather than heartbeats. Neither friend nor foe to progress, he walks the delicate line between wild growth and ordered cultivation, ensuring that neither force overwhelms the other in the eternal dance of balance that sustains all life.<br><br>
-<b>"The tree that bends with the storm survives."</b>, Elderoak the Wise
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Valdris Bonecaller</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/valdris.png" width="200" alt="Valdris Bonecaller"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Undead<br>
-      <b>Type:</b> Necromancer<br>
-    </td>
-    <td>
-        A sinister necromancer who commands the undead and delves into forbidden arts.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/marcus.png" width="200" alt="Marcus the Divine"/> | **Alignment:** Lawful<br>**Race:** Human<br>**Type:** Cleric | A devoted priest who spreads hope and healing throughout the lands.<br><br>Orphaned by plague in the war-torn villages of Orrivane's borderlands, Marcus found salvation not in vengeance but in the gentle hands of temple healers who taught him that suffering could be transformed into compassion. This humble servant of the divine has walked countless miles across the realm, his weathered boots carrying him to every corner where pain dwells and hope has grown thin. His prayers rise like incense to the heavens, drawing down celestial grace that flows through his calloused hands to mend not only broken bodies, but shattered spirits yearning for renewal.<br><br>**"Faith without action is merely noise."**, Marcus the Divine |
+## ⚪ **Lydia Moonwhisper**
 
-Once a promising scholar in Orrivane's most prestigious academy of healing arts, Valdris discovered that death was not an ending but a doorway to power beyond mortal comprehension. His obsession with conquering mortality itself led him down paths that twisted his noble intentions into something far darker, until the very forces he sought to master claimed his living flesh as payment for forbidden knowledge. Now neither alive nor truly dead, he commands legions of restless bones with the fervor of one who has tasted eternity's bitter truths and found them intoxicating.<br><br>
-<b>"Life clings so desperately to its fragile shell."</b>, Valdris Bonecaller
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">⚪ <b>Ignatius Flameforge</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ignatius.png" width="200" alt="Ignatius Flameforge"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Neutral<br>
-      <b>Race:</b> Orc<br>
-      <b>Type:</b> Pyromancer<br>
-    </td>
-    <td>
-        A master of fire magic who forges spells as skillfully as weapons.<br><br>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/lydia.png" width="200" alt="Lydia Moonwhisper"/> | **Alignment:** Neutral<br>**Race:** Human<br>**Type:** Cleric | A compassionate healer who tends to the wounded with divine grace.<br><br>Touched by divine visions during a fever dream that nearly claimed her life as a child, Lydia awakened with the ability to hear the silent pleas of those who suffer beyond mortal remedy. This gentle soul found her calling not in grand temples or mighty congregations, but in the quiet moments between heartbeats where pain transforms into peace. Her healing touch carries the tender mercy of moonlight on still water, offering solace to all who seek it regardless of their allegiance or past transgressions, for she sees only the universal need for compassion in a world too familiar with wounds.<br><br>**"The moon shines equally upon saint and sinner"**, Lydia Moonwhisper |
 
-Born in the volcanic forges where his clan shaped steel and spirit alike, Ignatius discovered that flame responded to his will as naturally as hammer to anvil. This masterful pyromancer broke from orcish traditions of brute warfare, instead choosing to study the elegant art of fire magic with the same meticulous precision his ancestors applied to weapon-smithing. His spells burn with controlled fury, each incantation crafted like a blade tempered in dragon's breath, for he understands that true power lies not in wild destruction but in the disciplined mastery of elemental force.<br><br>
-<b>"Fire serves only those who respect its nature."</b>, Ignatius Flameforge
-    </td>
-  </tr>
-  <tr>
-    <td colspan="3">☠️ <b>Ember Fireheart</b></td>
-  </tr>
-  <tr>
-    <td width=250>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ember.png" width="200" alt="Ember Fireheart"/>
-    </td>
-    <td width=200>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Race:</b> Orc<br>
-      <b>Type:</b> Pyromancer<br>
-    </td>
-    <td>
-        A fierce sorceress whose burning passion fuels her destructive fire magic.<br><br>
+## ☠️ **Selene Moonwhisper**
 
-Raised among the smoldering ruins of her tribe's sacred flame-temples after raiders extinguished their eternal fires, Ember learned that rage could be transformed into something far more devastating than mere anger. This fierce sorceress carries within her heart an inferno that burns with the combined fury of every ancestor whose spirits were denied their rightful passage to the flame realms. Her magic erupts with volcanic intensity, each spell a primal scream of vengeance that turns enemies to ash and reduces strongholds to molten slag, for she has embraced destruction as both weapon and philosophy.<br><br>
-<b>"Let the world burn."</b>, Ember Fireheart
-    </td>
-  </tr>
-</table>
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" width="200" alt="Selene Moonwhisper"/> | **Alignment:** Chaotic<br>**Race:** Human<br>**Type:** Enchanter | A manipulator of perception and dreams, weaving illusions that blur truth and deceit.<br><br>Where Lydia's light soothes, Selene's twilight confounds. Born in the same hour but under a veiled moon, Selene awoke not to mercy, but to understanding—the cruel clarity that truth is merely what the mind accepts. Her fever dream did not bless her with healing, but cursed her with sight beyond sight: the whispers of doubt, the shimmer of false hope, the fragile veil between what is and what seems. In her hands, blue mana flows like mirrored water—distorting, reflecting, concealing. To her, compassion is a story told to comfort the weak; reality, a canvas to be rewritten with every flicker of will. Those who meet her gaze see not themselves, but what they most desire—or most fear.<br><br>**"There is no lie more perfect than the truth."**, Selene Moonwhisper |
+## ⚪ **Elderoak the Wise**
+
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elderoak.png" width="200" alt="Elderoak the Wise"/> | **Alignment:** Neutral<br>**Race:** Elf<br>**Type:** Druid | An ancient druid who maintains the balance between civilization and nature.<br><br>When the first cities began to rise from Orrivane's pristine wilderness, Elderoak stood witness as saplings grew into mighty oaks around the expanding stones of civilization. This ancient keeper of the old ways has watched kingdoms flourish and crumble like seasonal leaves, his ageless eyes reflecting the slow wisdom of forests that measure time in centuries rather than heartbeats. Neither friend nor foe to progress, he walks the delicate line between wild growth and ordered cultivation, ensuring that neither force overwhelms the other in the eternal dance of balance that sustains all life.<br><br>**"The tree that bends with the storm survives."**, Elderoak the Wise |
+
+## ☠️ **Valdris Bonecaller**
+
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/valdris.png" width="200" alt="Valdris Bonecaller"/> | **Alignment:** Chaotic<br>**Race:** Undead<br>**Type:** Necromancer | A sinister necromancer who commands the undead and delves into forbidden arts.<br><br>Once a promising scholar in Orrivane's most prestigious academy of healing arts, Valdris discovered that death was not an ending but a doorway to power beyond mortal comprehension. His obsession with conquering mortality itself led him down paths that twisted his noble intentions into something far darker, until the very forces he sought to master claimed his living flesh as payment for forbidden knowledge. Now neither alive nor truly dead, he commands legions of restless bones with the fervor of one who has tasted eternity's bitter truths and found them intoxicating.<br><br>**"Life clings so desperately to its fragile shell."**, Valdris Bonecaller |
+
+## ⚪ **Ignatius Flameforge**
+
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ignatius.png" width="200" alt="Ignatius Flameforge"/> | **Alignment:** Neutral<br>**Race:** Orc<br>**Type:** Pyromancer | A master of fire magic who forges spells as skillfully as weapons.<br><br>Born in the volcanic forges where his clan shaped steel and spirit alike, Ignatius discovered that flame responded to his will as naturally as hammer to anvil. This masterful pyromancer broke from orcish traditions of brute warfare, instead choosing to study the elegant art of fire magic with the same meticulous precision his ancestors applied to weapon-smithing. His spells burn with controlled fury, each incantation crafted like a blade tempered in dragon's breath, for he understands that true power lies not in wild destruction but in the disciplined mastery of elemental force.<br><br>**"Fire serves only those who respect its nature."**, Ignatius Flameforge |
+
+## ☠️ **Ember Fireheart**
+
+| Image | Stats | Description |
+|-------|--------|-------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ember.png" width="200" alt="Ember Fireheart"/> | **Alignment:** Chaotic<br>**Race:** Orc<br>**Type:** Pyromancer | A fierce sorceress whose burning passion fuels her destructive fire magic.<br><br>Raised among the smoldering ruins of her tribe's sacred flame-temples after raiders extinguished their eternal fires, Ember learned that rage could be transformed into something far more devastating than mere anger. This fierce sorceress carries within her heart an inferno that burns with the combined fury of every ancestor whose spirits were denied their rightful passage to the flame realms. Her magic erupts with volcanic intensity, each spell a primal scream of vengeance that turns enemies to ash and reduces strongholds to molten slag, for she has embraced destruction as both weapon and philosophy.<br><br>**"Let the world burn."**, Ember Fireheart |
