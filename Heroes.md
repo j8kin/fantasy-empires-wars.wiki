@@ -289,7 +289,7 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
     </td>
   </tr>
   <tr>
-    <td colspan="3">⚖️ <b>Kaer Dravane, the Restless Regent</b></td>
+    <td colspan="3">⚪ <b>Kaer Dravane, the Restless Regent</b></td>
   </tr>
   <tr>
     <td width=250>
