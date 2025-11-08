@@ -195,7 +195,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/Fighter.png" width="120" alt="Fighter"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/fighter.png" width="120" alt="Fighter"/>
     </td>
     <td>
       <h3>Fighter</h3>
@@ -218,7 +218,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/Hummerlord.png" width="120" alt="Hummerlord"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/hummerlord.png" width="120" alt="Hummerlord"/>
     </td>
     <td>
       <h3>Hummerlord</h3>
@@ -241,7 +241,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/Ogr.png" width="120" alt="Ogr"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ogr.png" width="120" alt="Ogr"/>
     </td>
     <td>
       <h3>Ogr</h3>
@@ -264,7 +264,7 @@ Regular army is a main force to rule the [Orrivane](History)
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/Ranger.png" width="120" alt="Ranger"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ranger.png" width="120" alt="Ranger"/>
     </td>
     <td>
       <h3>Ranger</h3>
