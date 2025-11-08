@@ -272,7 +272,29 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
-      <b>Alignment:</b> Lawful or Chaotic based on land type<br> 
+      <b>Alignment:</b> Lawful<br> 
+    </td>
+    <td>
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 30 + 3*lvl<br>
+        <b>defense:</b> 3 + 2*lvl<br>
+        <b>range:</b> 30 + 0.5*lvl<br>
+        <b>range damage:</b> 30 + 3*lvl<br>
+        <b>health:</b> 25 + 5*lvl<br>
+        <b>speed:</b> 5<br>
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/shadowblade.png" width="120" alt="Shadowblade"/>
+    </td>
+    <td>
+      <h3>Shadowblade</h3>
+      <b>Build cost:</b> 2500 💰<br>
+      <b>Turn to build:</b> 3<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
+      <b>Alignment:</b> Chaotic<br> 
     </td>
     <td>
         <b>Characteristics:</b><br>
