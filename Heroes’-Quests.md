@@ -10,10 +10,10 @@ Even survival itself is a form of victory.
 
 | Quest Name | Description | Suggested Level Range | Notes |
 |-------------|-------------|-----------------------|--------|
-| **The Echoing Ruins** | Explore ancient battlefields where the echoes of fallen warriors whisper through the mist. Restless spirits guard relics of forgotten empires. | Level **1–5** | Low danger, suitable for novice heroes. Rewards only **personal items**. |
-| **The Whispering Grove** | Venture into an ancient forest where the trees remember the dawn of time. Nature’s trials test the heart as much as the blade. | Level **6–10** | Moderate danger. Heroes may return with both **personal** and **limited relics**. |
-| **The Abyssal Crypt** | Descend into cursed catacombs where death itself stirs. The air drips with lost magic, and each step echoes a prayer for mercy. | Level **11–20** | High danger. Yields **rare relics**, **heroic artifacts**, and possible **empire boons**. |
-| **The Shattered Sky** | Pass beyond the mortal veil into fractured realms of pure mana. Only those of great power can survive its storms of creation. | Level **21–25** | Extremely dangerous. Rewards only **empire artifacts** and **legendary relics**. |
+| **The Echoing Ruins**<br>![The Echoing Ruins](https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/quest/the-echoing-ruins.png) | Explore ancient battlefields where the echoes of fallen warriors whisper through the mist. Restless spirits guard relics of forgotten empires. | Level **1–5** | Low danger, suitable for novice heroes. Rewards only **personal items**. |
+| **The Whispering Grove**<br>![The Whispering Grove](https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/quest/the-whispering-grove.png) | Venture into an ancient forest where the trees remember the dawn of time. Nature’s trials test the heart as much as the blade. | Level **6–10** | Moderate danger. Heroes may return with both **personal** and **limited relics**. |
+| **The Abyssal Crypt**<br>![The Abyssal Crypt](https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/quest/the-abyssal-crypt.png) | Descend into cursed catacombs where death itself stirs. The air drips with lost magic, and each step echoes a prayer for mercy. | Level **11–20** | High danger. Yields **rare relics**, **heroic artifacts**, and possible **empire boons**. |
+| **The Shattered Sky**<br>![The Shattered Sky](https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/quest/the-shattered-sky.png) | Pass beyond the mortal veil into fractured realms of pure mana. Only those of great power can survive its storms of creation. | Level **21–25** | Extremely dangerous. Rewards only **empire artifacts** and **legendary relics**. |
 
 ---
 
