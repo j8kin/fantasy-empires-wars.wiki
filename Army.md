@@ -7,18 +7,21 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><b> Melee combat units </b></td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Wardhands</h3></td>
+  </tr>
+  <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warrior.png" width="120" alt="Warriors"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ward-hands.png" width="120" alt="Wardhands"/>
     </td>
     <td>
-      <h3>Warriors</h3>
+      Local hands risen in necessity, their resolve rough but unbroken against Orrivane’s growing dread.<br><br>
       <b>Build cost:</b> 500 💰<br>
       <b>Turn to build:</b> 1<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 2 💰<br>
       <b>Alignment:</b> Neutral<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 8<br>
         <b>defense:</b> 6<br>
@@ -27,18 +30,44 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Warriors</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warrior.png" width="120" alt="Warriors"/>
+    </td>
+    <td>
+      Hardened veterans of countless skirmishes, these soldiers fight for gold, glory, or the fragile peace that follows both.<br><br>
+      <b>Build cost:</b> 500 💰<br>
+      <b>Turn to build:</b> 1<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 2 💰<br>
+      <b>Alignment:</b> Neutral<br>
+    </td>
+    <td width="120">
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 8<br>
+        <b>defense:</b> 6<br>
+        <b>health:</b> 25<br>
+        <b>speed:</b> 2<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><h3>Dwarfs</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dwarf.png" width="120" alt="Dwarfs"/>
     </td>
     <td>
-      <h3>Dwarfs</h3>
+      Clad in runed steel and bound by oath, Dwarves hold the line like mountains given form—unyielding, proud, and slow to fall.<br><br>
       <b>Build cost:</b> 700 💰<br>
       <b>Turn to build:</b> 1<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 3 💰<br>
       <b>Alignment:</b> Lawful<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 12<br>
         <b>defense:</b> 20<br>
@@ -47,18 +76,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Orcs</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/orc.png" width="120" alt="Orcs"/>
     </td>
     <td>
-      <h3>Orcs</h3>
+Forged in chaos and fire, Orcs live for the clash of steel—each battle a hymn to their untamed hunger for conquest.<br><br>
       <b>Build cost:</b> 600 💰<br>
       <b>Turn to build:</b> 1<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 1 💰<br>
       <b>Alignment:</b> Chaotic<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 10<br>
         <b>defense:</b> 15<br>
@@ -70,18 +102,21 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><b> Range combat units </b></td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Elves</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/elf.png" width="120" alt="Elfs"/>
     </td>
     <td>
-      <h3>Elfs</h3>
+Silent as moonlight and swift as wind through leaves, Elven archers strike before their foes even sense the bowstring’s whisper.<br><br>
       <b>Build cost:</b> 2500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 4 💰<br>
       <b>Alignment:</b> Lawful<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 15<br>
         <b>defense:</b> 4<br>
@@ -92,18 +127,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Dark elves</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dark-elf.png" width="120" alt="Dark elfs"/>
     </td>
     <td>
-      <h3>Dark elfs</h3>
+Born beneath shadowed groves, Dark Elves blend beauty with cruelty—their arrows carry both poison and pride.<br><br>
       <b>Build cost:</b> 2700 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 3 💰<br>
       <b>Alignment:</b> Chaotic<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 15<br>
         <b>defense:</b> 4<br>
@@ -114,18 +152,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Halfling</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halfling.png" width="120" alt="Halfling"/>
     </td>
     <td>
-      <h3> Halfling </h3>
+
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 20<br>
       <b>Maintenance cost:</b> 1 💰<br>
       <b>Alignment:</b> Lawful<br> (?)
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 5<br>
         <b>defense:</b> 4<br>
@@ -139,18 +180,21 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><b> Warmachine </b></td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Ballista </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ballista.png" width="120" alt="Ballista"/>
     </td>
     <td>
-      <h3>Ballista</h3>
+Ancient engines of precision death, Ballistae pierce armor and arrogance alike with thunderous finality.<br><br>
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 1 💰<br>
       <b>Alignment:</b> Neutral<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 0<br>
         <b>defense:</b> 0<br>
@@ -163,18 +207,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Catapult</h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/catapult.png" width="120" alt="Catapult"/>
     </td>
     <td>
-      <h3> Catapult </h3>
+Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory—patient, implacable, and deaf to mercy.<br><br>
       <b>Build cost:</b> 2000 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 1 💰<br>
       <b>Alignment:</b> Neutral<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 0<br>
         <b>defense:</b> 0<br>
@@ -194,18 +241,21 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><b> Non-magic Heroes </b></td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Warsmith</h3></td>
+  </tr>
+  <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/fighter.png" width="120" alt="Fighter"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warsmith.png" width="120" alt="Fighter"/>
     </td>
     <td>
-      <h3>Fighter</h3>
+Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each strike a protest against tyranny and weakness.<br><br>
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 + 20*lvl 💰<br>
       <b>Alignment:</b> Neutral<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 30 + 3*lvl<br>
         <b>defense:</b> 3 + 2*lvl<br>
@@ -217,18 +267,47 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Fighter</h3></td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/fighter.png" width="120" alt="Fighter"/>
+    </td>
+    <td>
+Champions of the common folk, Fighters carry the banners of law and honor into every battle, their courage as sharp as their blades.<br><br>
+      <b>Build cost:</b> 1500 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 100 + 20*lvl 💰<br>
+      <b>Alignment:</b> Neutral<br>
+    </td>
+    <td width="120">
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 30 + 3*lvl<br>
+        <b>defense:</b> 3 + 2*lvl<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 30 + 3*lvl<br>
+        <b>health:</b> 18 + 4*lvl<br>
+        <b>speed:</b> 4<br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front) 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><h3> Hummerlord </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/hummerlord.png" width="120" alt="Hummerlord"/>
     </td>
     <td>
-      <h3>Hummerlord</h3>
+Bearing hammers that have shattered both stone and legend, Hammerlords are dwarven paragons of strength and unyielding resolve.<br><br>
       <b>Build cost:</b> 2000 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 150 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 40 + 3.5*lvl<br>
         <b>defense:</b> 7 + 3*lvl<br>
@@ -240,18 +319,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Ogr </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ogr.png" width="120" alt="Ogr"/>
     </td>
     <td>
-      <h3>Ogr</h3>
+Once feared as destroyers, the Ogr champions now fight with grim purpose—seeking to silence all who dare wield the arcane.<br><br>
       <b>Build cost:</b> 1700 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 80 + < level >*15 💰<br>
       <b>Alignment:</b> Chaotic<br>
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 70 + 2*lvl<br>
         <b>defense:</b> 30 + 2*lvl<br>
@@ -263,18 +345,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Ranger </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ranger.png" width="120" alt="Ranger"/>
     </td>
     <td>
-      <h3>Ranger</h3>
+Keepers of forgotten groves, Rangers walk unseen between root and shadow, striking swiftly to preserve the wild balance of Orrivane.<br><br>
       <b>Build cost:</b> 2500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Lawful<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 30 + 3*lvl<br>
         <b>defense:</b> 3 + 2*lvl<br>
@@ -285,18 +370,21 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Shadowblade </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/shadowblade.png" width="120" alt="Shadowblade"/>
     </td>
     <td>
-      <h3>Shadowblade</h3>
+A silent killer born of twilight, where loyalty is as thin as moonlight.<br><br>
       <b>Build cost:</b> 2500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 200 + 20*lvl 💰<br>
       <b>Alignment:</b> Chaotic<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 30 + 3*lvl<br>
         <b>defense:</b> 3 + 2*lvl<br>
@@ -310,11 +398,14 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><b> Magic Heroes </b></td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Cleric </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/cleric.png" width="120" alt="Cleric"/>
     </td>
     <td>
-      <h3>Cleric</h3>
+Guided by celestial whispers, Clerics mend the wounds of body and spirit alike, their faith a shield against the growing dark.<br><br>
       <b>Build cost:</b> 3500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
@@ -322,7 +413,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Alignment:</b> Lawful<br>
       <b>White Mana:</b> 1*lvl<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 25 + 2*lvl<br>
         <b>defense:</b> 7 + 2*lvl<br>
@@ -335,11 +426,14 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Druid </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/druid.png" width="120" alt="Druid"/>
     </td>
     <td>
-      <h3>Druid</h3>
+Bound to the heartbeat of the wild, Druids channel Orrivane’s living breath—healing, nurturing, and unleashing nature’s wrath.<br><br>
       <b>Build cost:</b> 3500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
@@ -347,7 +441,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Alignment:</b> Lawful<br>
       <b>Green Mana:</b> 1.2*lvl<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 20 + 2*lvl<br>
         <b>defense:</b> 4 + 2*lvl<br>
@@ -360,11 +454,14 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Enchanter </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/enchanter.png" width="120" alt="Enchanter"/>
     </td>
     <td>
-      <h3>Enchanter</h3>
+Masters of unseen threads, Enchanters weave illusions and insight from pure thought, bending truth like light through a prism.<br><br>
       <b>Build cost:</b> 3500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
@@ -372,7 +469,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Alignment:</b> Neutral<br>
       <b>Blue Mana:</b> 1.4*lvl<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 15 + 2.4*lvl<br>
         <b>defense:</b> 20 + 2*lvl<br>
@@ -385,11 +482,14 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Pyromancer </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/pyromancer.png" width="120" alt="Pyromancer"/>
     </td>
     <td>
-      <h3> Pyromancer </h3>
+Born of embers and fury, Pyromancers command the flames of creation—each spell a hymn to passion and ruin.<br><br>
       <b>Build cost:</b> 3500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
@@ -397,7 +497,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Alignment:</b> Chaotic<br>
       <b>Red Mana:</b> 1.6*lvl<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> use fireball<br>
         <b>defense:</b> 20 + 2*lvl<br>
@@ -411,11 +511,14 @@ Regular army is a main force to rule the [Orrivane](History)
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3> Necromancer </h3></td>
+  </tr>
+  <tr>
     <td>
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/necromancer.png" width="120" alt="Necromancer"/>
     </td>
     <td>
-      <h3> Necromancer </h3>
+Whisperers of death’s secrets, Necromancers blur the line between decay and command, binding restless souls to their grim will.<br><br>
       <b>Build cost:</b> 3500 💰<br>
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
@@ -423,7 +526,7 @@ Regular army is a main force to rule the [Orrivane](History)
       <b>Alignment:</b> Chaotic<br>
       <b>Black Mana:</b> 1.8*lvl<br> 
     </td>
-    <td>
+    <td width="120">
         <b>Characteristics:</b><br>
         <b>attack:</b> 15 + 1.5*lvl<br>
         <b>defense:</b> 20 + 2*lvl<br>
