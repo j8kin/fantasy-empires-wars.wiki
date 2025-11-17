@@ -10,8 +10,8 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><h3>Wardhands</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ward-hands.png" width="120" alt="Wardhands"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ward-hands.png" width="200" alt="Wardhands"/>
     </td>
     <td>
       Local hands risen in necessity, their resolve rough but unbroken against Orrivane's growing dread.<br><br>
@@ -33,8 +33,8 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><h3>Warriors</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warrior.png" width="120" alt="Warriors"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warrior.png" width="200" alt="Warriors"/>
     </td>
     <td>
       Hardened veterans of countless skirmishes, these soldiers fight for gold, glory, or the fragile peace that follows both.<br><br>
@@ -56,8 +56,8 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><h3>Dwarfs</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dwarf.png" width="120" alt="Dwarfs"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dwarf.png" width="200" alt="Dwarfs"/>
     </td>
     <td>
       Clad in runed steel and bound by oath, Dwarves hold the line like mountains given form—unyielding, proud, and slow to fall.<br><br>
@@ -79,8 +79,8 @@ Regular army is a main force to rule the [Orrivane](History)
     <td colspan="3"><h3> Orcs</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/orc.png" width="120" alt="Orcs"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/orc.png" width="200" alt="Orcs"/>
     </td>
     <td>
 Forged in chaos and fire, Orcs live for the clash of steel—each battle a hymn to their untamed hunger for conquest.<br><br>
@@ -105,8 +105,8 @@ Forged in chaos and fire, Orcs live for the clash of steel—each battle a hymn 
     <td colspan="3"><h3>Elves</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/elf.png" width="120" alt="Elfs"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/elf.png" width="200" alt="Elfs"/>
     </td>
     <td>
 Silent as moonlight and swift as wind through leaves, Elven archers strike before their foes even sense the bowstring's whisper.<br><br>
@@ -130,8 +130,8 @@ Silent as moonlight and swift as wind through leaves, Elven archers strike befor
     <td colspan="3"><h3>Dark elves</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dark-elf.png" width="120" alt="Dark elfs"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/dark-elf.png" width="200" alt="Dark elfs"/>
     </td>
     <td>
 Born beneath shadowed groves, Dark Elves blend beauty with cruelty—their arrows carry both poison and pride.<br><br>
@@ -155,8 +155,8 @@ Born beneath shadowed groves, Dark Elves blend beauty with cruelty—their arrow
     <td colspan="3"><h3>Halfling</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halflings.png" width="120" alt="Halfling"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halflings.png" width="200" alt="Halfling"/>
     </td>
     <td>
 Small in stature, stubborn in spirit—halfling slingers pelt foes with stones and startling courage.<br><br>
@@ -183,8 +183,8 @@ Small in stature, stubborn in spirit—halfling slingers pelt foes with stones a
     <td colspan="3"><h3> Ballista </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ballista.png" width="120" alt="Ballista"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ballista.png" width="200" alt="Ballista"/>
     </td>
     <td>
 Ancient engines of precision death, Ballistae pierce armor and arrogance alike with thunderous finality.<br><br>
@@ -210,8 +210,8 @@ Ancient engines of precision death, Ballistae pierce armor and arrogance alike w
     <td colspan="3"><h3>Catapult</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/catapult.png" width="120" alt="Catapult"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/catapult.png" width="200" alt="Catapult"/>
     </td>
     <td>
 Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory—patient, implacable, and deaf to mercy.<br><br>
@@ -244,8 +244,8 @@ Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory�
     <td colspan="3"><h3>Warsmith</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warsmith.png" width="120" alt="Fighter"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warsmith.png" width="200" alt="Fighter"/>
     </td>
     <td>
 Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each strike a protest against tyranny and weakness.<br><br>
@@ -270,8 +270,8 @@ Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each st
     <td colspan="3"><h3>Fighter</h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/fighter.png" width="120" alt="Fighter"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/fighter.png" width="200" alt="Fighter"/>
     </td>
     <td>
 Champions of the common folk, Fighters carry the banners of law and honor into every battle, their courage as sharp as their blades.<br><br>
@@ -296,8 +296,8 @@ Champions of the common folk, Fighters carry the banners of law and honor into e
     <td colspan="3"><h3> Hammerlord </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/hummerlord.png" width="120" alt="Hummerlord"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/hummerlord.png" width="200" alt="Hummerlord"/>
     </td>
     <td>
 Bearing hammers that have shattered both stone and legend, Hammerlords are dwarven paragons of strength and unyielding resolve.<br><br>
@@ -322,8 +322,8 @@ Bearing hammers that have shattered both stone and legend, Hammerlords are dwarv
     <td colspan="3"><h3> Ogr </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ogr.png" width="120" alt="Ogr"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ogr.png" width="200" alt="Ogr"/>
     </td>
     <td>
 Once feared as destroyers, the Ogr champions now fight with grim purpose—seeking to silence all who dare wield the arcane.<br><br>
@@ -348,8 +348,8 @@ Once feared as destroyers, the Ogr champions now fight with grim purpose—seeki
     <td colspan="3"><h3> Ranger </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ranger.png" width="120" alt="Ranger"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/ranger.png" width="200" alt="Ranger"/>
     </td>
     <td>
 Keepers of forgotten groves, Rangers walk unseen between root and shadow, striking swiftly to preserve the wild balance of Orrivane.<br><br>
@@ -373,8 +373,8 @@ Keepers of forgotten groves, Rangers walk unseen between root and shadow, striki
     <td colspan="3"><h3> Shadowblade </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/shadowblade.png" width="120" alt="Shadowblade"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/shadowblade.png" width="200" alt="Shadowblade"/>
     </td>
     <td>
 A silent killer born of twilight, where loyalty is as thin as moonlight.<br><br>
@@ -401,8 +401,8 @@ A silent killer born of twilight, where loyalty is as thin as moonlight.<br><br>
     <td colspan="3"><h3> Cleric </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/cleric.png" width="120" alt="Cleric"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/cleric.png" width="200" alt="Cleric"/>
     </td>
     <td>
 Guided by celestial whispers, Clerics mend the wounds of body and spirit alike, their faith a shield against the growing dark.<br><br>
@@ -411,7 +411,9 @@ Guided by celestial whispers, Clerics mend the wounds of body and spirit alike, 
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
       <b>Alignment:</b> Lawful<br>
-      <b>White Mana:</b> 1<br> 
+      <b>White Mana:</b> 1<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)<br>
+        Bless all units in range 20 (?), the do max damage (?)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -421,16 +423,14 @@ Guided by celestial whispers, Clerics mend the wounds of body and spirit alike, 
         <b>range damage:</b> 25<br>
         <b>health:</b> 20<br>
         <b>speed:</b> 2<br>
-        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)<br>
-        Bless all units in range 20 (?), the do max damage (?)
     </td>
   </tr>
   <tr>
     <td colspan="3"><h3> Druid </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/druid.png" width="120" alt="Druid"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/druid.png" width="200" alt="Druid"/>
     </td>
     <td>
 Bound to the heartbeat of the wild, Druids channel Orrivane's living breath—healing, nurturing, and unleashing nature's wrath.<br><br>
@@ -439,7 +439,9 @@ Bound to the heartbeat of the wild, Druids channel Orrivane's living breath—he
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
       <b>Alignment:</b> Lawful<br>
-      <b>Green Mana:</b> 1<br> 
+      <b>Green Mana:</b> 1<br><br>
+        Could kill in Range 2 up to 6 unit in front in two rows by magical damage (it means that enemy defense take in account in half less)<br>
+        Hast ( + 1 speed) all units in range 20 (?)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -449,16 +451,14 @@ Bound to the heartbeat of the wild, Druids channel Orrivane's living breath—he
         <b>range damage:</b> 20<br>
         <b>health:</b> 22<br>
         <b>speed:</b> 3<br>
-        Could kill in Range 2 up to 6 unit in front in two rows by magical damage (it means that enemy defense take in account in half less)<br>
-        Hast ( + 1 speed) all units in range 20 (?)
     </td>
   </tr>
   <tr>
     <td colspan="3"><h3> Enchanter </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/enchanter.png" width="120" alt="Enchanter"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/enchanter.png" width="200" alt="Enchanter"/>
     </td>
     <td>
 Masters of unseen threads, Enchanters weave illusions and insight from pure thought, bending truth like light through a prism.<br><br>
@@ -467,7 +467,9 @@ Masters of unseen threads, Enchanters weave illusions and insight from pure thou
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
       <b>Alignment:</b> Neutral<br>
-      <b>Blue Mana:</b> 1<br> 
+      <b>Blue Mana:</b> 1<br><br>
+        Range attack is an Ice-Bolt. All units in range 1 around the target lost -1 speed for 5-10 seconds (?)<br>
+        Ice-bolt not fire throw the obstacles (trees, walls, buildings etc)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -477,16 +479,14 @@ Masters of unseen threads, Enchanters weave illusions and insight from pure thou
         <b>range damage:</b> 15<br>
         <b>health:</b> 16<br>
         <b>speed:</b> 2<br>
-        Range attack is an Ice-Bolt. All units in range 1 around the target lost -1 speed for 5-10 seconds (?)<br>
-        Ice-bolt not fire throw the obstacles (trees, walls, buildings etc)
     </td>
   </tr>
   <tr>
     <td colspan="3"><h3> Pyromancer </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/pyromancer.png" width="120" alt="Pyromancer"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/pyromancer.png" width="200" alt="Pyromancer"/>
     </td>
     <td>
 Born of embers and fury, Pyromancers command the flames of creation—each spell a hymn to passion and ruin.<br><br>
@@ -495,7 +495,10 @@ Born of embers and fury, Pyromancers command the flames of creation—each spell
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
       <b>Alignment:</b> Chaotic<br>
-      <b>Red Mana:</b> 1<br> 
+      <b>Red Mana:</b> 1<br><br>
+        Cast fireball. Damage all units in radius 2 from the target.<br>
+        Friendly fire (allied units and even Pyromancer itself get damage)<br>
+        Destroy the obstacles on battlefield include buildings (wall, barracks etc)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -505,17 +508,14 @@ Born of embers and fury, Pyromancers command the flames of creation—each spell
         <b>range damage:</b> 30<br>
         <b>health:</b> 18<br>
         <b>speed:</b> 2<br>
-        Cast fireball. Damage all units in radius 2 from the target.<br>
-        Friendly fire (allied units and even Pyromancer itself get damage)<br>
-        Destroy the obstacles on battlefield include buildings (wall, barracks etc)
     </td>
   </tr>
   <tr>
     <td colspan="3"><h3> Necromancer </h3></td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/necromancer.png" width="120" alt="Necromancer"/>
+    <td width="200">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/necromancer.png" width="200" alt="Necromancer"/>
     </td>
     <td>
 Whisperers of death's secrets, Necromancers blur the line between decay and command, binding restless souls to their grim will.<br><br>
@@ -524,7 +524,10 @@ Whisperers of death's secrets, Necromancers blur the line between decay and comm
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
       <b>Alignment:</b> Chaotic<br>
-      <b>Black Mana:</b> 1<br> 
+      <b>Black Mana:</b> 1<br><br> 
+        Cast plague. Damage all units in radius 2 from the target. Undead is not affected.<br>
+        Friendly fire (allied units except Undead are affected)<br>
+        No line of sight (could cast beyond the obstacles)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -534,9 +537,6 @@ Whisperers of death's secrets, Necromancers blur the line between decay and comm
         <b>range damage:</b> 35<br>
         <b>health:</b> 15<br>
         <b>speed:</b> 2<br>
-        Cast plague. Damage all units in radius 2 from the target. Undead is not affected.<br>
-        Friendly fire (allied units except Undead are affected)<br>
-        No line of sight (could cast beyond the obstacles)
     </td>
   </tr>
 </table>
