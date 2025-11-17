@@ -192,7 +192,8 @@ Ancient engines of precision death, Ballistae pierce armor and arrogance alike w
       <b>Turn to build:</b> 3<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 150 💰<br>
-      <b>Alignment:</b> Neutral<br>
+      <b>Alignment:</b> Neutral<br><br>
+        Could kill up to 3 units if they are in one line.
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -202,8 +203,6 @@ Ancient engines of precision death, Ballistae pierce armor and arrogance alike w
         <b>range:</b> 35<br>
         <b>range damage:</b> 25<br>
         <b>speed:</b> 0<br>
-        Could kill up to 3 units if they are in one line.
-        All players could recruit on any Land Type.
     </td>
   </tr>
   <tr>
@@ -219,7 +218,8 @@ Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory�
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 50 💰<br>
-      <b>Alignment:</b> Neutral<br>
+      <b>Alignment:</b> Neutral<br><br>
+        Destroy the buildings. Damage all units in radius 1.<br>
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -229,8 +229,6 @@ Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory�
         <b>range:</b> -<br>
         <b>range damage:</b> -<br>
         <b>speed:</b> 0<br>
-        Destroy the buildings. Damage all units in radius 1.<br>
-        All players could recruit on any Land Type.
     </td>
   </tr>
 </table>
@@ -253,7 +251,8 @@ Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each st
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
-      <b>Alignment:</b> Chaotic<br>
+      <b>Alignment:</b> Chaotic<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -263,7 +262,6 @@ Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each st
         <b>range damage:</b> 30<br>
         <b>health:</b> 18<br>
         <b>speed:</b> 4<br>
-        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
   </tr>
   <tr>
@@ -279,7 +277,8 @@ Champions of the common folk, Fighters carry the banners of law and honor into e
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
-      <b>Alignment:</b> Lawful<br>
+      <b>Alignment:</b> Lawful<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -289,7 +288,6 @@ Champions of the common folk, Fighters carry the banners of law and honor into e
         <b>range damage:</b> 30<br>
         <b>health:</b> 18<br>
         <b>speed:</b> 4<br>
-        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
   </tr>
   <tr>
@@ -305,7 +303,8 @@ Bearing hammers that have shattered both stone and legend, Hammerlords are dwarv
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
-      <b>Alignment:</b> Lawful<br>
+      <b>Alignment:</b> Lawful<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -315,7 +314,6 @@ Bearing hammers that have shattered both stone and legend, Hammerlords are dwarv
         <b>range damage:</b> 40<br>
         <b>health:</b> 25<br>
         <b>speed:</b> 4<br>
-        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
   </tr>
   <tr>
@@ -331,7 +329,8 @@ Once feared as destroyers, the Ogr champions now fight with grim purpose—seeki
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
       <b>Maintenance cost:</b> 100 💰<br>
-      <b>Alignment:</b> Chaotic<br>
+      <b>Alignment:</b> Chaotic<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
     <td width="120">
         <b>Characteristics:</b><br>
@@ -341,7 +340,6 @@ Once feared as destroyers, the Ogr champions now fight with grim purpose—seeki
         <b>range damage:</b> 45<br>
         <b>health:</b> 30<br>
         <b>speed:</b> 3<br>
-        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
     </td>
   </tr>
   <tr>
