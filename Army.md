@@ -159,7 +159,7 @@ Born beneath shadowed groves, Dark Elves blend beauty with cruelty—their arrow
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halflings.png" width="120" alt="Halfling"/>
     </td>
     <td>
-TBD<br><br>
+Small in stature, stubborn in spirit—halfling slingers pelt foes with stones and startling courage.<br><br>
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 20<br>
