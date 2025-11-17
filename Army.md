@@ -156,7 +156,7 @@ Born beneath shadowed groves, Dark Elves blend beauty with cruelty—their arrow
   </tr>
   <tr>
     <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halfling.png" width="120" alt="Halfling"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/halflings.png" width="120" alt="Halfling"/>
     </td>
     <td>
 TBD<br><br>
