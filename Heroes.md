@@ -7,7 +7,7 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/alaric.png" width="200" alt="Alaric the Bold"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/alaric.png" style="width: 250px" alt="Alaric the Bold"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Lawful<br>
@@ -26,7 +26,7 @@ Born among the golden plains of Orrivane, he rose to knighthood through unwaveri
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/morgana.png" width="200" alt="Morgana Shadowweaver"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/morgana.png" style="width: 250px" alt="Morgana Shadowweaver"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -45,7 +45,7 @@ A sorceress who has long abandoned mortal flesh in pursuit of forbidden power. O
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/thorin.png" width="200" alt="Thorin Ironforge"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/thorin.png" style="width: 250px" alt="Thorin Ironforge"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -64,7 +64,7 @@ Forged in the blazing heart of his ancestral forges deep within the mountains of
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/vex.png" width="200" alt="Vex the Cunning"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/vex.png" style="width: 250px" alt="Vex the Cunning"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Lawful<br>
@@ -83,7 +83,7 @@ Sworn to guard the timeless forests of Orrivane where every tree whispers the me
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/grimjaw.png" width="200" alt="Grimjaw the Destroyer"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/grimjaw.png" style="width: 250px" alt="Grimjaw the Destroyer"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -102,7 +102,7 @@ In the blood-soaked battlefields of the eastern steppes, where the weak fall lik
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/serena.png" width="200" alt="Serena Lightbringer"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/serena.png" style="width: 250px" alt="Serena Lightbringer"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Lawful<br>
@@ -121,7 +121,7 @@ In the sacred halls where prayer becomes power and faith transforms into tangibl
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kael.png" width="200" alt="Kael Stormwind"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kael.png" style="width: 250px" alt="Kael Stormwind"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -140,7 +140,7 @@ Born under a tempest that raged for seven days across Orrivane's northern reache
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elara.png" width="200" alt="Elara Starshot"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elara.png" style="width: 250px" alt="Elara Starshot"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -159,7 +159,7 @@ Cast out from the shadowed spires of her ancestral realm for crimes too cunning 
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/marcus.png" width="200" alt="Marcus the Divine"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/marcus.png" style="width: 250px" alt="Marcus the Divine"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Lawful<br>
@@ -178,7 +178,7 @@ Orphaned by plague in the war-torn villages of Orrivane's borderlands, Marcus fo
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/lydia.png" width="200" alt="Lydia Moonwhisper"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/lydia.png" style="width: 250px" alt="Lydia Moonwhisper"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -197,7 +197,7 @@ Touched by divine visions during a fever dream that nearly claimed her life as a
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" width="200" alt="Selene Moonwhisper"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" style="width: 250px" alt="Selene Moonwhisper"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -217,7 +217,7 @@ Those who meet her gaze see not themselves, but what they most desire—or most 
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elderoak.png" width="200" alt="Elderoak the Wise"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elderoak.png" style="width: 250px" alt="Elderoak the Wise"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -236,7 +236,7 @@ When the first cities began to rise from Orrivane's pristine wilderness, Elderoa
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/valdris.png" width="200" alt="Valdris Bonecaller"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/valdris.png" style="width: 250px" alt="Valdris Bonecaller"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -255,7 +255,7 @@ Once a promising scholar in Orrivane's most prestigious academy of healing arts,
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ignatius.png" width="200" alt="Ignatius Flameforge"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ignatius.png" style="width: 250px" alt="Ignatius Flameforge"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -274,7 +274,7 @@ Born in the volcanic forges where his clan shaped steel and spirit alike, Ignati
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ember.png" width="200" alt="Ember Fireheart"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ember.png" style="width: 250px" alt="Ember Fireheart"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Chaotic<br>
@@ -293,7 +293,7 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kaer.png" width="200" alt="Ember Fireheart"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kaer.png" style="width: 250px" alt="Ember Fireheart"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
