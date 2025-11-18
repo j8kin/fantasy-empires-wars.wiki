@@ -19,9 +19,8 @@ Buildings play a very important role in the game.
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/demolish.png"
- width="150" alt="Demolition" />
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/demolish.png" width="200" alt="Demolition" />
 </td>
 <td>
 Before constructing another building on the same territory, the existing building must be destroyed.<br><br>
@@ -35,9 +34,8 @@ Before constructing another building on the same territory, the existing buildin
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/stronghold.png"
- width="150" alt="Stronghold" />
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/stronghold.png" width="200" alt="Stronghold" />
 </td>
 <td>
 <b>Main building of a territory.</b><br>
@@ -103,8 +101,8 @@ no maintenance cost
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/barracks.png" width="150" alt="Barracks"/>
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/barracks.png" width="200" alt="Barracks"/>
 </td>
 <td>
 Trains units for the player’s army.<br><br>
@@ -157,12 +155,12 @@ Trains units for the player’s army.<br><br>
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-white.png" width="150" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-blue.png" width="150" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-green.png" width="150" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-red.png" width="150" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-black.png" width="150" alt="Mage-Tower"/>
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-white.png" width="200" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-blue.png" width="200" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-green.png" width="200" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-red.png" width="200" alt="Mage-Tower"/><br>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-black.png" width="200" alt="Mage-Tower"/>
 </td>
 <td>
 Magic Heroes can be recruited only in the Mage-Tower.<br>
@@ -235,8 +233,8 @@ There are five types of Mage-Towers: ⚪ White, 🟢 Green, 🔵 Blue, 🔴 Red,
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/watchtower.png" width="150" alt="Watch Tower"/>
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/watchtower.png" width="200" alt="Watch Tower"/>
 </td>
 <td>
 Provides vision over neighboring territories in Radius 3 (?).<br>
@@ -253,8 +251,8 @@ For Necromancer player add fog of war on the same radius if it is turn on in gam
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/outpost.png" width="150" alt="Outpost"/>
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/outpost.png" width="200" alt="Outpost"/>
 </td>
 <td>
 The army stationed at the outpost becomes the defender for all border lands within a radius of 4.<br><br>
@@ -284,8 +282,8 @@ If walls are present along the entire path between the outpost and the defending
 </td>
 </tr>
 <tr>
-<td>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/wall.png" width="150" alt="Wall"/>
+<td style="width: 200px">
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/wall.png" width="200" alt="Wall"/>
 </td>
 <td>
 Defensive structure.<br>

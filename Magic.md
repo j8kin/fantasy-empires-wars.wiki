@@ -25,8 +25,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/turn-undead.png" width="150" alt="Turn Undead"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/turn-undead.png" width="200" alt="Turn Undead"/>
     </td>
     <td>
       <h3>Turn Undead</h3>
@@ -36,8 +36,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/view.png" width="150" alt="View Territory"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/view.png" width="200" alt="View Territory"/>
     </td>
     <td>
       <h3>View Territory</h3>
@@ -47,8 +47,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/blessing.png" width="150" alt="Blessing of Protection"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/blessing.png" width="200" alt="Blessing of Protection"/>
     </td>
     <td>
       <h3>Blessing of Protection</h3>
@@ -58,8 +58,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/heal.png" width="150" alt="Heal Wounded"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/white/heal.png" width="200" alt="Heal Wounded"/>
     </td>
     <td>
       <h3>Heal Wounded</h3>
@@ -79,8 +79,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/illusion.png" width="150" alt="Illusion Army"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/illusion.png" width="200" alt="Illusion Army"/>
     </td>
     <td>
       <h3>Illusion Army</h3>
@@ -90,8 +90,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/teleport.png" width="150" alt="Teleport"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/teleport.png" width="200" alt="Teleport"/>
     </td>
     <td>
       <h3> Teleport </h3>
@@ -101,8 +101,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/tornado.png" width="150" alt="Tornado"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/blue/tornado.png" width="200" alt="Tornado"/>
     </td>
     <td>
       <h3> Tornado </h3>
@@ -122,8 +122,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/fertile-lands.png" width="150" alt="Fertile Lands"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/fertile-lands.png" width="200" alt="Fertile Lands"/>
     </td>
     <td>
       <h3>Fertile Lands</h3>
@@ -133,8 +133,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/roots.png" width="150" alt="Entangling Roots"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/roots.png" width="200" alt="Entangling Roots"/>
     </td>
     <td>
       <h3>Entangling Roots</h3>
@@ -144,8 +144,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/beast.png" width="150" alt="Beast Attack"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/beast.png" width="200" alt="Beast Attack"/>
     </td>
     <td>
       <h3>Beast Attack</h3>
@@ -155,8 +155,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/earthquake.png" width="150" alt="Earthquake"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/earthquake.png" width="200" alt="Earthquake"/>
     </td>
     <td>
       <h3> Earthquake </h3>
@@ -177,8 +177,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/forge-of-war.png" width="150" alt="Forge of War"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/forge-of-war.png" width="200" alt="Forge of War"/>
     </td>
     <td>
       <h3> Forge of War </h3>
@@ -188,8 +188,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/firestorm.png" width="150" alt="Firestorm"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/firestorm.png" width="200" alt="Firestorm"/>
     </td>
     <td>
       <h3> Firestorm </h3>
@@ -199,8 +199,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/meteor.png" width="150" alt="Meteor Shower"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/meteor.png" width="200" alt="Meteor Shower"/>
     </td>
     <td>
       <h3> Meteor Shower </h3>
@@ -221,8 +221,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/corruption.png" width="150" alt="Corruption"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/corruption.png" width="200" alt="Corruption"/>
     </td>
     <td>
       <h3> Corruption </h3>
@@ -232,8 +232,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/raise.png" width="150" alt="Raise Dead Hero"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/raise.png" width="200" alt="Raise Dead Hero"/>
     </td>
     <td>
       <h3> Raise Dead Hero </h3>
@@ -243,8 +243,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/summon.png" width="150" alt="Summon Undead"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/summon.png" width="200" alt="Summon Undead"/>
     </td>
     <td>
       <h3> Summon Undead </h3>
@@ -254,8 +254,8 @@ Mana is used to cast spells on the Game Map.
     </td>
   </tr>
   <tr>
-    <td>
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/plague.png" width="150" alt="Plague"/>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/plague.png" width="200" alt="Plague"/>
     </td>
     <td>
       <h3> Plague </h3>
