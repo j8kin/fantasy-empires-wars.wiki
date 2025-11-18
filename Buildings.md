@@ -52,7 +52,7 @@ no maintenance cost
 
 &nbsp;&nbsp;<b>Territory Control</b>
 <ul>
-<li>All territories within radius 2 around the Stronghold become the player’s territory.
+<li>All territories within radius 1 around the Stronghold become the player’s territory.
 <ul>
 <li>For Necromancer player add fog of war on Radius 3 if fog of war turn on in game settings</li>
 </ul>
