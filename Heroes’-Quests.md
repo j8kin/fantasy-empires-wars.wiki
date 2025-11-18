@@ -92,12 +92,12 @@ They alter the balance of realms, not just heroes.
 
 ---
 
-| Quest | Personal Items | Personal Artifacts | Relics | Empire Artifacts | Max Hero Level | Overall Reward Chance |
-|--------|----------------|-------------------|---------|------------------|----------------|----------------------|
-| **The Echoing Ruins** | ❌ | ✔️ (100%) | ❌ | ❌ | 5              | 55% |
-| **The Whispering Grove** | ✔️ (30%) | ✔️ (70%) | ❌ | ❌ | 10             | 50% |
-| **The Abyssal Crypt** | ✔️ (35%) | ✔️ (45%) | ✔️ (20%) | ❌ | 15             | 45% |
-| **The Shattered Sky** | ❌ | ❌ | ✔️ (40%) | ✔️ (60%) | 20             | 40% |
+| Quest | Personal Artifacts | Relics | Empire Artifacts | Max Hero Level | Overall Reward Chance |
+|--------|-------------------|---------|------------------|----------------|----------------------|
+| **The Echoing Ruins** |  ✔️ (100%) | ❌ | ❌ | 5              | 55% |
+| **The Whispering Grove** | ✔️ (30%) | ✔️ (70%) | ❌ | 10             | 50% |
+| **The Abyssal Crypt** | ✔️ (25%) | ✔️ (55%) | ✔️ (20%) | 15             | 45% |
+| **The Shattered Sky** |  ❌ | ✔️ (60%) | ✔️ (40%) | 20             | 40% |
 > **Note:** Percentages show the distribution of reward types when a reward is obtained.
 > Empire Artifacts are obtained through personal items/artifacts that have empire-wide effects.
 
