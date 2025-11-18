@@ -19,19 +19,27 @@ Even survival itself is a form of victory.
 
 ## 🎲 Quest Outcome Rules
 
-| Hero Level | Survival Chance | Reward Chance | Notes |
-|-------------|----------------|----------------|--------|
-| **1–5** | 60–80% | 30% | Cannot gain level beyond **5** in this quest. Only personal artifacts may be found. |
-| **6–10** | 70–85% | 40% | Chance to find rare relics and gain 1 level (up to 15). |
-| **10–20** | 75–90% | 45% | High risk but valuable relics and rare empire artifacts possible. |
-| **21–32** | 90–100% | 20–35% | Heroes above 25 **always survive**, but high-level quests yield fewer treasures. |
-| **All Levels** | — | — | Surviving heroes always gain **+1 level**, up to the quest’s cap. |
+### Survival Formula
+Survival Chance = 80% + (Hero Level - 1 - (Quest Level - 1) × 5) × 5%
 
-> **Note:** Heroes cannot exceed the level limit of their quest.  
-> Sending a level 5 hero to *The Echoing Ruins* yields no experience beyond that cap.
+### Reward Formula  
+Reward Chance = 55% - (Quest Level - 1) × 5%
 
----
-
+| Quest | Quest Level | Hero Level | Survival Chance | Reward Chance | Notes |
+|-------|-------------|------------|----------------|----------------|--------|
+| **The Echoing Ruins** | 1 | 1 | 80% | 55% | Low-level quest, moderate survival |
+| | | 5 | 100% | 55% | Easy survival for level 5+ heroes |
+| **The Whispering Grove** | 2 | 1 | 55% | 50% | Dangerous for low-level heroes |
+| | | 6 | 80% | 50% | Reasonable survival at appropriate level |
+| | | 10+ | 100% | 50% | Safe for high-level heroes |
+| **The Abyssal Crypt** | 3 | 1 | 30% | 45% | Very dangerous for unprepared heroes |
+| | | 11 | 80% | 45% | Appropriate challenge level |
+| | | 21+ | 100% | 45% | Guaranteed survival for veteran heroes |
+| **The Shattered Sky** | 4 | 1 | 5% | 40% | Nearly impossible for low-level heroes |
+| | | 16 | 80% | 40% | Challenging even for experienced heroes |
+| | | 21+ | 100% | 40% | Only the most powerful heroes survive easily |
+> **Note:** Heroes cannot exceed the level limit of their quest.
+> Surviving heroes always gain **+1 level**, up to the quest's cap.
 ## 🧭 Quest Rewards
 
 ### 🛡️ Personal Artifacts
@@ -84,14 +92,14 @@ They alter the balance of realms, not just heroes.
 
 ---
 
-## 🏆 Summary of Quest Rewards
-
-| Quest | Hero Item | Relic | Empire Artifact | Max Hero Level |
-|--------|------------|--------|------------------|----------------|
-| **The Echoing Ruins** | ✔️ | ❌ | ❌ | 5 |
-| **The Whispering Grove** | ✔️ | ✔️ | ❌ | 15 |
-| **The Abyssal Crypt** | ✔️ | ✔️ | ✔️ | 25 |
-| **The Shattered Sky** | ❌ | ✔️ | ✔️ | 32 |
+| Quest | Personal Items | Personal Artifacts | Relics | Empire Artifacts | Max Hero Level | Overall Reward Chance |
+|--------|----------------|-------------------|---------|------------------|----------------|----------------------|
+| **The Echoing Ruins** | ❌ | ✔️ (100%) | ❌ | ❌ | 5              | 55% |
+| **The Whispering Grove** | ✔️ (30%) | ✔️ (70%) | ❌ | ❌ | 10             | 50% |
+| **The Abyssal Crypt** | ✔️ (35%) | ✔️ (45%) | ✔️ (20%) | ❌ | 15             | 45% |
+| **The Shattered Sky** | ✔️ (60%) | ❌ | ✔️ (40%) | ❌ | 20             | 40% |
+> **Note:** Percentages show the distribution of reward types when a reward is obtained.
+> Empire Artifacts are obtained through personal items/artifacts that have empire-wide effects.
 
 ---
 
