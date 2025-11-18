@@ -25,7 +25,7 @@ Buildings play a very important role in the game.
 <td>
 Before constructing another building on the same territory, the existing building must be destroyed.<br><br>
 <b>Cost</b><br>
-5000 gold<br>
+2000 gold<br>
 </td>
 </tr>
 <tr>
@@ -104,9 +104,9 @@ no maintenance cost
 <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/barracks.png" width="200" alt="Barracks"/>
 </td>
 <td>
-Trains units for the player’s army.<br><br>
+Trains units for the player's army.<br><br>
 <b>Build Cost</b><br>
-15000 gold<br>
+10000 gold<br>
 <b>Maintenance Cost</b><br>
 1000 gold
 </td>
