@@ -87,7 +87,7 @@ no maintenance cost
 <ul>
 <li>If the Stronghold is destroyed (magically or during a siege):
 <ul>
-<li>All lands within radius 2 become neutral,</li>
+<li>All lands within radius 1 become neutral,</li>
 <li>Unless there are other Strongholds controlling them.</li>
 </ul>
 </li>
