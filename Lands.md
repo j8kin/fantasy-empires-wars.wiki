@@ -27,6 +27,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Mountains</h3>
+Stone giants forged in ancient upheaval; their frozen peaks guard secrets older than kingdoms.<br><br>
       <b>Produce:</b> wardhands, dwarfs, ballista, catapult, ⭐Hammerlord<br>
       <b>Income:</b> 900-1150
     </td>
@@ -37,6 +38,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Green Forest</h3>
+Sunlit woods where gentle spirits linger, guiding hunters, wanderers, and the lost.<br><br>
       <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
       <b>Income:</b> 800-950
     </td>
@@ -51,6 +53,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Plains</h3>
+Wide open fields where wind carries old war songs, and wanderers vanish beneath endless sky.<br><br>
       <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
       <b>Income:</b> 650-1000
     </td>
@@ -61,6 +64,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Hills</h3>
+Rolling highlands shaped by time and storms, favored by scouts who read stories in every ridge.<br><br>
       <b>Produce:</b> wardhands, halflings, ballista, catapult, ⭐Fighter<br>
       <b>Income:</b> 500-700
     </td>
@@ -71,6 +75,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Desert</h3>
+Endless dunes scorched by merciless suns, hiding relics swallowed by empires long fallen.<br><br>
       <b>Produce:</b> wardhands, ballista, catapult, ⭐Fighter, ⭐Ogr, ⭐Hammerlord, ⭐Ranger<br>
       <b>Income:</b> 150-270
     </td>
@@ -85,6 +90,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Dark Forest</h3>
+A brooding woodland where moonlight falters, and unseen things watch from between twisted boughs.<br><br>
       <b>Produce:</b> wardhands, dark elfs, ballista, catapult, ⭐Shadow Blade<br>
       <b>Income:</b> 800-950
     </td>
@@ -95,6 +101,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Swamp</h3>
+Murk and moss entwine here, where each step sinks into whispers of forgotten, half-drowned tales.<br><br>
       <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
       <b>Income:</b> 350-550
     </td>
@@ -107,26 +114,28 @@ Every land produces gold for its owner.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/lava.png" width="200" alt="Lava"/>
-    </td>
-    <td>
-      <h3>Lava</h3>
-      <b>Alignment:</b> Chaotic<br>
-      <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
-      <b>Income:</b> 500-600
-    </td>
-  </tr>
-  <tr>
-    <td style="width: 200px">
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/volcano.png" width="200" alt="Volcano"/>
     </td>
     <td>
       <h3>Volcano</h3>
+A furious mountain whose molten heart roars beneath the world, hungry for offerings of stone.<br><br>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
       <b>Income:</b> 1000
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/lava.png" width="200" alt="Lava"/>
+    </td>
+    <td>
+      <h3>Lava</h3>
+A seething river of fire where earth’s skin tears open, leaving only heat, ruin, and trembling air.<br><br>
+      <b>Alignment:</b> Chaotic<br>
+      <b>Speciality:</b> (TBD)<br>
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
   <tr>
@@ -138,7 +147,7 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Sunspire Peaks</h3>
-Tall, radiant white cliffs or mountains that gleam in sunlight.<br><br>
+Radiant heights bathed in celestial fire, said to echo with the hymns of the first dawn.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, dwarfs, ballista, catapult, ⭐Hammerlord<br>
@@ -151,7 +160,7 @@ Tall, radiant white cliffs or mountains that gleam in sunlight.<br><br>
     </td>
     <td>
       <h3>Golden Plains</h3>
-Open grasslands bathed in warm light, fertile and serene.<br><br>
+Grasses shimmer like sun-forged metal, nurturing harvests blessed by the land’s ancient warmth.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, dwarfs, warriors, ballista, catapult, ⭐Fighter<br>
@@ -167,7 +176,7 @@ Open grasslands bathed in warm light, fertile and serene.<br><br>
     </td>
     <td>
       <h3>Crystal Basin</h3>
-A hollow valley filled with shimmering crystals and mist, reflecting the sky.<br><br>
+A hollow of shimmering crystal veins that catch stray moonlight, bending it into spectral hues.<br><br>
       <b>Alignment:</b> Neutral<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
@@ -180,7 +189,7 @@ A hollow valley filled with shimmering crystals and mist, reflecting the sky.<br
     </td>
     <td>
       <h3>Misty Glades</h3>
-Cool wetlands or quiet meadows shrouded in bluish fog.<br><br>
+Cool lowlands veiled in drifting blue mist, where sound softens and time feels strangely thin.<br><br>
       <b>Alignment:</b> Neutral<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
@@ -196,7 +205,7 @@ Cool wetlands or quiet meadows shrouded in bluish fog.<br><br>
     </td>
     <td>
       <h3>Heartwood Grove</h3>
-An ancient, dense forest where colossal trees radiate life energy.<br><br>
+The cradle of living forests, where colossal trees whisper the pulse of Orrivane itself.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
@@ -209,7 +218,7 @@ An ancient, dense forest where colossal trees radiate life energy.<br><br>
     </td>
     <td>
       <h3>Verdant Glade</h3>
-Lush, overgrown woodland full of vines, moss, and wild flora.<br><br>
+A lush sanctuary bursting with wild growth, where nature unfurls in joyous, untamed abundance.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
@@ -225,7 +234,7 @@ Lush, overgrown woodland full of vines, moss, and wild flora.<br><br>
     </td>
     <td>
       <h3>Shadow Mire</h3>
-A deep, stagnant bog with black water and twisted roots.<br><br>
+A stagnant bog where shadows cling to the water, feeding on fear as readily as decay.<br><br>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
@@ -238,7 +247,7 @@ A deep, stagnant bog with black water and twisted roots.<br><br>
     </td>
     <td>
       <h3>Blighted Fen</h3>
-Rotting marshlands with sickly vegetation and dark fog.<br><br>
+Rot-soaked marshland cursed by old sorcery, where every root and reed seems to wither in despair.<br><br>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
       <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
