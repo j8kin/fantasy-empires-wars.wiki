@@ -7,10 +7,14 @@ Every land produces gold for its owner.
 ## Alignment Bonuses
 * Lawful players:
   * Receive 1.3× gold from any lawful land under their control.
-  * Receive only 0.9× gold from chaotic lands.
+  * Receive only 0.8× gold from chaotic lands.
 * Chaotic players:
   * Receive 2.0× gold from all chaotic lands.
-  * Receive no gold from lawful lands.
+  * Receive only 0.5× gold from lawful lands.
+
+## Additional Income Mechanics
+* **Stronghold Control Area**: Only lands within 1 hex distance of a player's stronghold generate income.
+* **Chaotic Player Penalty**: Chaotic players receive only 0.8× income from lands that don't have a stronghold built on them.
 ## Land Types
 <table>
   <!-- Alignment header for first row -->
@@ -23,8 +27,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Mountains</h3>
-      <b>Produce:</b> dwarfs, ⭐Hammerlord<br>
-      <b>Income:</b> 2700-3400
+      <b>Produce:</b> wardhands, dwarfs, ballista, catapult, ⭐Hammerlord<br>
+      <b>Income:</b> 900-1150
     </td>
   </tr>
   <tr>
@@ -33,8 +37,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Green Forest</h3>
-      <b>Produce:</b> elfs, ⭐Ranger<br>
-      <b>Income:</b> 2500-2800
+      <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
+      <b>Income:</b> 800-950
     </td>
   </tr>
   <!-- Alignment header for second row -->
@@ -46,9 +50,9 @@ Every land produces gold for its owner.
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/plains.png" width="200" alt="Plains image"/>
     </td>
     <td>
-      <h3>Plants</h3>
-      <b>Produce:</b> warriors, ⭐Fighter<br>
-      <b>Income:</b> 2000-3000
+      <h3>Plains</h3>
+      <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
+      <b>Income:</b> 650-1000
     </td>
   </tr>
   <tr>
@@ -57,8 +61,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Hills</h3>
-      <b>Produce:</b> halflings, ⭐Fighter<br>
-      <b>Income:</b> 1500-2200
+      <b>Produce:</b> wardhands, halflings, ballista, catapult, ⭐Fighter<br>
+      <b>Income:</b> 500-700
     </td>
   </tr>
   <tr>
@@ -67,8 +71,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Desert</h3>
-      <b>Produce:</b> No Units produced<br>
-      <b>Income:</b> 500-700
+      <b>Produce:</b> wardhands, ballista, catapult, ⭐Fighter, ⭐Ogr, ⭐Hammerlord, ⭐Ranger<br>
+      <b>Income:</b> 150-270
     </td>
   </tr>
   <!-- Alignment header for third row -->
@@ -81,8 +85,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Dark Forest</h3>
-      <b>Produce:</b> dark elfs, ⭐Ranger<br>
-      <b>Income:</b> 2500-2800
+      <b>Produce:</b> wardhands, dark elfs, ballista, catapult, ⭐Shadow Blade<br>
+      <b>Income:</b> 800-950
     </td>
   </tr>
   <tr>
@@ -91,8 +95,8 @@ Every land produces gold for its owner.
     </td>
     <td>
       <h3>Swamp</h3>
-      <b>Produce:</b> orcs, ⭐Ogr<br>
-      <b>Income:</b> 1100-1700
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 350-550
     </td>
   </tr>
   <tr>
@@ -109,8 +113,8 @@ Every land produces gold for its owner.
       <h3>Lava</h3>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> orcs<br>
-      <b>Income:</b> 1500-1900
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
   <tr>
@@ -121,8 +125,8 @@ Every land produces gold for its owner.
       <h3>Volcano</h3>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> undead (for necromancer player only)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 1000
     </td>
   </tr>
   <tr>
@@ -137,8 +141,8 @@ Every land produces gold for its owner.
 Tall, radiant white cliffs or mountains that gleam in sunlight.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> dwarfs<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, dwarfs, ballista, catapult, ⭐Hammerlord<br>
+      <b>Income:</b> 1000
     </td>
   </tr>
   <tr>
@@ -150,8 +154,8 @@ Tall, radiant white cliffs or mountains that gleam in sunlight.<br><br>
 Open grasslands bathed in warm light, fertile and serene.<br><br>
       <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b> human warriors<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, dwarfs, warriors, ballista, catapult, ⭐Fighter<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
   <tr>
@@ -166,8 +170,8 @@ Open grasslands bathed in warm light, fertile and serene.<br><br>
 A hollow valley filled with shimmering crystals and mist, reflecting the sky.<br><br>
       <b>Alignment:</b> Neutral<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
+      <b>Income:</b> 1000
     </td>
   </tr>
   <tr>
@@ -179,8 +183,8 @@ A hollow valley filled with shimmering crystals and mist, reflecting the sky.<br
 Cool wetlands or quiet meadows shrouded in bluish fog.<br><br>
       <b>Alignment:</b> Neutral<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, warriors, ballista, catapult, ⭐Fighter<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
   <tr>
@@ -193,10 +197,10 @@ Cool wetlands or quiet meadows shrouded in bluish fog.<br><br>
     <td>
       <h3>Heartwood Grove</h3>
 An ancient, dense forest where colossal trees radiate life energy.<br><br>
-      <b>Alignment:</b> Neutral<br>
+      <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
+      <b>Income:</b> 1000
     </td>
   </tr>
   <tr>
@@ -206,10 +210,10 @@ An ancient, dense forest where colossal trees radiate life energy.<br><br>
     <td>
       <h3>Verdant Glade</h3>
 Lush, overgrown woodland full of vines, moss, and wild flora.<br><br>
-      <b>Alignment:</b> Neutral<br>
+      <b>Alignment:</b> Lawful<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, elfs, ballista, catapult, ⭐Ranger<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
   <tr>
@@ -224,8 +228,8 @@ Lush, overgrown woodland full of vines, moss, and wild flora.<br><br>
 A deep, stagnant bog with black water and twisted roots.<br><br>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 1000
     </td>
   </tr>
   <tr>
@@ -237,8 +241,8 @@ A deep, stagnant bog with black water and twisted roots.<br><br>
 Rotting marshlands with sickly vegetation and dark fog.<br><br>
       <b>Alignment:</b> Chaotic<br>
       <b>Speciality:</b> (TBD)<br>
-      <b>Produce:</b>(TBD)<br>
-      <b>Income:</b> 3000
+      <b>Produce:</b> wardhands, orcs, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> 500-600
     </td>
   </tr>
 </table>
