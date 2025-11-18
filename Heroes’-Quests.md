@@ -89,9 +89,9 @@ They alter the balance of realms, not just heroes.
 | Quest | Hero Item | Relic | Empire Artifact | Max Hero Level |
 |--------|------------|--------|------------------|----------------|
 | **The Echoing Ruins** | ✔️ | ❌ | ❌ | 5 |
-| **The Whispering Grove** | ✔️ | ✔️ | ❌ | 15 |
-| **The Abyssal Crypt** | ✔️ | ✔️ | ✔️ | 25 |
-| **The Shattered Sky** | ❌ | ✔️ | ✔️ | 32 |
+| **The Whispering Grove** | ✔️ | ✔️ | ❌ | 10 |
+| **The Abyssal Crypt** | ✔️ | ✔️ | ✔️ | 15 |
+| **The Shattered Sky** | ❌ | ✔️ | ✔️ | 20 |
 
 ---
 
