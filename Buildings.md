@@ -81,7 +81,6 @@ no maintenance cost
 <ul>
 <li>Land with the Stronghold produces 100% gold.</li>
 <li>Lands in radius 1 produce 90% gold.</li>
-<li>Lands in radius 2 produce 80% gold.</li>
 </ul>
 
 &nbsp;&nbsp;<b> Destruction </b>
