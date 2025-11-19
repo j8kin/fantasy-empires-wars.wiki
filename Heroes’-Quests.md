@@ -86,7 +86,8 @@ They alter the balance of realms, not just heroes.
 | **Heartstone of Orrivane** | +1 mana from every controlled land | Pulses with the rhythm of the living world — the first heartbeat of creation. |
 | **Crown of Dominion** | -10% building cost empire-wide | Worn by the first High King, its weight commands the land itself. |
 | **Scepter of Tempests** | Increases spell damage by 25% | The air crackles with the echo of thunder whenever it’s raised. |
-| **Obsidian Chalice** | Converts 10% of income into black mana | Said to be carved from a meteor; it thirsts for both power and blood. |
+| **Obsidian Chalice** | Converts 10% of income into 0.02% of black mana | Said to be carved from a meteor; it thirsts for both power and blood. |
+| **Shard of the Silent Anvil** | Reduces enemy spell damage against you by 30% and increases army morale by 10%. | Forged in defiance of the arcane, this iron shard hums with a stillness that smothers spellcraft. |
 | **Verdant Idol** | All Green Mana spells cost 10% less | Covered in moss that never dies; druids whisper that it breathes. |
 | **Starwell Prism** | Each offensive spell has a 15% chance to automatically repeat its effect on a nearby enemy land. | When the skies of Orrivane first fractured, shards of fallen starlight rained upon the world. One such fragment became the Starwell Prism — a crystal that remembers every surge of magic it has witnessed. When battle-mages unleash their power, the Prism sometimes hums in sympathy, echoing the spell toward another unsuspecting foe as if the stars themselves have chosen to intervene once more. |
 
