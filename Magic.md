@@ -178,6 +178,17 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/ember-raid.png" width="200" alt="Ember Raid"/>
+    </td>
+    <td>
+      <h3> Ember Raid </h3>
+      Instantly recruits +33% of one of the unit types available to construction in a territory with Barracks.<br>
+      <b>Mana cost:</b> 80<br>
+      <b>Apply:</b> Player
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
       <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/forge-of-war.png" width="200" alt="Forge of War"/>
     </td>
     <td>
