@@ -177,6 +177,30 @@ Small in stature, stubborn in spirit—halfling slingers pelt foes with stones a
     </td>
   </tr>
   <tr>
+    <td colspan="3"><h3>Undead</h3></td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/undead.png" width="200" alt="Undead"/>
+    </td>
+    <td>
+Raised beyond fear and freed from breath, the Undead march in silence—enduring not by life, but refusal to fall.<br>
+<b>Available only for non-magic undead players</b><br><br>
+      <b>Build cost:</b> 800 💰<br>
+      <b>Turn to build:</b> 1<br>
+      <b>Units in recruitment slot:</b> 20<br>
+      <b>Maintenance cost:</b> 7 💰<br>
+      <b>Alignment:</b> Chaotic<br>
+    </td>
+    <td style="width: 120px">
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 25<br>
+        <b>defense:</b> 50<br>
+        <b>health:</b> 10<br>
+        <b>speed:</b> 5<br>
+    </td>
+  </tr>
+  <tr>
     <td colspan="3"><b> Warmachine </b></td>
   </tr>
   <tr>
