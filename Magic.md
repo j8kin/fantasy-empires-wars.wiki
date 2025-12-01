@@ -134,7 +134,7 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/roots.png" width="200" alt="Entangling Roots"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/entangled-roots.png" width="200" alt="Entangling Roots"/>
     </td>
     <td>
       <h3>Entangling Roots</h3>
@@ -145,7 +145,7 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/beast.png" width="200" alt="Beast Attack"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/green/beast-attack.png" width="200" alt="Beast Attack"/>
     </td>
     <td>
       <h3>Beast Attack</h3>
@@ -211,7 +211,7 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/meteor.png" width="200" alt="Meteor Shower"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/red/meteor-shower.png" width="200" alt="Meteor Shower"/>
     </td>
     <td>
       <h3> Meteor Shower </h3>
@@ -244,7 +244,7 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/raise.png" width="200" alt="Raise Dead Hero"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/raise-dead-hero.png" width="200" alt="Raise Dead Hero"/>
     </td>
     <td>
       <h3> Raise Dead Hero </h3>
@@ -255,7 +255,7 @@ Mana is used to cast spells on the Game Map.
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/summon.png" width="200" alt="Summon Undead"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/spells/black/summon-undead.png" width="200" alt="Summon Undead"/>
     </td>
     <td>
       <h3> Summon Undead </h3>
