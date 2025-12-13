@@ -254,4 +254,64 @@ Rot-soaked marshland cursed by old sorcery, where every root and reed seems to w
       <b>Income:</b> 500-600
     </td>
   </tr>
+  <tr>
+    <td colspan="2"><b>Corrupted by Dark Magic Lands</b></td>
+  </tr>
+  <tr>
+    <td colspan="2">These lands could appear only when Dark Magic is cast by NECROMANCER.<br>
+    Only Regular non-chaotic lands could be affected by this spell: Mounteins, Green-Forest, Hills, Plains<br>
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/green-forest-corrupted.png" width="200" alt="Green Forest Corrupted"/>
+    </td>
+    <td>
+      <h3>Green Forest Corrupted</h3>
+        The forest still lives, but it no longer remembers mercy. Twisted roots drink deeply of corruption, leaves block the sun, and every path bends toward despair.
+      <b>Alignment:</b> Chaotic<br>
+      <b>Speciality:</b>It takes additional turn to recruit any units<br>
+      <b>Produce:</b> darf-elf, ballista, catapult, ⭐Shadow Blade<br>
+      <b>Income:</b> If player cast on owned territory, income is maximized and minimized otherwise
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/mountains-corrupted.png" width="200" alt="Mountains Corrupted"/>
+    </td>
+    <td>
+      <h3>Mountains Corrupted</h3>
+        Once towering and proud, these peaks now bleed shadow. The stone groans at night, veins of black crystal pulse beneath the rock, and no echo returns unchanged.
+      <b>Alignment:</b> Chaotic<br>
+      <b>Speciality:</b>It takes additional turn to recruit any units<br>
+      <b>Produce:</b> orc, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> If player cast on owned territory, income is maximized and minimized otherwise
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/plains-corrupted.png" width="200" alt="Plains Corrupted"/>
+    </td>
+    <td>
+      <h3>Plains Corrupted</h3>
+        The grass lies gray and brittle beneath an ashen sky. Wind carries whispers of forgotten battles, and nothing born here grows without hunger or malice.
+      <b>Alignment:</b> Chaotic<br>
+      <b>Speciality:</b>It takes additional turn to recruit any units<br>
+      <b>Produce:</b> orc, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> If player cast on owned territory, income is maximized and minimized otherwise
+    </td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/lands/hills-corrupted.png" width="200" alt="Hills Corrupted"/>
+    </td>
+    <td>
+      <h3>Hills Corrupted</h3>
+        Soft slopes have hardened into watchful mounds. The earth feels restless, as if something buried stirs below, reshaping the land with slow, patient cruelty.
+      <b>Alignment:</b> Chaotic<br>
+      <b>Speciality:</b>It takes additional turn to recruit any units<br>
+      <b>Produce:</b> orc, ballista, catapult, ⭐Ogr<br>
+      <b>Income:</b> If player cast on owned territory, income is maximized and minimized otherwise
+    </td>
+  </tr>
 </table>
