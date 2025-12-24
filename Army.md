@@ -267,10 +267,36 @@ Stone-flingers of ruin, Catapults reduce fortresses to dust and kings to memory�
   </tr>
   <tr>
     <td style="width: 200px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warsmith.png" width="200" alt="Fighter"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/warsmith.png" width="200" alt="Warsmith"/>
     </td>
     <td>
 Forged in the fires of rebellion, Warsmiths temper chaos into strategy—each strike a protest against tyranny and weakness.<br><br>
+      <b>Build cost:</b> 1500 💰<br>
+      <b>Turn to build:</b> 2<br>
+      <b>Units in recruitment slot:</b> 1<br>
+      <b>Maintenance cost:</b> 100 💰<br>
+      <b>Alignment:</b> Chaotic<br><br>
+        Could kill in Range 2 up to 3 unit in front (totally 6 if units in 2 rows in front)
+    </td>
+    <td style="width: 120px">
+        <b>Characteristics:</b><br>
+        <b>attack:</b> 30<br>
+        <b>defense:</b> 3<br>
+        <b>range:</b> 2<br>
+        <b>range damage:</b> 30<br>
+        <b>health:</b> 18<br>
+        <b>speed:</b> 4<br>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3"><h3>Zealot</h3></td>
+  </tr>
+  <tr>
+    <td style="width: 200px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/army/zealot.png" width="200" alt="Zealot"/>
+    </td>
+    <td>
+Sworn to silence the arcane, Nullwardens fight not for faith, but for a world unchained from magic.<br><br>
       <b>Build cost:</b> 1500 💰<br>
       <b>Turn to build:</b> 2<br>
       <b>Units in recruitment slot:</b> 1<br>
