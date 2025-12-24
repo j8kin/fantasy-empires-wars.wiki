@@ -289,11 +289,14 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
     </td>
   </tr>
   <tr>
+    <td colspan="3"> <H2>Anti-Magic coalitions</H2></td>
+  </tr>
+  <tr>
     <td colspan="3">⚪ <b>Kaer Dravane, the Restless Regent</b></td>
   </tr>
   <tr>
     <td style="width: 250px">
-      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kaer.png" style="width: 250px" alt="Ember Fireheart"/>
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kaer.png" style="width: 250px" alt="Kaer Dravane"/>
     </td>
     <td style="width: 200px">
       <b>Alignment:</b> Neutral<br>
@@ -303,6 +306,22 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
     <td>
  A tired soul of bone and will, seeking silence at the edge of eternity.<br><br> No minstrel remembers Kaer Dravane’s birthname, though the bards whisper he once ruled a radiant kingdom that fell before Orrivane itself was sundered. When pestilence and betrayal claimed his life, his soul refused the call of either god or grave. Rising from his own tomb, Kaer forged his body from bone and ember, and bound himself not to vengeance — but to completion. <br>Unlike the necromancers who raise the dead for power, Kaer marches the silent ranks for peace. He believes that when his legion’s final war is won, their bones will crumble into dust and at last be free from Orrivane’s endless struggle. His soldiers follow him not through fear, but because they remember his mercy. <br>His crimson cape — the last remnant of mortal regality — is said to drink moonlight, not blood. Upon his breast gleams the fibula of his crown, a circle of dull gold etched with the sigil of eternity broken. His blade has no name; it has cut through centuries and forgotten every one of them.<br><br>
 <b>"Don't seek conquest... seek an ending"</b>, — Kaer Dravane 
+    </td>
+  </tr>
+  <tr>
+    <td colspan="3">⚪ <b>Nullwarden</b></td>
+  </tr>
+  <tr>
+    <td style="width: 250px">
+      <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/nullwarden.png" style="width: 250px" alt="Nullwarden"/>
+    </td>
+    <td style="width: 200px">
+      <b>Alignment:</b> Lawful<br>
+      <b>Race:</b> Human<br>
+      <b>Type:</b> Non-Magic Player<br>
+    </td>
+    <td>
+  Nullwarden
     </td>
   </tr>
 </table>
