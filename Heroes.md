@@ -309,7 +309,7 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
     </td>
   </tr>
   <tr>
-    <td colspan="3">⚪ <b>Nullwarden</b></td>
+    <td colspan="3">⚪ <b>Thane Nullwarden</b></td>
   </tr>
   <tr>
     <td style="width: 250px">
@@ -321,7 +321,12 @@ Raised among the smoldering ruins of her tribe's sacred flame-temples after raid
       <b>Type:</b> Non-Magic Player<br>
     </td>
     <td>
-  Nullwarden
+A will unburned by flame, standing where magic must not.<br><br>
+ No record preserves the house Thane was born to, for he cast aside his lineage the day sorcery devoured it. Once a sworn knight of Orrivane’s borderlands, he watched towers fall not to steel, but to words spoken in fire and light. Where mages waged war, oaths meant nothing — and the innocent paid the cost.<br>
+Thane did not curse the arcane. He rejected it.<br>
+Renouncing name and blood, he took the title Nullwarden, joining an order that believes magic is not a tool, but a fracture in the world. Unlike kings who wield sorcery for dominion, or zealots who burn it blindly, Thane hunts it with discipline and silence. To him, magic is not evil — it is unreliable, and therefore unforgivable.
+He wears a white apron unmarked by sigils or charms, clasped with iron alone. Upon it is etched the Sigil of Severance: a broken circle split by a downward blade, symbol of power denied its claim. He carries no wards, no blessings — only steel hardened against spells and a will that does not bend.<br><br>
+<b>“Magic promises salvation, but never pays its debt.”</b> — Thane Nullwarden
     </td>
   </tr>
 </table>
