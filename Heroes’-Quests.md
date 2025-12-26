@@ -63,7 +63,7 @@ Found primarily in **The Echoing Ruins** and **The Whispering Grove**.
 
 ---
 
-### ✨ Usable Relics (Limited Uses)
+### ✨ Usable Items (Limited Uses)
 
 Items imbued with transient power.  
 Can be found in **The Whispering Grove** or **The Abyssal Crypt**.
@@ -79,10 +79,11 @@ Can be found in **The Whispering Grove** or **The Abyssal Crypt**.
 
 ---
 
-### 🏰 Empire Artifacts (Permanent)
+### 🏰 Relicts (Permanent)
 
 Legendary treasures of Orrivane, found only in **The Abyssal Crypt** and **The Shattered Sky**.  
 They alter the balance of realms, not just heroes.
+Each relict could be one in the game
 
 | Artifact                   | Effect                                                                                           | Lore                                                                                                                                                                                                                                                                                                                                                                                                      |
 |----------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -97,7 +98,7 @@ They alter the balance of realms, not just heroes.
 
 ---
 
-| Quest                    | Personal Artifacts | Relics   | Empire Artifacts | Max Hero Level | Overall Reward Chance |
+| Quest                    | Personal Artifacts | Usable Items   | Relicts | Max Hero Level | Overall Reward Chance |
 |--------------------------|--------------------|----------|------------------|----------------|-----------------------|
 | **The Echoing Ruins**    | ✔️ (100%)          | ❌        | ❌                | 5              | 55%                   |
 | **The Whispering Grove** | ✔️ (30%)           | ✔️ (70%) | ❌                | 10             | 50%                   |
