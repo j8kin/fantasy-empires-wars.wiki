@@ -155,16 +155,11 @@ Trains units for the player's army.<br><br>
 </tr>
 <tr>
 <td style="width: 200px">
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-white.png" width="200" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-blue.png" width="200" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-green.png" width="200" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-red.png" width="200" alt="Mage-Tower"/><br>
-<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower-black.png" width="200" alt="Mage-Tower"/>
+<img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/buildings/magic-tower.png" width="200" alt="Mage-Tower"/><br>
 </td>
 <td>
 Magic Heroes can be recruited only in the Mage-Tower.<br>
 Available heroes depend on the Land Type (see <a href="Lands">Lands</a>) and the Player's Alignment.<br>
-There are five types of Mage-Towers: ⚪ White, 🟢 Green, 🔵 Blue, 🔴 Red, ⚫ Black.<br><br>
 <b>Build Cost</b><br>
 15000 gold<br>
 <b>Maintenance Cost</b><br>
@@ -186,18 +181,14 @@ There are five types of Mage-Towers: ⚪ White, 🟢 Green, 🔵 Blue, 🔴 Red,
 
 <b>Alignment Restrictions</b>
 <ul>
-<li>Lawful characters can build: White, Green, Blue.</li>
-<li>Neutral characters can build: Blue, Green, Red.</li>
-<li>Chaotic characters can build: Black, Red, Blue.</li>
+<li>Lawful characters can recruit the following Mages: White, Green, Blue.</li>
+<li>Neutral characters can recruit the following Mages: Blue, Green, Red.</li>
+<li>Chaotic characters can recruit the following Mages: Black, Red, Blue.</li>
 </ul>
 
 <b>Land Restrictions</b>
 <ul>
-<li>White Tower &rarr; can be built only on <a href="Lands#plains">Plains</a> and <a href="Lands#mountains">Mountains</a>.</li>
-<li>Green Tower &rarr; can be built only on <a href="Lands#green-forest">Green Forest</a> and <a href="Lands#dark-forest">Dark Forest</a>.</li>
-<li>Blue Tower &rarr; can be built only on <a href="Lands#hills">Hills</a>.</li>
-<li>Red Tower &rarr; can be built only on <a href="Lands#lava">Lava</a>, <a href="Lands#volcano">Volcano</a>, and <a href="Lands#mountains">Mountains</a>.</li>
-<li>Black Tower &rarr; can be built only on <a href="Lands#swamp">Swamp</a> and <a href="Lands#desert">Desert</a>.</li>
+<li> TBD </li>
 </ul>
 
 <b>Special Character Abilities</b>
