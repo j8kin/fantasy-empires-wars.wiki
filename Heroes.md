@@ -8,6 +8,86 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
 | **Anti-Magic** | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Neutral. Only Undead and war-machines could be recruited |
 | **Pure-Magic** | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited |
 
+----
+## Faction Lore by Doctrine
+
+----
+### Melee Doctrine — The Armies of Steel
+
+Magic exists, but only as support — never as command.
+- Human Melee realms rely on tacticians and battle-mages
+- Elven Melee realms fight as living forests
+- Dwarven Melee realms are stonebound citadels
+- Orcish Melee realms are war-forged hordes
+- Undead Melee realms are shadow legions ruled by black rites
+
+They see mages as tools — not leaders.
+
+----
+### Magic Doctrine — The Balanced Arcana
+
+These factions believe magic is powerful but dangerous.
+- Mages are respected, but armies still matter.
+- Each race channels magic through its own cultural lens:
+- Humans through knowledge
+- Elves through nature
+- Dwarves through runic law
+- Orcs through fury
+- Undead through dark memory
+
+These are the most “traditional” magical empires of Orrivane.
+
+----
+### Anti-Magic Doctrine — The Nullwardens
+
+These factions believe magic is the wound of the world.<br>
+They do not wield it.<br>
+They do not trust it.<br>
+They train their soldiers to survive it.<br>
+All races who join them abandon bloodlines and take the same oath:
+**Order above all.** <br>
+Undead Anti-Magic factions are different: <br>
+They are cold war-machines, not zealots — raised without sorcery, animated by ancient binding engines.<br>
+To the Nullwardens, both necromancers and spellcasters are equally dangerous.
+
+----
+### Pure-Magic Doctrine — The Ascendants
+
+These factions believe Orrivane is already dying.<br>
+Only magic will endure.<br>
+They destroy barracks.<br>
+They do not train soldiers.<br>
+They build only towers.<br>
+Every hero is a living spell-vessel — a fragment of Orrivane’s wounded soul given form.<br>
+They do not conquer land.<br>
+They anchor reality.<br>
+To them:<br>
+Steel is obsolete.<br>
+Flesh is temporary.<br>
+Only mana is eternal.<br>
+
+----
+### Undead Doctrine — Kaer Dravane’s Path
+The Undead Doctrine is not about magic — it is about silence.<br>
+Kaer Dravane commands only undead and war-machines.<br>
+No living soldiers.<br>
+No archers.<br>
+No sorcerers.<br>
+His legions march not for conquest,<br>
+but to bring the world closer to its final stillness.<br>
+
+----
+## Design Philosophy
+Each Doctrine is not a playstyle.<br>
+It is a **belief about how Orrivane should end.**<br>
+Melee believes in victory<br>
+Magic believes in balance<br>
+Anti-Magic believes in order<br>
+Pure-Magic believes in eternity<br>
+Undead believes in silence<br>
+Orrivane is not fought over.<br>
+It is being decided.<br>
+
 <table>
   <tr>
     <td colspan="3">⚖️ <b>Alaric the Bold</b></td>
