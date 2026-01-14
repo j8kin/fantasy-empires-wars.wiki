@@ -11,7 +11,7 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
 ----
 ## Faction Lore by Doctrine
 
-----
+
 ### Melee Doctrine — The Armies of Steel
 
 Magic exists, but only as support — never as command.
