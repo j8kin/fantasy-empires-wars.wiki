@@ -1,20 +1,23 @@
 But those who listen to the wind, to the rivers, to the bones of mountains, know the truth:
 **Orrivane belongs to no one. It is eternal. It is alive. And it remembers...**
 
-| **Doctrine** | **Human** | **Elf** | **Dwarf** | **Orc** | **Undead** |
-|--------------|-----------|---------|-----------|---------|------------|
-| **Melee** | Only blue magic available. Warriors slightly stronger | Only Green magic is available. Elves slightly stronger | Only White magic is available. Dwarves slightly stronger | Only Red magic is available. Orcs are slightly stronger | Only Black magic is available. Dark Elves slightly stronger |
-| **Magic** | Green/Blue/Red magic is available. Slightly more Blue mana generated | White/Green/Blue magic is available. Slightly more Green mana generated | White/Green/Blue magic is available. Slightly more White mana generated | Red/Green/Blue magic is available. Slightly more Red mana generated | Blue/Red/Black magic is available. Slightly more Black mana generated |
-| **Anti-Magic** | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Lawful. No Mages could be recruited | Neutral. Only Undead and war-machines could be recruited |
-| **Pure-Magic** | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited | Chaotic. Only Mages could be recruited |
+| **Doctrine**   | **Human**                                                            | **Elf**                                                                 | **Dwarf**                                                               | **Orc**                                                             | **Undead**                                                            |
+|----------------|----------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------|
+| **Melee**      | Only blue magic available. Warriors slightly stronger                | Only Green magic is available. Elves slightly stronger                  | Only White magic is available. Dwarves slightly stronger                | Only Red magic is available. Orcs are slightly stronger             | Only Black magic is available. Dark Elves slightly stronger           |
+| **Magic**      | Green/Blue/Red magic is available. Slightly more Blue mana generated | White/Green/Blue magic is available. Slightly more Green mana generated | White/Green/Blue magic is available. Slightly more White mana generated | Red/Green/Blue magic is available. Slightly more Red mana generated | Blue/Red/Black magic is available. Slightly more Black mana generated |
+| **Anti-Magic** | Lawful. No Mages could be recruited                                  | Lawful. No Mages could be recruited                                     | Lawful. No Mages could be recruited                                     | Lawful. No Mages could be recruited                                 | Neutral. Only Undead and war-machines could be recruited              |
+| **Pure-Magic** | Chaotic. Only Mages could be recruited                               | Chaotic. Only Mages could be recruited                                  | Chaotic. Only Mages could be recruited                                  | Chaotic. Only Mages could be recruited                              | Chaotic. Only Mages could be recruited                                |
 
 ----
+
 ## Faction Lore by Doctrine
 
 ----
+
 ### Melee Doctrine — The Armies of Steel
 
 Magic exists, but only as support — never as command.
+
 - Human Melee realms rely on tacticians and battle-mages
 - Elven Melee realms fight as living forests
 - Dwarven Melee realms are stonebound citadels
@@ -23,10 +26,21 @@ Magic exists, but only as support — never as command.
 
 They see mages as tools — not leaders.
 
+| **Avatar**                                                                                                                                             | **Hero**              | **Characteristics**  | **Description**                                                                                          |
+|--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|----------------------|----------------------------------------------------------------------------------------------------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/alaric.png" style="width: 250px" alt="Alaric the Bold"/>        | Alaric the Bold       | Human Lvl.8  Lawful  | A noble **WARIOR** who has sworn to protect the innocent and uphold justice across the realm.            |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/thorin.png" style="width: 250px" alt="Thorin Ironforge"/>       | Thorin Ironforge      | Dwarf Lvl.10 Neutral | A dwarven **HAMMER-LORD** who values craftsmanship and honor above all else.                             |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/vex.png" style="width: 250px" alt="Vex the Cunning"/>           | Vex the Cunning       | Elf Lvl.7 Lawful     | An elven **RANGER** dedicated to protecting the ancient forests and their secrets.                       |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/grimjaw.png" style="width: 250px" alt="Grimjaw the Destroyer"/> | Grimjaw the Destroyer | Ogr Lvl.15 Chaotic   | A brutal **OGR** warlord who leads through fear and seeks to conquer all lands.                          |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/selene.png" style="width: 250px" alt="Selene Moonwhisper"/>     | Selene Moonwhisper    | Human Lvl.12 Chaotic | An **ENCHANTER** and manipulator of perception and dreams, weaving illusions that blur truth and deceit. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ember.png" style="width: 250px" alt="Ember Fireheart"/>         | Ember Fireheart       | Org Lvl.10 CHaotic   | A fierce **PYROMANCER** whose burning passion fuels her destructive fire magic.                          |
+
 ----
+
 ### Magic Doctrine — The Balanced Arcana
 
 These factions believe magic is powerful but dangerous.
+
 - Mages are respected, but armies still matter.
 - Each race channels magic through its own cultural lens:
 - Humans through knowledge
@@ -37,7 +51,20 @@ These factions believe magic is powerful but dangerous.
 
 These are the most “traditional” magical empires of Orrivane.
 
+| **Avatar**                                                                                                                                            | **Hero**             | **Characteristics**  | **Description**                                                                             |
+|-------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|----------------------|---------------------------------------------------------------------------------------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/morgana.png" style="width: 250px" alt="Morgana Shadowweaver"/> | Morgana Shadowweaver | Human Lvl.12 Chaotic | A powerful **NECROMANCER** who seeks forbidden knowledge and commands dark magic.           |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/serena.png" style="width: 250px" alt="Serena Lightbringer"/>   | Serena Lightbringer  | Human Lvl.11 Lawful  | A devout **CLERIC** who channels divine power to heal allies and smite evil.                |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kael.png" style="width: 250px" alt="Kael Stormwind"/>          | Kael Stormwind       | Human Lvl.9 Neutral  | A wandering **ENCHANTER** who seeks to master all schools of magic through experimentation. |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elara.png" style="width: 250px" alt="Elara Starshot"/>         | Elara Starshot       | Elf Lvl.6 Chaotic    | A sly **RANGER** who uses wit and stealth to achieve goals through any means necessary.     |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/marcus.png" style="width: 250px" alt="Marcus the Divine"/>     | Marcus the Divine    | Human Lvl.13 Lawful  | A devoted **CLERIC** who spreads hope and healing throughout the lands.                     |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/lydia.png" style="width: 250px" alt="Lydia Moonwhisper"/>      | Lydia Moonwhisper    | Human Lvl.9 Lawful   | A compassionate healer **CLERIC** who tends to the wounded with divine grace.               |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/elderoak.png" style="width: 250px" alt="Elderoak the Wise"/>   | Elderoak the Wise    | Elf Lvl.14 Neutral   | An ancient **DRUID** who maintains the balance between civilization and nature.             |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/valdris.png" style="width: 250px" alt="Valdris Bonecaller"/>   | Valdris Bonecaller   | Human Lvl.16 Chaotic | A sinister **NECROMANCER** who commands the undead and delves into forbidden arts.          |
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/ignatius.png" style="width: 250px" alt="Ignatius Flameforge"/> | Ignatius Flameforge  | Orc Lvl.11 Neutral   | A master of **PYROMANCY** who forges spells as skillfully as weapons.                       |
+
 ----
+
 ### Anti-Magic Doctrine — The Nullwardens
 
 These factions believe magic is the wound of the world.<br>
@@ -50,7 +77,12 @@ Undead Anti-Magic factions are different: <br>
 They are cold war-machines, not zealots — raised without sorcery, animated by ancient binding engines.<br>
 To the Nullwardens, both necromancers and spellcasters are equally dangerous.
 
+| **Avatar**                                                                                                                                     | **Hero**         | **Characteristics** | **Description**                                                            |
+|------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------------|----------------------------------------------------------------------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/nullwarden.png" style="width: 250px" alt="Nullwarden"/> | Thane Nullwarden | Human Lvl.28 Lawful | A **NULLWARDEN** zealot of iron faith, sworn to purge magic from Orrivane. |
+
 ----
+
 ### Pure-Magic Doctrine — The Ascendants
 
 These factions believe Orrivane is already dying.<br>
@@ -67,7 +99,9 @@ Flesh is temporary.<br>
 Only mana is eternal.<br>
 
 ----
+
 ### Undead Doctrine — Kaer Dravane’s Path
+
 The Undead Doctrine is not about magic — it is about silence.<br>
 Kaer Dravane commands only undead and war-machines.<br>
 No living soldiers.<br>
@@ -76,8 +110,14 @@ No sorcerers.<br>
 His legions march not for conquest,<br>
 but to bring the world closer to its final stillness.<br>
 
+| **Avatar**                                                                                                                                 | **Hero**     | **Characteristics**   | **Description**                                                                 |
+|--------------------------------------------------------------------------------------------------------------------------------------------|--------------|-----------------------|---------------------------------------------------------------------------------|
+| <img src="https://github.com/j8kin/fantasy-empires-wars/blob/master/src/assets/avatars/kaer.png" style="width: 250px" alt="Kaer Dravane"/> | Kaer Dravane | Undead Lvl.28 Neutral | A tired soul of bone and will, **UNDEAD** seeking silence at the edge of eterni |
+
 ----
+
 ## Design Philosophy
+
 Each Doctrine is not a playstyle.<br>
 It is a **belief about how Orrivane should end.**<br>
 Melee believes in victory<br>
