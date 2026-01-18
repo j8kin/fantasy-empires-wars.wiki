@@ -102,7 +102,8 @@ Only mana is eternal.<br>
 They wear borrowed names and walk beneath borrowed banners. Some pose as nobles, others as exiles or scholars, but all share the same secret: they have heard the Echo.<br>
 Before kingdoms, before gods, before even memory, something spoke magic into being. Its name is lost — fractured into syllables, remembered only as Valen. No one knows what it was, only that it worked.<br>
 These mages do not build armies, for armies obey fear. They gather minds instead. Weak at first, hunted and dismissed, they endure — knowing that time favors understanding over steel.<br>
-When their kind recognize one another, no sigil is shown. Only a quiet phrase is spoken, older than faith:
+When their kind recognize one another, no sigil is shown.<br>
+Only a quiet phrase is spoken, older than faith:<br>
 “**In Valen’s name.** Only mana is eternal.”
 
 ----
