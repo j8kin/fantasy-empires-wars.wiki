@@ -1,5 +1,13 @@
+# Doctrines of Orrivane
+
+In Orrivane, power is not defined by blood alone, but by Doctrine — a binding philosophy that shapes how a realm wages
+war, governs its lands, and remembers its past.
+Each Doctrine reflects a response to the fractures of the First Epoch and the scars left upon the world thereafter.
+
 But those who listen to the wind, to the rivers, to the bones of mountains, know the truth:
 **Orrivane belongs to no one. It is eternal. It is alive. And it remembers...**
+
+---
 
 | **Doctrine**   | **Human**                                                            | **Elf**                                                                 | **Dwarf**                                                               | **Orc**                                                             | **Undead**                                                            |
 |----------------|----------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|---------------------------------------------------------------------|-----------------------------------------------------------------------|
@@ -11,18 +19,11 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
 
 ----
 
-## Doctrines of Orrivane
-
-In Orrivane, power is not defined by blood alone, but by Doctrine — a binding philosophy that shapes how a realm wages
-war, governs its lands, and remembers its past.
-Each Doctrine reflects a response to the fractures of the First Epoch and the scars left upon the world thereafter.
-----
-
-### Melee Doctrine
+## Melee Doctrine
 
 The Path of Steel and Oath
 
-#### History
+### History
 
 The Melee Doctrine is the oldest still practiced by mortal realms. It arose when the first kingdoms learned that
 survival depended not on wonders or curses, but on discipline, formation, and shared burden. These rulers accepted magic
@@ -31,7 +32,7 @@ Across epochs, Melee realms became the backbone of Orrivane’s wars: slow to ch
 rooted in tradition. Their banners are carried by soldiers who believe that victory is earned step by step, shield by
 shield.
 
-#### Nature of Power
+### Nature of Power
 
 Melee-aligned realms rely on organized armies and seasoned commanders. Their warriors are drilled, hardened, and
 expected to endure long campaigns. Magic exists among them, but it is restrained, codified, and secondary to martial
@@ -48,11 +49,11 @@ order.
 
 ----
 
-### Magic Doctrine
+## Magic Doctrine
 
 The Concord of Blade and Spell
 
-#### History
+### History
 
 The Magic Doctrine emerged when scholars and generals alike recognized that denying magic entirely was folly — yet
 surrendering to it was ruin. These realms sought balance, blending disciplined troops with structured arcane support.
@@ -60,7 +61,7 @@ Mage towers rose beside barracks, and spellcasters were bound by laws, oaths, an
 Such realms often flourished quickly, but walked a narrow path: leaning too far toward magic risked instability, while
 neglecting it invited defeat.
 
-#### Nature of Power
+### Nature of Power
 
 Magic Doctrine rulers value versatility. Their forces are adaptable, capable of responding to threats with steel or
 spell as needed. Arcane influence is present but moderated, favoring breadth over excess.
@@ -79,11 +80,11 @@ spell as needed. Arcane influence is present but moderated, favoring breadth ove
 
 ----
 
-### Anti-Magic Doctrine
+## Anti-Magic Doctrine
 
 The Covenant of Equal Will
 
-#### History
+### History
 
 The Nullwardens were born not from fear of magic, but from rejection of dependence. During the late First Epoch, entire
 realms collapsed when their sorcerer-kings fell or their spell engines failed. The Nullwardens swore that no such
@@ -91,7 +92,7 @@ hierarchy would ever rise again. \
 They dismantled mage towers, outlawed spellcasting within their ranks, and forged a society where no individual stood
 above another by supernatural right. To them, magic is not evil — merely corrosive to equality.
 
-#### Nature of Power
+### Nature of Power
 
 Nullwarden realms field veteran warriors drawn from many races, united not by blood but by law. Leadership is fluid and
 replaceable; no hero is indispensable. Their armies advance without spells, relying on preparation, discipline, and the
@@ -104,11 +105,11 @@ Their presence is often recognized only at the moment of conflict — quiet, ine
 
 ----
 
-### Pure-Magic Doctrine
+## Pure-Magic Doctrine
 
 The Order Without a Throne
 
-#### History
+### History
 
 Pure Magic adherents are remnants of a belief older than nations. They claim lineage not from kingdoms, but from circles
 of thought that survived the First Epoch in fragments and whispers. These individuals abandoned land, lineage, and
@@ -122,7 +123,7 @@ Only a quiet phrase is spoken, older than faith: \
 “**In Valen’s name.** Only mana is eternal.” - it survives among them as a phrase without scripture — an echo from a
 time before gods demanded worship.
 
-#### Nature of Power
+### Nature of Power
 
 Pure Magic realms rely solely on mage-heroes. They do not raise armies, forge engines, or maintain standing troops.
 Instead, small circles of spellcasters move with uncanny freedom, drawing upon multiple schools of magic and surviving
@@ -139,11 +140,11 @@ They are fragile at first, terrifying if allowed to endure.
 
 ----
 
-### Driven Doctrine
+## Driven Doctrine
 
 The Command of the First Makers
 
-#### History
+### History
 
 Before nations, before alignment, before even death held meaning, there were those who sought control without consent.
 The Driven Doctrine traces back to the First Epoch, when Warsmiths shaped beings that did not hunger, fear, or rebel —
@@ -152,7 +153,7 @@ These creations did not live. They waited. \
 When the First Epoch ended, the knowledge to command them fractured. Only the Warsmiths remained, masked and nameless,
 bearing black blades that reflect no light and age without decay.
 
-#### Nature of Power
+### Nature of Power
 
 Driven realms command vast hosts that require no sustenance or loyalty — only direction. These forces cannot act
 meaningfully without a Warsmith’s will guiding them. The burden of command is immense, and the loss of such a figure
