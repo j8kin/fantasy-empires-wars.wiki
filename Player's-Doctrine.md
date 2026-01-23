@@ -11,21 +11,31 @@ But those who listen to the wind, to the rivers, to the bones of mountains, know
 
 ----
 
-## Faction Lore by Doctrine
+## Doctrines of Orrivane
 
+In Orrivane, power is not defined by blood alone, but by Doctrine — a binding philosophy that shapes how a realm wages
+war, governs its lands, and remembers its past.
+Each Doctrine reflects a response to the fractures of the First Epoch and the scars left upon the world thereafter.
 ----
 
-### Melee Doctrine — The Armies of Steel
+### Melee Doctrine
 
-Magic exists, but only as support — never as command.
+The Path of Steel and Oath
 
-- Human Melee realms rely on tacticians and battle-mages
-- Elven Melee realms fight as living forests
-- Dwarven Melee realms are stonebound citadels
-- Orcish Melee realms are war-forged hordes
-- Undead Melee realms are shadow legions ruled by black rites
+#### History
 
-They see mages as tools — not leaders.
+The Melee Doctrine is the oldest still practiced by mortal realms. It arose when the first kingdoms learned that
+survival depended not on wonders or curses, but on discipline, formation, and shared burden. These rulers accepted magic
+as a tool — never as a master — and forged armies where the strength of many outweighed the brilliance of the few.
+Across epochs, Melee realms became the backbone of Orrivane’s wars: slow to change, difficult to break, and deeply
+rooted in tradition. Their banners are carried by soldiers who believe that victory is earned step by step, shield by
+shield.
+
+#### Nature of Power
+
+Melee-aligned realms rely on organized armies and seasoned commanders. Their warriors are drilled, hardened, and
+expected to endure long campaigns. Magic exists among them, but it is restrained, codified, and secondary to martial
+order.
 
 | **Avatar**                                                                                                                                             | **Hero**              | **Characteristics**  | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
 |--------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -38,19 +48,22 @@ They see mages as tools — not leaders.
 
 ----
 
-### Magic Doctrine — The Balanced Arcana
+### Magic Doctrine
 
-These factions believe magic is powerful but dangerous.
+The Concord of Blade and Spell
 
-- Mages are respected, but armies still matter.
-- Each race channels magic through its own cultural lens:
-- Humans through knowledge
-- Elves through nature
-- Dwarves through runic law
-- Orcs through fury
-- Undead through dark memory
+#### History
 
-These are the most “traditional” magical empires of Orrivane.
+The Magic Doctrine emerged when scholars and generals alike recognized that denying magic entirely was folly — yet
+surrendering to it was ruin. These realms sought balance, blending disciplined troops with structured arcane support.
+Mage towers rose beside barracks, and spellcasters were bound by laws, oaths, and hierarchy. \
+Such realms often flourished quickly, but walked a narrow path: leaning too far toward magic risked instability, while
+neglecting it invited defeat.
+
+#### Nature of Power
+
+Magic Doctrine rulers value versatility. Their forces are adaptable, capable of responding to threats with steel or
+spell as needed. Arcane influence is present but moderated, favoring breadth over excess.
 
 | **Avatar**                                                                                                                                            | **Hero**             | **Characteristics**  | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 |-------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -66,17 +79,24 @@ These are the most “traditional” magical empires of Orrivane.
 
 ----
 
-### Anti-Magic Doctrine — The Nullwardens
+### Anti-Magic Doctrine
 
-These factions believe magic is the wound of the world.<br>
-They do not wield it.<br>
-They do not trust it.<br>
-They train their soldiers to survive it.<br>
-All races who join them abandon bloodlines and take the same oath:
-**Order above all.** <br>
-Undead Anti-Magic factions are different: <br>
-They are cold war-machines, not zealots — raised without sorcery, animated by ancient binding engines.<br>
-To the Nullwardens, both necromancers and spellcasters are equally dangerous.
+The Covenant of Equal Will
+
+#### History
+
+The Nullwardens were born not from fear of magic, but from rejection of dependence. During the late First Epoch, entire
+realms collapsed when their sorcerer-kings fell or their spell engines failed. The Nullwardens swore that no such
+hierarchy would ever rise again. \
+They dismantled mage towers, outlawed spellcasting within their ranks, and forged a society where no individual stood
+above another by supernatural right. To them, magic is not evil — merely corrosive to equality.
+
+#### Nature of Power
+
+Nullwarden realms field veteran warriors drawn from many races, united not by blood but by law. Leadership is fluid and
+replaceable; no hero is indispensable. Their armies advance without spells, relying on preparation, discipline, and the
+conviction that all stand equal beneath the same burden. \
+Their presence is often recognized only at the moment of conflict — quiet, inevitable, and uncompromising.
 
 | **Avatar**                                                                                                                                           | **Hero**         | **Characteristics** | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
 |------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|---------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -84,30 +104,30 @@ To the Nullwardens, both necromancers and spellcasters are equally dangerous.
 
 ----
 
-### Pure-Magic Doctrine — The Ascendants
+### Pure-Magic Doctrine
 
-These factions believe Orrivane is already dying.<br>
-Only magic will endure.<br>
-They destroy barracks.<br>
-They do not train soldiers.<br>
-They build only towers.<br>
-Every hero is a living spell-vessel — a fragment of Orrivane’s wounded soul given form.<br>
-They do not conquer land.<br>
-They anchor reality.<br>
-To them:<br>
-Steel is obsolete.<br>
-Flesh is temporary.<br>
-Only mana is eternal.<br>
+The Order Without a Throne
 
-They wear borrowed names and walk beneath borrowed banners. Some pose as nobles, others as exiles or scholars, but all
-share the same secret: they have heard the Echo.<br>
-Before kingdoms, before gods, before even memory, something spoke magic into being. Its name is lost — fractured into
-syllables, remembered only as Valen. No one knows what it was, only that it worked.<br>
-These mages do not build armies, for armies obey fear. They gather minds instead. Weak at first, hunted and dismissed,
-they endure — knowing that time favors understanding over steel.<br>
-When their kind recognize one another, no sigil is shown.<br>
-Only a quiet phrase is spoken, older than faith:<br>
-“**In Valen’s name.** Only mana is eternal.”
+#### History
+
+Pure Magic adherents are remnants of a belief older than nations. They claim lineage not from kingdoms, but from circles
+of thought that survived the First Epoch in fragments and whispers. These individuals abandoned land, lineage, and
+armies, choosing instead to embody magic itself. \
+They do not rule — they persist. \
+They do not conquer — they appear. \
+Their symbols are worn subtly: a broken circle scratched into old bronze, meaningless to outsiders, unmistakable to
+those who know. \
+When their kind recognize one another, no sigil is shown. \
+Only a quiet phrase is spoken, older than faith: \
+“**In Valen’s name.** Only mana is eternal.” - it survives among them as a phrase without scripture — an echo from a
+time before gods demanded worship.
+
+#### Nature of Power
+
+Pure Magic realms rely solely on mage-heroes. They do not raise armies, forge engines, or maintain standing troops.
+Instead, small circles of spellcasters move with uncanny freedom, drawing upon multiple schools of magic and surviving
+through mastery rather than numbers. \
+They are fragile at first, terrifying if allowed to endure.
 
 | **Avatar**                                                                                                                                         | **Hero**           | **Characteristics**  | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
 |----------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -119,15 +139,25 @@ Only a quiet phrase is spoken, older than faith:<br>
 
 ----
 
-### Undead Doctrine — Kaer Dravane’s Path
+### Driven Doctrine
 
-The Undead Doctrine is not about magic — it is about silence.<br>
-Kaer Dravane commands only undead and war-machines.<br>
-No living soldiers.<br>
-No archers.<br>
-No sorcerers.<br>
-His legions march not for conquest,<br>
-but to bring the world closer to its final stillness.<br>
+The Command of the First Makers
+
+#### History
+
+Before nations, before alignment, before even death held meaning, there were those who sought control without consent.
+The Driven Doctrine traces back to the First Epoch, when Warsmiths shaped beings that did not hunger, fear, or rebel —
+constructs of stone, soil, and ancient wood. \
+These creations did not live. They waited. \
+When the First Epoch ended, the knowledge to command them fractured. Only the Warsmiths remained, masked and nameless,
+bearing black blades that reflect no light and age without decay.
+
+#### Nature of Power
+
+Driven realms command vast hosts that require no sustenance or loyalty — only direction. These forces cannot act
+meaningfully without a Warsmith’s will guiding them. The burden of command is immense, and the loss of such a figure
+leaves entire armies inert and silent.
+Their strength lies in numbers; their weakness lies in dependency.
 
 | **Avatar**                                                                                                                                 | **Hero**     | **Characteristics**   | **Description**                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
 |--------------------------------------------------------------------------------------------------------------------------------------------|--------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -135,14 +165,9 @@ but to bring the world closer to its final stillness.<br>
 
 ----
 
-## Design Philosophy
+## Before the Next Silence
 
-Each Doctrine is not a playstyle.<br>
-It is a **belief about how Orrivane should end.**<br>
-Melee believes in victory<br>
-Magic believes in balance<br>
-Anti-Magic believes in order<br>
-Pure-Magic believes in eternity<br>
-Undead believes in silence<br>
-Orrivane is not fought over.<br>
-It is being decided.<br>
+*These doctrines were not born of belief, but of survival. Each was tested when Orrivane broke, and each endured in its
+own way—through steel, through spell, through denial, through command, or through surrender to power itself. None are
+pure. None are whole. Yet all remain, not because they are right, but because they have not yet failed.\
+This record is set down not to judge them, but to remember them—before the next silence falls.*
