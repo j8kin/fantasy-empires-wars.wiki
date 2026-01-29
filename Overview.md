@@ -256,6 +256,8 @@ Quest outcomes are semi-random and influenced by:
 - doctrine
 - traits
 
+---
+
 ## Combat
 
 Combat can be:
