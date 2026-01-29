@@ -240,6 +240,8 @@ Heroes may:
 - cast spells
 - embark on hero quests
 
+---
+
 ### Hero Quests
 
 Heroes may be sent on quests to:
