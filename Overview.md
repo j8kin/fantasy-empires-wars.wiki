@@ -1,93 +1,281 @@
-# Overview
-Welcome to the fantasy-empires-wars wiki!
+# Fantasy Empires Wars — Game Design Overview
 
-This is a turn-based single-player strategy game.
+Welcome to the Fantasy Empires Wars wiki. \
+**Fantasy Empires Wars** is a turn-based, single-player, empire-scale strategy game with strong emphasis on:
+
+- territorial control
+- asymmetric factions
+- doctrine-driven progression
+- meaningful strategic scouting and positioning
+
+The player competes against AI-controlled empires on a hex-based map, managing lands, armies, heroes, doctrines, and
+magic.
+
+---
+
+## Core Concepts
+
+- **PlayerProfile** defines identity (race, alignment, doctrine, traits)
+- **Doctrine** determines long-term strategy and progression
+- **Traits** define recruitment rules, restrictions, and bonuses
+- **Lands** are dynamic (can be corrupted, contested, liberated)
+- **Heroes** are unique leaders, not stack fillers
+- **Armies** consist of regular units, heroes, and war machines
+- **Magic** is powerful but restricted by doctrine and traits
+
+---
 
 ## User Interface
-Main window consists of two area: TopPanel and Battlefield
 
-### TopPanel
-Contain information about User selected Character, Empire status, Available Mana and Game Opponents
+The main window consists of two primary areas:
 
-#### User Character
-When user starts new game it will allow to choose the character (new (< TBD >) or existing one)
-Each character has rase, alignment and level (it could be increased/decreased based on previous games result < TBD >)
-Hero character with the same characteristics will be created in Homeland during game creation.
+- Top Panel
+- Strategy Map
 
-When user click on his character avatar then detailed information about controlled empire displayed (< TBD >)
+### Top Panel
 
-### Battlefield
+The Top Panel displays high-level strategic information:
 
-The game map consists of hexagonal tiles (Lands).
+- Current player profile (avatar, doctrine, alignment)
+- Empire status (gold, upkeep, mana income)
+- Available mana by type
+- Known opponents and their status
+
+### Player Character
+
+When starting a new game, the player selects a Player Profile, which defines:
+
+- alignment
+- race (mostly cosmetic / lore-driven)
+- doctrine
+- starting traits
+
+A **starting hero** corresponding to the selected profile is created in the player’s homeland. \
+Clicking the player avatar opens an empire overview (economy, doctrines, traits, known lands).
+
+---
+
+### Strategy Map
+
+The Strategy Map is a **hexagonal map** composed of **Lands**. \
+Each land represents a strategic territory that can be:
+
+- controlled
+- contested
+- corrupted
+- fortified
 
 #### Lands
 
-Land can be the following types:
+Each land has:
 
-- Green Forest (Lawful) - homeland for Elves
-- Mountains (Lawful) - homeland for Dwarves
-- Plains (Neutral) - homeland for Humans
-- Hills (Neutral) - homeland for Halflings (?)
-- Swamp (Chaotic) - homeland for Orcs
-- Dark Forest (Chaotic) - homeland for Dark Elves
-- Volcano/Lava (Chaotic) - homeland for Necromancers
+- a type
+- an alignment
+- a gold production range
+- a control state
+- optional corruption
+- optional buildings
 
-Each land can produce Gold (amount randomly set up during map generation).
+#### Land Types
 
-When an army moves on neutral land, 10% of regular warriors, 5% of veteran, or 1% of elite army units will be killed by neutrals (and not less than 50-20-5 units). The Land becomes temporarily under your control and you may build only a Stronghold on it.
+- Green Forest (Lawful) — Elven homeland
+- Mountains (Lawful) — Dwarven homeland
+- Plains (Neutral) — Human homeland
+- Hills (Neutral) — Halfling homeland
+- Swamp (Chaotic) — Orc homeland
+- Dark Forest (Chaotic) — Dark Elf homeland
+- Volcano / Lava – Pyromancer homeland
 
-If all units are killed by neutrals, then the temporary Land becomes Neutral.
+#### Gold Production
 
-If the Land is in radius 2 from your Stronghold and from an enemy army Stronghold, it would be treated as Land belonging to the Player which has an army there; otherwise it will not produce gold for any player.
+- Gold production is determined during map generation.
+- Production depends on distance to a Stronghold and control status.
 
-## Buildings
+#### Control Rules
 
-On each Land only one building can be built:
+- A land is controlled if it is within influence range of a Stronghold or occupied by an army.
+- Lands outside influence range do not generate gold.
+- Control can change dynamically during the game.
 
-- Stronghold - all Lands around the stronghold not far from it produce Gold associated with this land:
-  - Land with Stronghold produces 100% Gold
-  - Land next to Land with Stronghold produces 90% Gold
-  - Land next to Land next to Land with Stronghold produces 80% Gold
-  - Two Strongholds cannot be on neighboring Lands
-  - If Land with Stronghold is destroyed, all Lands around become neutral
-  - Any other buildings can be built only on Lands in radius 2 from a Stronghold
-  - Buildings can be demolished only if you control the land where they are located
-- Barracks - you may recruit melee units (Elves, Dwarves, Humans), Heroes (Fighter, Hammerlord, Ranger) and war-machines (Ballista, Catapult)
-- Mage-tower - you may recruit Mages, based on Land-type and your alignment (Cleric, Necromancer, Enchanter, Pyromancer, Druid)
-- Watch-tower - it will open fog-of-war for you in radius 4
-- Castle-wall - protect from any attacks (can be attacked only with Mages or Catapults) and allow quick movement of forces. It is enough to have one garrison on 5 Lands around; it will protect all the walls.
+#### Corruption
 
-Each building has a gold cost to build and gold per turn maintenance.
+- Lands may become corrupted via spells or effects.
+- Corruption alters:
+    - recruitable units
+    - alignment effects
+    - strategic value
+- Corruption is reversible through gameplay.
 
-## Units
+#### Buildings
 
-- War-machines - can be recruited on any lands by any players
-- Warriors - only Neutral and Lawful Players can recruit, can be recruited on any land type (except Desert)
-- Elves - only Neutral and Lawful Players can recruit, can be recruited on Green Forest
-- Dwarves - only Neutral and Lawful Players can recruit, can be recruited on Mountains
-- Orcs - only Chaotic and Neutral Players can recruit, can be recruited on Swamp
-- Dark Elves - only Chaotic and Neutral Players can recruit, can be recruited on Dark Forest
-- Halflings - only Neutral Players can recruit, can be recruited on Hills
-- Undead - only Necromancers can produce them as part of Magic usage; any other Chaotic players can produce them via magic-rod which can be obtained in Hero-quests. Undead do not cost money to recruit and per turn, and use only black and red mana to live. If you don't have enough mana, then some undead will be destroyed (for example, you have 400 undead and only 100 black mana, then on next turn you will have only 100 undead and 0 mana + mana produced by your mages)
+Each land may contain at most one building.
 
-Regular units can be enhanced into Veteran if they win 2 battles without any help (For example, we have a battle and 300 survive, and if some new regular units were added and they win the second battle, all of the survived units become veteran)
+##### Stronghold
 
-Veteran units are enhanced into Elite if they win 2 battles. Two groups of veteran units can be joined between battles; it will not reset the veteran counter.
+The core building of territorial control.
 
-## Heroes
+- Defines the empire’s influence radius
+- Enables gold production in nearby lands
+- Prevents enemy construction nearby
+- Required to build other structures
 
-In Barracks and Mage-tower you may recruit melee heroes and mage heroes.
+If a Stronghold is destroyed:
 
-Each hero is treated as one unit in Army.
-Mellee Heroes could atack not only in infront of them, but also in radius 2 from them.
+- nearby lands lose control
+- buildings may become inactive or destroyed
 
-When a Hero is recruited, it has level 1 and can be max level 32.
+##### Barracks
 
-If a hero survives in battle, it will gain +1 level.
+Allows recruitment of:
 
-Also you may send a Hero into a hero-quest (TBD: right now not clear how it would be implemented) where they gain level and can find artifacts for themselves (for example, boots of speed or special Sword) or some magic item which can be used on Map (for example, reveal fog of war for one turn)
+- regular combat units
+- non-mage heroes
+- war machines
 
-### Heroes Quests
+Recruitment options depend on:
 
-TBD: right now not clear how it would be implemented
+- land type
+- land corruption
+- player traits
+- doctrine
 
+##### Mage Tower
+
+Allows recruitment of:
+
+- mage heroes
+- could enables mana production
+
+Availability depends on:
+
+- doctrine
+- alignment
+- traits
+- land state
+
+##### Watch Tower
+
+- Reveals fog of war in a wide radius
+- Provides strategic scouting advantage
+
+##### Walls and Fortifications
+
+- Provide defensive bonuses
+- Restrict movement and attacks
+- Can be damaged or destroyed by siege weapons or magic
+
+Each building has:
+
+- construction cost
+- upkeep cost
+
+---
+
+### Units
+
+Units are divided into three major categories:
+
+- Regular Units
+  -Heroes
+  -War Machines
+
+#### Regular Units
+
+Regular units are recruited in stacks and may progress through ranks:
+
+- Regular
+- Veteran
+- Elite (unless restricted by doctrine)
+
+Recruitment depends on:
+
+- land type
+- corruption state
+- player traits
+- doctrine
+  Examples:
+- Humans, Elves, Dwarves, Orcs, Dark Elves, Halflings
+- Undead (special rules)
+
+Undead
+
+- Created through necromantic magic or special artifacts
+- Cannot be promoted
+
+#### War Machines
+
+War machines are separate from regular units.
+
+- Require regular units to operate
+- Cannot move alone through hostile territory
+- Have limited durability (battle usage count)
+- Can be captured or abandoned in battle
+
+Examples:
+
+- Ballista
+- Catapult
+- Battering Ram
+- Siege Tower
+
+#### Heroes
+
+Heroes are unique, powerful units.
+
+- Represented as single entities
+- Gain levels through survival and actions
+- Level affects combat and abilities
+- Heroes are limited by combined level thresholds, not raw count
+
+Hero types include:
+
+- Melee heroes
+- Mage heroes
+- Special doctrine-related heroes
+
+Heroes may:
+
+- lead armies
+- participate in battles
+- cast spells
+- embark on hero quests
+
+### Hero Quests
+
+Heroes may be sent on quests to:
+
+- gain experience
+- obtain artifacts
+- unlock strategic advantages
+
+Quest outcomes are semi-random and influenced by:
+
+- hero level
+- doctrine
+- traits
+
+## Combat
+
+Combat can be:
+
+- manual (later)
+- automatic (initial implementation)
+
+### Automatic battles:
+
+- use ranged and melee phases
+- account for unit stats, speed, and doctrine
+- produce deterministic but varied outcomes
+
+Buildings and terrain are planned for later integration.
+
+## Progression & Strategy
+
+The game emphasizes:
+
+- long-term planning via doctrines
+- asymmetric playstyles
+- meaningful territorial decisions
+- controlled scouting and expansion
+
+Every faction is viable but plays differently.
