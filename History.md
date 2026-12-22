@@ -1,4 +1,7 @@
-# Orrivan
+# The Chronicles of Orrivane
+
+> These pages preserve an account carried through the generations by the Nullwardens. Their scribes gathered what survived of older ages and set it down in the order they believed the world had taken. The words have endured; as with all old records, much depends on who first held the pen.
+
 Orrivane is a realm of stark contrasts—ice-tipped peaks, sun-burned deserts, and haunted woods. It is said that the world was not born but forged, when five primal forces clashed in the void: White, Blue, Green, Red, and Black mana. From their violent collision, mountains rose like jagged teeth, rivers carved veins of magic through the earth, and vast plains breathed life into countless races.<br>
 The earliest age is remembered as the Age of Shards, when the land was fractured and unstable. Mana storms ravaged the skies, tearing forests apart and turning seas into crystal. Creatures born of pure mana—beasts neither mortal nor divine—roamed freely, worshiped and feared as living gods.<br>
 As the storms calmed, the first peoples emerged. The Elves of the Green Forests sang to the roots of Orrivane, binding nature to their will. Dwarves carved halls deep in the stone, claiming they could hear the heartbeat of the world itself. Humans spread across plains and hills, swift to conquer but quicker still to forget. Orcs and Dark Elves claimed the shadows, while the restless Undead whispered in forgotten swamps.<br>

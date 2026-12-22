@@ -1,39 +1,30 @@
-# Fantasy Empires War Wiki
-Welcome to the comprehensive guide for Fantasy Empires Wars! This wiki contains everything you need to know about gameplay mechanics, lore, and development.
+# Fantasy Empires Wars
 
-## 📖 Table of Contents
+Welcome to the world of **Fantasy Empires Wars**. This Wiki gathers the rules, peoples, lands, powers, and remembered history of Orrivane.
 
-### 🎮 Gameplay
-Dive into the core mechanics and systems that drive the game experience.
+## 🎮 Gameplay
 
-- **[Overview](Overview)** - General gameplay introduction and basic concepts
-- **[Character](Character)** - Character description
-- **[Player Alignment](Player-Alignment)** - Player Alignment. Moral choices and their consequences
-- **[Heroes’ Quests](Heroes’-Quests)** - Send your champions on perilous journeys beyond the borders of Orrivane.
-- **[Lands](Lands)** - Land Type description
-- **[Buildings](Buildings)** - Construction and infrastructure systems
-- **[Army System](Army)** - Military units and army management
-- **[Magic System](Magic)** - Spells, enchantments, and magical mechanics
-- **[Diplomacy](Diplomacy)** - International relations and negotiations
+- [Overview](Overview) — the world of the game and its central ideas
+- [Character](Character) — choosing a character
+- [Player Alignment](Player-Alignment) — Lawful, Neutral, and Chaotic paths
+- [Doctrines of Orrivane](Player's-Doctrine) — the great philosophies and factions
+- [Lands](Lands) — territories and their qualities
+- [Buildings](Buildings) — construction and infrastructure
+- [Army](Army) — troops, heroes, and warfare
+- [Heroes’ Quests](Heroes’-Quests) — journeys and their rewards
+- [Magic](Magic) — mana and spells
+- [Diplomacy](Diplomacy) — treaties and relations between realms
 
-### 📚 Lore
-Explore the rich world and backstory of Fantasy Empires Wars.
+## 📚 The World of Orrivane
 
-- **[History](History)** - Chronicles of the world's past events
-- **[Fractions](Player's-Doctrine)** - Players doctrine and factions, their history and motivations
+- [The Chronicles of Orrivane](History) — an account of the world's remembered ages
+- [Glossary](Lore-Glossary) — names, sayings, and things often spoken of in Orrivane
 
-### 🛠️ Development
-Resources for contributors and developers.
+## 🛠️ Development
 
-- **[Setup Guide](Setup)** - Getting started with development
-- **[Contributing](Contributing)** - How to contribute to the project
-
----
+- [Setup Guide](Setup) — preparing the game for development
+- [Contributing](Contributing) — contributing to the project
 
 ## Quick Start
 
-New to Fantasy Empires Wars? Start with the [Gameplay Overview](Overview) to get familiar with the basic concepts, then explore specific systems based on your interests.
-
-## Latest Updates
-
-Check the recent changes to stay up-to-date with the latest additions and improvements to the wiki and game.
+New to Fantasy Empires Wars? Begin with the [Gameplay Overview](Overview), then explore the rules and lore that interest you.
